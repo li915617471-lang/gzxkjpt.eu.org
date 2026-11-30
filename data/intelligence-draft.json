@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:47:53.560918+00:00",
+  "generatedAt": "2026-11-30T03:29:15.206481+00:00",
   "stories": [
     {
       "id": 1,
@@ -1355,7 +1355,7 @@
       "contentCharacterCount": 917
     },
     {
-      "id": 14,
+      "id": 7,
       "category": "科技",
       "categoryEvidenceScore": 0,
       "categoryScores": {
@@ -1368,45 +1368,45 @@
       },
       "categoryClassificationMargin": 3,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "科技前沿观察：研究揭示2023年至2024年全球地表水变化成因",
+      "title": "科技前沿观察：科技部副部长张光军率团出席国际热核聚变实验堆（ITER）计划理事会 第三十九届会议",
       "excerpt": "来自公开来源的前沿信息，等待后台进一步编辑摘要。技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。",
-      "body": "核心进展\n\n来自公开来源的前沿信息，等待后台进一步编辑摘要。。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：中国科学院公开资料。版权归原作者或发布机构所有，请以原文为准。",
+      "body": "核心进展\n\n来自公开来源的前沿信息，等待后台进一步编辑摘要。。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：中华人民共和国科学技术部公开资料。版权归原作者或发布机构所有，请以原文为准。",
       "image": "assets/datacenter.jpg",
       "imageFallback": "assets/datacenter.jpg",
       "imageSourceType": "category-cover",
       "imageAttribution": "平台板块封面",
-      "originalTitle": "研究揭示2023年至2024年全球地表水变化成因",
+      "originalTitle": "科技部副部长张光军率团出席国际热核聚变实验堆（ITER）计划理事会 第三十九届会议",
       "originalExcerpt": "",
-      "source": "中国科学院",
-      "sourceUrl": "https://www.cas.cn/syky/202611/t20261127_5125196.shtml",
+      "source": "中华人民共和国科学技术部",
+      "sourceUrl": "https://www.most.gov.cn/kjbgz/202611/t20261130_197825.html",
       "author": "",
       "language": "zh-CN",
       "sourceLanguage": "zh-CN",
-      "confidence": 97,
+      "confidence": 96,
       "time": "待审核",
       "readMinutes": 4,
       "heat": 78,
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "tags": [
         "科技"
       ],
       "status": "review",
-      "collectionSourceId": "china-cas-science",
-      "sourceType": "research",
+      "collectionSourceId": "china-most-news",
+      "sourceType": "official",
       "sourceRegion": "中国",
       "sourceTrustLevel": "authoritative",
-      "originalPublishedAt": "2026-11-27",
-      "sourcePublishedAt": "2026-11-27T00:00:00+00:00",
-      "collectedAt": "2026-11-27T08:43:10.251157+00:00",
+      "originalPublishedAt": "2026-11-30",
+      "sourcePublishedAt": "2026-11-30T00:00:00+00:00",
+      "collectedAt": "2026-11-30T03:29:14.456880+00:00",
       "freshnessDays": 0,
       "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
       "sourceMaterial": "来自公开来源的前沿信息，等待后台进一步编辑摘要。",
       "sourceMaterialType": "rss",
       "contentGenerationFallbackReason": "来源材料不足 120 字符，不能可靠扩写",
-      "translatedSourceTitle": "研究揭示2023年至2024年全球地表水变化成因",
+      "translatedSourceTitle": "科技部副部长张光军率团出席国际热核聚变实验堆（ITER）计划理事会 第三十九届会议",
       "translatedSourceMaterial": "来自公开来源的前沿信息，等待后台进一步编辑摘要。",
       "contentGenerationMode": "source-grounded-structured-fallback",
-      "contentCharacterCount": 862
+      "contentCharacterCount": 869
     },
     {
       "id": 84,
@@ -1679,7 +1679,7 @@
       "contentCharacterCount": 1099
     },
     {
-      "id": 15,
+      "id": 14,
       "category": "科技",
       "categoryEvidenceScore": 0,
       "categoryScores": {
@@ -1688,27 +1688,27 @@
         "工业": 0,
         "能源": 0,
         "农业": 0,
-        "人文": 1
+        "人文": 0
       },
-      "categoryClassificationMargin": 2,
+      "categoryClassificationMargin": 3,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "科学家发现反离子限域传质新机制",
-      "excerpt": "人才教育 中国科学院教育简介 中国科学技术大学 中国科学院大学 上海科技大学 工作动态 信息公开 信息公开规定 信息公开指南 信息公开目录 信息公开申请 信息公开联系方式 中国科学院贯彻落实党中央关于科技创新的方针政策和决策部署，在履行职责过程中坚持党中央对科技工作的集中统一领导。主要职责是： 一、开展使命导向的自然科学领域基础研究，承担国家重大基础研究、应用基础研究、前沿交叉共性技术研究和引领性颠覆性技术研究任务，打造原始创新策源地。 更多+ 面向世界科技前沿，面向经济主战场，面向国家重大需求，面向人民生命健康，率先实现科学技术跨越发展…",
-      "body": "核心信息 人才教育 中国科学院教育简介 中国科学技术大学 中国科学院大学 上海科技大学 工作动态 信息公开 信息公开规定 信息公开指南 信息公开目录 信息公开申请 信息公开联系方式 中国科学院贯彻落实党中央关于科技创新的方针政策和决策部署，在履行职责过程中坚持党中央对科技工作的集中统一领导。主要职责是： 一、开展使命导向的自然科学领域基础研究，承担国家重大基础研究、应用基础研究、前沿交叉共性技术研究和引领性颠覆性技术研究任务，打造原始创新策源地。 更多+ 面向世界科技前沿，面向经济主战场，面向国家重大需求，面向人民生命健康，率先实现科学技术跨越发展… 编辑状态 这是一条属于“待分类”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“中国科学院”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
+      "title": "科技前沿观察：研究揭示2023年至2024年全球地表水变化成因",
+      "excerpt": "来自公开来源的前沿信息，等待后台进一步编辑摘要。技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。",
+      "body": "核心进展 来自公开来源的前沿信息，等待后台进一步编辑摘要。。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。 背景与原理 科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。 关键内容 理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。 应用与影响 技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。 简要来源 来源：中国科学院公开资料。版权归原作者或发布机构所有，请以原文为准。",
       "image": "assets/datacenter.jpg",
       "imageFallback": "assets/datacenter.jpg",
       "imageSourceType": "category-cover",
       "imageAttribution": "平台板块封面",
-      "originalTitle": "科学家发现反离子限域传质新机制",
+      "originalTitle": "研究揭示2023年至2024年全球地表水变化成因",
       "originalExcerpt": "",
       "source": "中国科学院",
-      "sourceUrl": "https://www.cas.cn/syky/202611/t20261127_5125168.shtml",
+      "sourceUrl": "https://www.cas.cn/syky/202611/t20261127_5125196.shtml",
       "author": "",
       "language": "zh-CN",
       "sourceLanguage": "zh-CN",
       "confidence": 97,
       "time": "待审核",
-      "readMinutes": 6,
+      "readMinutes": 4,
       "heat": 78,
       "date": "2026-11-27",
       "tags": [
@@ -1721,14 +1721,16 @@
       "sourceTrustLevel": "authoritative",
       "originalPublishedAt": "2026-11-27",
       "sourcePublishedAt": "2026-11-27T00:00:00+00:00",
-      "collectedAt": "2026-11-27T08:43:10.252383+00:00",
+      "collectedAt": "2026-11-27T08:43:10.251157+00:00",
       "freshnessDays": 0,
-      "reviewNote": "来源可信度较高，仍需核对标题、摘要和原始链接",
-      "sourceMaterial": "",
+      "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
+      "sourceMaterial": "来自公开来源的前沿信息，等待后台进一步编辑摘要。",
       "sourceMaterialType": "rss",
-      "summarySourceType": "source-page",
-      "translatedSourceTitle": "",
-      "translatedSourceMaterial": ""
+      "contentGenerationFallbackReason": "来源材料不足 120 字符，不能可靠扩写",
+      "translatedSourceTitle": "研究揭示2023年至2024年全球地表水变化成因",
+      "translatedSourceMaterial": "来自公开来源的前沿信息，等待后台进一步编辑摘要。",
+      "contentGenerationMode": "source-grounded-structured-fallback",
+      "contentCharacterCount": 862
     },
     {
       "id": 86,
@@ -2002,7 +2004,7 @@
       "contentCharacterCount": 917
     },
     {
-      "id": 14,
+      "id": 15,
       "category": "科技",
       "categoryEvidenceScore": 0,
       "categoryScores": {
@@ -2011,29 +2013,29 @@
         "工业": 0,
         "能源": 0,
         "农业": 0,
-        "人文": 0
+        "人文": 1
       },
-      "categoryClassificationMargin": 3,
+      "categoryClassificationMargin": 2,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "科技前沿观察：我国南方发现未知古人类支系",
-      "excerpt": "来自公开来源的前沿信息，等待后台进一步编辑摘要。技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。",
-      "body": "核心进展 来自公开来源的前沿信息，等待后台进一步编辑摘要。。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。 背景与原理 科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。 关键内容 理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。 应用与影响 技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。 简要来源 来源：中国科学院公开资料。版权归原作者或发布机构所有，请以原文为准。",
+      "title": "科学家发现反离子限域传质新机制",
+      "excerpt": "人才教育 中国科学院教育简介 中国科学技术大学 中国科学院大学 上海科技大学 工作动态 信息公开 信息公开规定 信息公开指南 信息公开目录 信息公开申请 信息公开联系方式 中国科学院贯彻落实党中央关于科技创新的方针政策和决策部署，在履行职责过程中坚持党中央对科技工作的集中统一领导。主要职责是： 一、开展使命导向的自然科学领域基础研究，承担国家重大基础研究、应用基础研究、前沿交叉共性技术研究和引领性颠覆性技术研究任务，打造原始创新策源地。 更多+ 面向世界科技前沿，面向经济主战场，面向国家重大需求，面向人民生命健康，率先实现科学技术跨越发展…",
+      "body": "核心信息 人才教育 中国科学院教育简介 中国科学技术大学 中国科学院大学 上海科技大学 工作动态 信息公开 信息公开规定 信息公开指南 信息公开目录 信息公开申请 信息公开联系方式 中国科学院贯彻落实党中央关于科技创新的方针政策和决策部署，在履行职责过程中坚持党中央对科技工作的集中统一领导。主要职责是： 一、开展使命导向的自然科学领域基础研究，承担国家重大基础研究、应用基础研究、前沿交叉共性技术研究和引领性颠覆性技术研究任务，打造原始创新策源地。 更多+ 面向世界科技前沿，面向经济主战场，面向国家重大需求，面向人民生命健康，率先实现科学技术跨越发展… 编辑状态 这是一条属于“待分类”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“中国科学院”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
       "image": "assets/datacenter.jpg",
       "imageFallback": "assets/datacenter.jpg",
       "imageSourceType": "category-cover",
       "imageAttribution": "平台板块封面",
-      "originalTitle": "我国南方发现未知古人类支系",
+      "originalTitle": "科学家发现反离子限域传质新机制",
       "originalExcerpt": "",
       "source": "中国科学院",
-      "sourceUrl": "https://www.cas.cn/syky/202611/t20261126_5125118.shtml",
+      "sourceUrl": "https://www.cas.cn/syky/202611/t20261127_5125168.shtml",
       "author": "",
       "language": "zh-CN",
       "sourceLanguage": "zh-CN",
       "confidence": 97,
       "time": "待审核",
-      "readMinutes": 4,
+      "readMinutes": 6,
       "heat": 78,
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "tags": [
         "科技"
       ],
@@ -2042,18 +2044,16 @@
       "sourceType": "research",
       "sourceRegion": "中国",
       "sourceTrustLevel": "authoritative",
-      "originalPublishedAt": "2026-11-26",
-      "sourcePublishedAt": "2026-11-26T00:00:00+00:00",
-      "collectedAt": "2026-11-26T13:58:06.722754+00:00",
+      "originalPublishedAt": "2026-11-27",
+      "sourcePublishedAt": "2026-11-27T00:00:00+00:00",
+      "collectedAt": "2026-11-27T08:43:10.252383+00:00",
       "freshnessDays": 0,
-      "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "来自公开来源的前沿信息，等待后台进一步编辑摘要。",
+      "reviewNote": "来源可信度较高，仍需核对标题、摘要和原始链接",
+      "sourceMaterial": "",
       "sourceMaterialType": "rss",
-      "contentGenerationFallbackReason": "来源材料不足 120 字符，不能可靠扩写",
-      "translatedSourceTitle": "我国南方发现未知古人类支系",
-      "translatedSourceMaterial": "来自公开来源的前沿信息，等待后台进一步编辑摘要。",
-      "contentGenerationMode": "source-grounded-structured-fallback",
-      "contentCharacterCount": 862
+      "summarySourceType": "source-page",
+      "translatedSourceTitle": "",
+      "translatedSourceMaterial": ""
     },
     {
       "id": 89,
@@ -2326,7 +2326,7 @@
       "contentCharacterCount": 1104
     },
     {
-      "id": 17,
+      "id": 14,
       "category": "科技",
       "categoryEvidenceScore": 0,
       "categoryScores": {
@@ -2335,21 +2335,21 @@
         "工业": 0,
         "能源": 0,
         "农业": 0,
-        "人文": 1
+        "人文": 0
       },
-      "categoryClassificationMargin": 2,
+      "categoryClassificationMargin": 3,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "研究阐明叶绿体转运镁离子新机制",
-      "excerpt": "人才教育 中国科学院教育简介 中国科学技术大学 中国科学院大学 上海科技大学 工作动态 信息公开 信息公开规定 信息公开指南 信息公开目录 信息公开申请 信息公开联系方式 中国科学院贯彻落实党中央关于科技创新的方针政策和决策部署，在履行职责过程中坚持党中央对科技工作的集中统一领导。主要职责是： 一、开展使命导向的自然科学领域基础研究，承担国家重大基础研究、应用基础研究、前沿交叉共性技术研究和引领性颠覆性技术研究任务，打造原始创新策源地。 更多+ 面向世界科技前沿，面向经济主战场，面向国家重大需求，面向人民生命健康，率先实现科学技术跨越发展…",
-      "body": "核心信息 人才教育 中国科学院教育简介 中国科学技术大学 中国科学院大学 上海科技大学 工作动态 信息公开 信息公开规定 信息公开指南 信息公开目录 信息公开申请 信息公开联系方式 中国科学院贯彻落实党中央关于科技创新的方针政策和决策部署，在履行职责过程中坚持党中央对科技工作的集中统一领导。主要职责是： 一、开展使命导向的自然科学领域基础研究，承担国家重大基础研究、应用基础研究、前沿交叉共性技术研究和引领性颠覆性技术研究任务，打造原始创新策源地。 更多+ 面向世界科技前沿，面向经济主战场，面向国家重大需求，面向人民生命健康，率先实现科学技术跨越发展… 编辑状态 这是一条属于“待分类”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“中国科学院”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
+      "title": "研究揭示RNA沉默激活新机制与治疗策略",
+      "excerpt": "来自公开来源的前沿信息，等待后台进一步编辑摘要。",
+      "body": "核心信息\n\n来自公开来源的前沿信息，等待后台进一步编辑摘要。\n\n编辑状态\n\n这是一条属于“科技”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。\n\n简要来源\n\n本资料来自“中国科学院”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
       "image": "assets/datacenter.jpg",
       "imageFallback": "assets/datacenter.jpg",
       "imageSourceType": "category-cover",
       "imageAttribution": "平台板块封面",
-      "originalTitle": "研究阐明叶绿体转运镁离子新机制",
+      "originalTitle": "研究揭示RNA沉默激活新机制与治疗策略",
       "originalExcerpt": "",
       "source": "中国科学院",
-      "sourceUrl": "https://www.cas.cn/syky/202611/t20261126_5125111.shtml",
+      "sourceUrl": "https://www.cas.cn/syky/202611/t20261127_5125194.shtml",
       "author": "",
       "language": "zh-CN",
       "sourceLanguage": "zh-CN",
@@ -2357,7 +2357,7 @@
       "time": "待审核",
       "readMinutes": 6,
       "heat": 78,
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "tags": [
         "科技"
       ],
@@ -2366,16 +2366,13 @@
       "sourceType": "research",
       "sourceRegion": "中国",
       "sourceTrustLevel": "authoritative",
-      "originalPublishedAt": "2026-11-26",
-      "sourcePublishedAt": "2026-11-26T00:00:00+00:00",
-      "collectedAt": "2026-11-27T08:43:10.254746+00:00",
-      "freshnessDays": 1,
+      "originalPublishedAt": "2026-11-27",
+      "sourcePublishedAt": "2026-11-27T00:00:00+00:00",
+      "collectedAt": "2026-11-30T03:29:14.477337+00:00",
+      "freshnessDays": 3,
       "reviewNote": "来源可信度较高，仍需核对标题、摘要和原始链接",
       "sourceMaterial": "",
-      "sourceMaterialType": "rss",
-      "summarySourceType": "source-page",
-      "translatedSourceTitle": "",
-      "translatedSourceMaterial": ""
+      "sourceMaterialType": "rss"
     },
     {
       "id": 86,
@@ -2692,7 +2689,7 @@
       "collectedAt": "2026-11-29T21:47:53.431733+00:00",
       "freshnessDays": 0,
       "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […] NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch",
+      "sourceMaterial": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […] NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch",
       "sourceMaterialType": "rss",
       "translatedSourceTitle": "诺斯罗普·格鲁曼公司CRS-25号货运飞船搭载的NASA科学载荷",
       "translatedSourceMaterial": "在成功发射诺斯罗普·格鲁曼公司商业补给服务25号任务（简称诺·格CRS-25）之后，美国宇航局将向国际空间站运送更多的科学调查、技术演示和宇航员补给。该公司的天鹅座XL（Cygnus XL）太空船于上午10:47发射，将约11,000磅的货物运往轨道实验室。 美国东部时间周日[…]在成功发射后，美国宇航局将向国际空间站运送更多的科学调查、技术演示和载人补给。",
@@ -3987,44 +3984,28 @@
   ],
   "errors": [
     {
-      "source": "科普中国",
-      "error": "订阅未返回可解析条目"
-    },
-    {
-      "source": "中华人民共和国农业农村部",
-      "error": "连续 2 次请求失败（2219ms）：HTTP Error 403: Forbidden"
-    },
-    {
       "source": "European Space Agency Science & Exploration",
-      "error": "连续 2 次请求失败（2150ms）：HTTP Error 404: Not Found"
+      "error": "连续 2 次请求失败（1842ms）：HTTP Error 404: Not Found"
     }
   ],
   "collection": {
-    "id": "2026-11-29T21:47:53.560918+00:00",
-    "startedAt": "2026-11-29T21:47:35.893201+00:00",
-    "finishedAt": "2026-11-29T21:47:53.560918+00:00",
+    "id": "2026-11-30T03:29:15.206481+00:00",
+    "startedAt": "2026-11-30T03:29:00.285390+00:00",
+    "finishedAt": "2026-11-30T03:29:15.206481+00:00",
     "status": "partial",
     "sourcesTotal": 36,
-    "sourcesSucceeded": 33,
-    "sourcesFailed": 3,
-    "fetched": 319,
-    "added": 246,
-    "duplicates": 41,
+    "sourcesSucceeded": 35,
+    "sourcesFailed": 1,
+    "fetched": 332,
+    "added": 254,
+    "duplicates": 46,
     "invalid": 1,
     "staleSkipped": 31,
     "maxSourceAgeDays": 45,
     "errors": [
       {
-        "source": "科普中国",
-        "error": "订阅未返回可解析条目"
-      },
-      {
-        "source": "中华人民共和国农业农村部",
-        "error": "连续 2 次请求失败（2219ms）：HTTP Error 403: Forbidden"
-      },
-      {
         "source": "European Space Agency Science & Exploration",
-        "error": "连续 2 次请求失败（2150ms）：HTTP Error 404: Not Found"
+        "error": "连续 2 次请求失败（1842ms）：HTTP Error 404: Not Found"
       }
     ],
     "sourceResults": [
@@ -4033,7 +4014,7 @@
         "source": "中国人民银行",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1229,
+        "durationMs": 1174,
         "fetched": 10,
         "added": 4,
         "duplicates": 6
@@ -4043,7 +4024,7 @@
         "source": "中华人民共和国科学技术部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1544,
+        "durationMs": 1398,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4053,17 +4034,17 @@
         "source": "中国科学院",
         "status": "success",
         "attempts": 1,
-        "durationMs": 3067,
+        "durationMs": 1942,
         "fetched": 10,
-        "added": 5,
-        "duplicates": 5
+        "added": 6,
+        "duplicates": 4
       },
       {
         "sourceId": "china-ndrc-releases",
         "source": "中华人民共和国国家发展和改革委员会",
         "status": "success",
         "attempts": 1,
-        "durationMs": 347,
+        "durationMs": 907,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4073,7 +4054,7 @@
         "source": "中央广播电视总台《创新进行时》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 824,
+        "durationMs": 885,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4083,7 +4064,7 @@
         "source": "中央广播电视总台《透视新科技》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 959,
+        "durationMs": 773,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4093,7 +4074,7 @@
         "source": "中央广播电视总台《地理·中国》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 996,
+        "durationMs": 775,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4103,7 +4084,7 @@
         "source": "中央广播电视总台《探索·发现》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 796,
+        "durationMs": 877,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4113,7 +4094,7 @@
         "source": "中央广播电视总台《百家讲坛》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 556,
+        "durationMs": 601,
         "fetched": 10,
         "added": 9,
         "duplicates": 0
@@ -4121,20 +4102,19 @@
       {
         "sourceId": "china-kepuchina-video",
         "source": "科普中国",
-        "status": "failed",
+        "status": "success",
         "attempts": 1,
-        "durationMs": 4168,
-        "fetched": 0,
-        "added": 0,
-        "duplicates": 0,
-        "error": "订阅未返回可解析条目"
+        "durationMs": 2545,
+        "fetched": 3,
+        "added": 3,
+        "duplicates": 0
       },
       {
         "sourceId": "china-digital-science-museum-video",
         "source": "中国数字科技馆",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2697,
+        "durationMs": 2194,
         "fetched": 6,
         "added": 5,
         "duplicates": 0
@@ -4144,17 +4124,17 @@
         "source": "中华人民共和国国家统计局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 4646,
+        "durationMs": 3939,
         "fetched": 10,
-        "added": 6,
-        "duplicates": 4
+        "added": 7,
+        "duplicates": 3
       },
       {
         "sourceId": "china-nea-news",
         "source": "中华人民共和国国家能源局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1025,
+        "durationMs": 1803,
         "fetched": 10,
         "added": 5,
         "duplicates": 5
@@ -4162,20 +4142,19 @@
       {
         "sourceId": "china-moa-news",
         "source": "中华人民共和国农业农村部",
-        "status": "failed",
-        "attempts": 2,
-        "durationMs": 2219,
-        "fetched": 0,
-        "added": 0,
-        "duplicates": 0,
-        "error": "连续 2 次请求失败（2219ms）：HTTP Error 403: Forbidden"
+        "status": "success",
+        "attempts": 1,
+        "durationMs": 2046,
+        "fetched": 10,
+        "added": 3,
+        "duplicates": 7
       },
       {
         "sourceId": "china-mct-culture-news",
         "source": "中华人民共和国文化和旅游部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1856,
+        "durationMs": 1818,
         "fetched": 10,
         "added": 5,
         "duplicates": 2
@@ -4185,7 +4164,7 @@
         "source": "MIT Technology Review",
         "status": "success",
         "attempts": 1,
-        "durationMs": 53,
+        "durationMs": 58,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4195,7 +4174,7 @@
         "source": "IEEE Spectrum",
         "status": "success",
         "attempts": 1,
-        "durationMs": 793,
+        "durationMs": 327,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4205,7 +4184,7 @@
         "source": "Manufacturing Dive",
         "status": "success",
         "attempts": 1,
-        "durationMs": 70,
+        "durationMs": 73,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4215,7 +4194,7 @@
         "source": "Semiconductor Engineering",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1024,
+        "durationMs": 988,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4225,7 +4204,7 @@
         "source": "Global Ag Tech Initiative",
         "status": "success",
         "attempts": 1,
-        "durationMs": 49,
+        "durationMs": 221,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4235,7 +4214,7 @@
         "source": "Open Culture",
         "status": "success",
         "attempts": 1,
-        "durationMs": 282,
+        "durationMs": 646,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4245,7 +4224,7 @@
         "source": "European Central Bank",
         "status": "success",
         "attempts": 1,
-        "durationMs": 487,
+        "durationMs": 466,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4255,7 +4234,7 @@
         "source": "U.S. Energy Information Administration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 157,
+        "durationMs": 222,
         "fetched": 10,
         "added": 7,
         "duplicates": 3
@@ -4265,7 +4244,7 @@
         "source": "U.S. Federal Reserve",
         "status": "success",
         "attempts": 1,
-        "durationMs": 44,
+        "durationMs": 131,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4275,7 +4254,7 @@
         "source": "Bank for International Settlements",
         "status": "success",
         "attempts": 1,
-        "durationMs": 488,
+        "durationMs": 592,
         "fetched": 3,
         "added": 3,
         "duplicates": 0
@@ -4285,7 +4264,7 @@
         "source": "U.S. National Science Foundation",
         "status": "success",
         "attempts": 1,
-        "durationMs": 111,
+        "durationMs": 51,
         "fetched": 10,
         "added": 6,
         "duplicates": 0
@@ -4295,7 +4274,7 @@
         "source": "U.S. National Institute of Standards and Technology",
         "status": "success",
         "attempts": 1,
-        "durationMs": 74,
+        "durationMs": 98,
         "fetched": 10,
         "added": 5,
         "duplicates": 0
@@ -4305,7 +4284,7 @@
         "source": "U.S. Department of Energy",
         "status": "success",
         "attempts": 1,
-        "durationMs": 104,
+        "durationMs": 62,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4315,7 +4294,7 @@
         "source": "USDA Agricultural Research Service",
         "status": "success",
         "attempts": 1,
-        "durationMs": 429,
+        "durationMs": 1145,
         "fetched": 10,
         "added": 2,
         "duplicates": 0
@@ -4325,7 +4304,7 @@
         "source": "National Association of Manufacturers",
         "status": "success",
         "attempts": 1,
-        "durationMs": 435,
+        "durationMs": 209,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4335,7 +4314,7 @@
         "source": "Harvard Gazette Arts & Humanities",
         "status": "success",
         "attempts": 1,
-        "durationMs": 318,
+        "durationMs": 156,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4345,7 +4324,7 @@
         "source": "NASA Breaking News",
         "status": "success",
         "attempts": 1,
-        "durationMs": 42,
+        "durationMs": 104,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4355,18 +4334,18 @@
         "source": "European Space Agency Science & Exploration",
         "status": "failed",
         "attempts": 2,
-        "durationMs": 2150,
+        "durationMs": 1842,
         "fetched": 0,
         "added": 0,
         "duplicates": 0,
-        "error": "连续 2 次请求失败（2150ms）：HTTP Error 404: Not Found"
+        "error": "连续 2 次请求失败（1842ms）：HTTP Error 404: Not Found"
       },
       {
         "sourceId": "cgiar",
         "source": "CGIAR",
         "status": "success",
         "attempts": 1,
-        "durationMs": 250,
+        "durationMs": 253,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4376,7 +4355,7 @@
         "source": "Intergovernmental Panel on Climate Change",
         "status": "success",
         "attempts": 1,
-        "durationMs": 932,
+        "durationMs": 1493,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4386,7 +4365,7 @@
         "source": "Smithsonian Magazine",
         "status": "success",
         "attempts": 1,
-        "durationMs": 152,
+        "durationMs": 57,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4404,7 +4383,7 @@
     "articleGeneration": {
       "requested": 32,
       "generated": 32,
-      "translated": 1,
+      "translated": 0,
       "failed": 0,
       "chineseArticlesPrepared": 30,
       "foreignArticlesPrepared": 2,
