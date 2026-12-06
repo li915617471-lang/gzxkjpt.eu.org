@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:17:14.750223+00:00",
+  "generatedAt": "2026-12-06T13:37:30.431791+00:00",
   "stories": [
     {
       "id": 1,
@@ -2647,60 +2647,60 @@
       "translatedSourceMaterial": ""
     },
     {
-      "id": 103,
+      "id": 208,
       "category": "科技",
-      "categoryEvidenceScore": 5,
+      "categoryEvidenceScore": 2,
       "categoryScores": {
         "金融": 0,
-        "科技": 9,
+        "科技": 5,
         "工业": 0,
-        "能源": 1,
+        "能源": 4,
         "农业": 0,
-        "人文": 0
+        "人文": 1
       },
-      "categoryClassificationMargin": 8,
+      "categoryClassificationMargin": 1,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "科技前沿观察：机器人声音的起伏变化",
-      "excerpt": "一些最受喜爱的科幻机器人并不使用语言进行交流。相反，R2-D2、瓦力和钢铁巨人等机器人依靠的是功能性声音（哔哔声、嗡嗡声）、转化性声音（其他声音的变体）和情感性声音（传达快乐或悲伤等情感的旋律模式）。 这些哔哔声、音调和旋律可能既可爱又讨人喜欢，但它们也有实用之处，我们在俄勒冈州立大学的社会触觉、辅助机器人和具身化（SHARE）实验室正在研究这些实用之处…",
-      "body": "核心进展\n\n一些最受喜爱的科幻机器人并不使用语言进行交流。相反，R2-D2、瓦力和钢铁巨人等机器人依靠的是功能性声音（哔哔声、嗡嗡声）、转化性声音（其他声音的变体）和情感性声音（传达快乐或悲伤等情感的旋律模式）。 这些哔哔声、音调和旋律可能既可爱又讨人喜欢，但它们也有实用之处，我们在俄勒冈州立大学的社会触觉、辅助机器人和具身化（SHARE）实验室正在研究这些实用之处。可爱的工业机器人井字游戏小窍门：始终从中间的方格开始。 Naomi Fitter 我实验室最早的机器人之一是一款低成本的机器人手臂，它可以与人类对手玩井字棋，以探索在恶作剧式游戏中人们对机器人的社会反应。对于这种极简主义的机器人形态，我们不愿在游戏互动中为系统配备语音功能，而是开始设计实验，以测试其他类型的基于声音的机器人通信。 我们曾预计，改变机器人的自然声音特征会影响机器人的某些方面，例如明显的社交温暖感，但令我们感到惊讶的是，在人类旁观者的反馈中，我们发现这会对机器人的能力和舒适度评分产生积极影响。在下一轮工作中，我们更加感到惊喜，因为我们意外地创造出了可能是世界上最可爱的工业机器人。 我们改变了UR5e机器人的声音特征，使其音调越来越高……。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：电气电子工程师学会科技观察公开资料。版权归原作者或发布机构所有，请以原文为准。",
-      "image": "https://spectrum.ieee.org/media-library/robot-arm-plays-tic-tac-toe-on-a-tablet-screen.png?id=67769337&width=980",
+      "title": "科技前沿观察：APOD：2026年12月6日：帕克号：太阳风的声音",
+      "excerpt": "APOD科学APOD APOD：2026年12月6日：帕克号：……今日APOD归档提交索引搜索日历RSS教育关于讨论APOD每日天文A图探索宇宙！每天都会精选一张我们迷人宇宙的不同图片或照片，并附上一段由专业天文学家撰写的简短说明。要查看此 […]技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来…",
+      "body": "核心进展\n\nAPOD科学APOD APOD：2026年12月6日：帕克号：……今日APOD归档提交索引搜索日历RSS教育关于讨论APOD每日天文A图探索宇宙！每天都会精选一张我们迷人宇宙的不同图片或照片，并附上一段由专业天文学家撰写的简短说明。要查看此 […]。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：美国国家航空航天局公开资料。版权归原作者或发布机构所有，请以原文为准。",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip",
       "imageFallback": "assets/datacenter.jpg",
-      "imageSourceType": "rss",
-      "imageAttribution": "IEEE Spectrum",
-      "originalTitle": "The Ups and Downs of Robot Sounds",
-      "originalExcerpt": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits , which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots Tic-tac-protip: always start with the center square. Naomi Fitter One of the first robots in my lab was a low-cost robotic arm that could play tic-tac-toe against human opponents in order to explore social responses to robots during mischievous gameplay. For this type of minimalist robot form, we were reluctant to equip the system with verbal speech during game interactions, and began designing experiments to test other types of sound-based robot communication. We expected changes to the robot’s natural sound profile to alter aspects of the robot such as apparent social warmth, but were surprised to find positive impacts on robot competence and comfort ratings in input from human onlookers. We were even more surprised in our next round of work , when we accidentally created what might be the world’s most adorable industrial robot. We changed the sound profile of a UR5e robot to make it higher- and higher-pitched in several rounds of work. With growing astonishment, we somehow never found the cap on these accidental enhancements to robot cuteness, which we measured through users rating the robot’s energy, happiness, and warmth. We were certain at some point the influence of higher pitch would transition from endearing to annoying, but it seemed to just keep getting cuter. These early results led us to wonder why more roboticists weren’t thinking about nonverbal robot sound and incorporating it into their…",
-      "source": "IEEE Spectrum",
-      "sourceUrl": "https://spectrum.ieee.org/robot-sounds",
+      "imageSourceType": "source-page",
+      "imageAttribution": "NASA Breaking News",
+      "originalTitle": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "originalExcerpt": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this […]",
+      "source": "NASA Breaking News",
+      "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
       "author": "",
       "language": "zh-CN",
       "sourceLanguage": "en",
-      "confidence": 90,
+      "confidence": 95,
       "time": "待审核",
       "readMinutes": 4,
       "heat": 78,
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "tags": [
         "科技"
       ],
       "status": "review",
-      "collectionSourceId": "ieee-spectrum",
-      "sourceType": "research",
+      "collectionSourceId": "nasa-breaking-news",
+      "sourceType": "official",
       "sourceRegion": "全球",
       "sourceTrustLevel": "authoritative",
-      "originalPublishedAt": "Sat, 05 Dec 2026 14:00:01 +0000",
-      "sourcePublishedAt": "2026-12-05T14:00:01+00:00",
-      "collectedAt": "2026-12-05T20:36:52.890143+00:00",
+      "originalPublishedAt": "Sun, 06 Dec 2026 05:05:00 +0000",
+      "sourcePublishedAt": "2026-12-06T05:05:00+00:00",
+      "collectedAt": "2026-12-06T13:37:30.342307+00:00",
       "freshnessDays": 0,
       "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits , which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots Tic-tac-protip: always start with the center square. Naomi Fitter One of the first robots in my lab was a low-cost robotic arm that could play tic-tac-toe against human opponents in order to explore social responses to robots during mischievous gameplay. For this type of minimalist robot form, we were reluctant to equip the system with verbal speech during game interactions, and began designing experiments to test other types of sound-based robot communication. We expected changes to the robot’s natural sound profile to alter aspects of the robot such as apparent social warmth, but were surprised to find positive impacts on robot competence and comfort ratings in input from human onlookers. We were even more surprised in our next round of work , when we accidentally created what might be the world’s most adorable industrial robot. We changed the sound profile of a UR5e robot to make it higher- and higher-pitched in several rounds of work. With growing astonishment, we somehow never found the cap on these accidental enhancements to robot cuteness, which we measured through users rating the robot’s energy, happiness, and warmth. We were certain at some point the influence of higher pitch would transition from endearing to annoying, but it seemed to just keep getting cuter. These early results led us to wonder why more roboticists weren’t thinking about nonverbal robot sound and incorporating it into their robot designs in ways that were richer and more useful than backup alarms and operating status alerts. Mad with power, we decided that while changing the natural sound profile of robots was a great starting point, our goal should be to make every robot into WALL-E. Or perhaps not every robot, but at least a variety of personal, service, and industrial robots. We selected videos of robots from each category and worked with sound designers to give the robot’s sound profile a makeover, posing important questions to them that included: “Can you change the sound of this robot from the screech of cheap whiny servos that make my ears bleed to something that fills my heart with joy?” Then, we put the less-hatable results to the test. This robot WALL-E-ifictation (or, in more formal terms, introduction of “ character-like ” sound that combines functional sounds like elevator dings with sounds that express emotion) led to greater ratings of robot happiness, social warmth, and competence for every single robot we studied. From Better Sound to ROI Now, if you’re a hardcore roboticist wondering what this means for the grating sounds of your favorite robot, or a robotics entrepreneur wondering if this does anything to your product’s bottom line, fear not! We have insights for you, too. One sound profile that we manipulated in our work was the familiar and unpleasant sound of a TurtleBot 2’s wheels driving on a concrete floor. With the help of a sound designer, we showed that adding pleasant character-like sound to the robot’s naturally-occurring annoying sounds can improve perceptions of the robot’s happiness, energy level, and social warmth. No sound designers on your team? You can still improve your TurtleBot with the help of open-source code from our 2022 RA-L paper . And for you entrepreneurs worried about ROI, we even found that adding to robots’ natural sonic profiles can lead to a gain in financial value . For better or worse, speech-based communication is the norm for many robotic systems, especially humanoids. Is this a good idea? Or, do we lose something when we use full-fledged speech rather than character-like nonverbal sound? One might expect that verbal speech could lead to heightened expectations, or conversely, that the clarity of verbal speech offers a major advantage. Our work does support both of these expectations . We showed study participants videos of a Stretch RE2 robot picking up objects with either character-like (nonverbal) sound or added speech . Our findings show that if you look only at the people’s opinions after viewing each video, competence and trust ratings for a verbal robot are best. However, if you look at changes in perception of the robot over time in each respective sound condition, we see more initially inflated views of verbal robots’ competence and trustworthiness. Verbal speech is easy to decode for humans who also use verbal speech to communicate, but there was less disappointment with the nonverbal sound case, perhaps stemming from a better-calibrated impression of robot abilities. All it takes is a little zboop to keep humans from getting disappointed with mediocre robots. Naomi Fitter Whether you’re a robotics professional or simply robo-curious, these robot sound findings can help you consider natural and modified robot sounds in a new light. Nonverbal sound alone, in several different forms, can indeed enhance aspects of robotic systems from social warmth to apparent competence and value. When thinking about the tradeoff between nonverbal and verbal robot sound, verbal communication can be great in short-term interactions, especially when one needs to communicate a lot very quickly, but nonverbal robot sound can support more consistent opinions of robots over time. We hope that our findings will help roboticists think twice before defaulting to the verbal communication that is so common for social, personal, and service robots. We are excited for a future with a richer variety of sound in…",
+      "sourceMaterial": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this […]",
       "sourceMaterialType": "rss",
-      "translatedSourceTitle": "机器人声音的起伏变化",
-      "translatedSourceMaterial": "一些最受喜爱的科幻机器人并不使用语言进行交流。相反，R2-D2、瓦力和钢铁巨人等机器人依靠的是功能性声音（哔哔声、嗡嗡声）、转化性声音（其他声音的变体）和情感性声音（传达快乐或悲伤等情感的旋律模式）。 这些哔哔声、音调和旋律可能既可爱又讨人喜欢，但它们也有实用之处，我们在俄勒冈州立大学的社会触觉、辅助机器人和具身化（SHARE）实验室正在研究这些实用之处。可爱的工业机器人井字游戏小窍门：始终从中间的方格开始。 Naomi Fitter 我实验室最早的机器人之一是一款低成本的机器人手臂，它可以与人类对手玩井字棋，以探索在恶作剧式游戏中人们对机器人的社会反应。对于这种极简主义的机器人形态，我们不愿在游戏互动中为系统配备语音功能，而是开始设计实验，以测试其他类型的基于声音的机器人通信。 我们曾预计，改变机器人的自然声音特征会影响机器人的某些方面，例如明显的社交温暖感，但令我们感到惊讶的是，在人类旁观者的反馈中，我们发现这会对机器人的能力和舒适度评分产生积极影响。在下一轮工作中，我们更加感到惊喜，因为我们意外地创造出了可能是世界上最可爱的工业机器人。 我们改变了UR5e机器人的声音特征，使其音调越来越高……",
+      "translatedSourceTitle": "APOD：2026年12月6日：帕克号：太阳风的声音",
+      "translatedSourceMaterial": "APOD科学APOD APOD：2026年12月6日：帕克号：……今日APOD归档提交索引搜索日历RSS教育关于讨论APOD每日天文A图探索宇宙！每天都会精选一张我们迷人宇宙的不同图片或照片，并附上一段由专业天文学家撰写的简短说明。要查看此 […]",
       "translationProvider": "MyMemory 公共翻译服务",
       "translationMode": "machine-translation",
       "contentGenerationFallbackReason": "Expecting value: line 1 column 1 (char 0)",
       "contentGenerationMode": "source-grounded-structured-fallback",
-      "contentCharacterCount": 1308
+      "contentCharacterCount": 955
     },
     {
       "id": 115,
@@ -2969,34 +2969,34 @@
       "translatedSourceMaterial": ""
     },
     {
-      "id": 213,
+      "id": 103,
       "category": "科技",
-      "categoryEvidenceScore": 2,
+      "categoryEvidenceScore": 5,
       "categoryScores": {
         "金融": 0,
-        "科技": 5,
+        "科技": 9,
         "工业": 0,
-        "能源": 0,
+        "能源": 1,
         "农业": 0,
-        "人文": 1
+        "人文": 0
       },
-      "categoryClassificationMargin": 4,
+      "categoryClassificationMargin": 8,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "科技前沿观察：APOD：2026年12月5日 – 信使号的第一天",
-      "excerpt": "APOD科学APODAPOD：2026年12月5日–…今日APOD归档投稿索引搜索日历RSS教育关于讨论APOD每日天文A图探索宇宙！每天都会精选一张我们迷人宇宙的不同图片或照片，并附上一名专业天文学家撰写的简短说明。信使号的第一天 […]技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来…",
-      "body": "核心进展\n\nAPOD科学APODAPOD：2026年12月5日–…今日APOD归档投稿索引搜索日历RSS教育关于讨论APOD每日天文A图探索宇宙！每天都会精选一张我们迷人宇宙的不同图片或照片，并附上一名专业天文学家撰写的简短说明。信使号的第一天 […]。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：美国国家航空航天局公开资料。版权归原作者或发布机构所有，请以原文为准。",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
+      "title": "科技前沿观察：机器人声音的起伏变化",
+      "excerpt": "一些最受喜爱的科幻机器人并不使用语言进行交流。相反，R2-D2、瓦力和钢铁巨人等机器人依靠的是功能性声音（哔哔声、嗡嗡声）、转化性声音（其他声音的变体）和情感性声音（传达快乐或悲伤等情感的旋律模式）。 这些哔哔声、音调和旋律可能既可爱又讨人喜欢，但它们也有实用之处，我们在俄勒冈州立大学的社会触觉、辅助机器人和具身化（SHARE）实验室正在研究这些实用之处…",
+      "body": "核心进展\n\n一些最受喜爱的科幻机器人并不使用语言进行交流。相反，R2-D2、瓦力和钢铁巨人等机器人依靠的是功能性声音（哔哔声、嗡嗡声）、转化性声音（其他声音的变体）和情感性声音（传达快乐或悲伤等情感的旋律模式）。 这些哔哔声、音调和旋律可能既可爱又讨人喜欢，但它们也有实用之处，我们在俄勒冈州立大学的社会触觉、辅助机器人和具身化（SHARE）实验室正在研究这些实用之处。可爱的工业机器人井字游戏小窍门：始终从中间的方格开始。 Naomi Fitter 我实验室最早的机器人之一是一款低成本的机器人手臂，它可以与人类对手玩井字棋，以探索在恶作剧式游戏中人们对机器人的社会反应。对于这种极简主义的机器人形态，我们不愿在游戏互动中为系统配备语音功能，而是开始设计实验，以测试其他类型的基于声音的机器人通信。 我们曾预计，改变机器人的自然声音特征会影响机器人的某些方面，例如明显的社交温暖感，但令我们感到惊讶的是，在人类旁观者的反馈中，我们发现这会对机器人的能力和舒适度评分产生积极影响。在下一轮工作中，我们更加感到惊喜，因为我们意外地创造出了可能是世界上最可爱的工业机器人。 我们改变了UR5e机器人的声音特征，使其音调越来越高……。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：电气电子工程师学会科技观察公开资料。版权归原作者或发布机构所有，请以原文为准。",
+      "image": "https://spectrum.ieee.org/media-library/robot-arm-plays-tic-tac-toe-on-a-tablet-screen.png?id=67769337&width=980",
       "imageFallback": "assets/datacenter.jpg",
       "imageSourceType": "rss",
-      "imageAttribution": "NASA Breaking News",
-      "originalTitle": "APOD: 2026 December 5 – MESSENGER’s First Day",
-      "originalExcerpt": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day […]",
-      "source": "NASA Breaking News",
-      "sourceUrl": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "imageAttribution": "IEEE Spectrum",
+      "originalTitle": "The Ups and Downs of Robot Sounds",
+      "originalExcerpt": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits , which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots Tic-tac-protip: always start with the center square. Naomi Fitter One of the first robots in my lab was a low-cost robotic arm that could play tic-tac-toe against human opponents in order to explore social responses to robots during mischievous gameplay. For this type of minimalist robot form, we were reluctant to equip the system with verbal speech during game interactions, and began designing experiments to test other types of sound-based robot communication. We expected changes to the robot’s natural sound profile to alter aspects of the robot such as apparent social warmth, but were surprised to find positive impacts on robot competence and comfort ratings in input from human onlookers. We were even more surprised in our next round of work , when we accidentally created what might be the world’s most adorable industrial robot. We changed the sound profile of a UR5e robot to make it higher- and higher-pitched in several rounds of work. With growing astonishment, we somehow never found the cap on these accidental enhancements to robot cuteness, which we measured through users rating the robot’s energy, happiness, and warmth. We were certain at some point the influence of higher pitch would transition from endearing to annoying, but it seemed to just keep getting cuter. These early results led us to wonder why more roboticists weren’t thinking about nonverbal robot sound and incorporating it into their…",
+      "source": "IEEE Spectrum",
+      "sourceUrl": "https://spectrum.ieee.org/robot-sounds",
       "author": "",
       "language": "zh-CN",
       "sourceLanguage": "en",
-      "confidence": 95,
+      "confidence": 90,
       "time": "待审核",
       "readMinutes": 4,
       "heat": 78,
@@ -3005,24 +3005,24 @@
         "科技"
       ],
       "status": "review",
-      "collectionSourceId": "nasa-breaking-news",
-      "sourceType": "official",
+      "collectionSourceId": "ieee-spectrum",
+      "sourceType": "research",
       "sourceRegion": "全球",
       "sourceTrustLevel": "authoritative",
-      "originalPublishedAt": "Sat, 05 Dec 2026 05:05:00 +0000",
-      "sourcePublishedAt": "2026-12-05T05:05:00+00:00",
-      "collectedAt": "2026-12-05T20:36:53.417789+00:00",
+      "originalPublishedAt": "Sat, 05 Dec 2026 14:00:01 +0000",
+      "sourcePublishedAt": "2026-12-05T14:00:01+00:00",
+      "collectedAt": "2026-12-05T20:36:52.890143+00:00",
       "freshnessDays": 0,
       "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day […]",
+      "sourceMaterial": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits , which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots Tic-tac-protip: always start with the center square. Naomi Fitter One of the first robots in my lab was a low-cost robotic arm that could play tic-tac-toe against human opponents in order to explore social responses to robots during mischievous gameplay. For this type of minimalist robot form, we were reluctant to equip the system with verbal speech during game interactions, and began designing experiments to test other types of sound-based robot communication. We expected changes to the robot’s natural sound profile to alter aspects of the robot such as apparent social warmth, but were surprised to find positive impacts on robot competence and comfort ratings in input from human onlookers. We were even more surprised in our next round of work , when we accidentally created what might be the world’s most adorable industrial robot. We changed the sound profile of a UR5e robot to make it higher- and higher-pitched in several rounds of work. With growing astonishment, we somehow never found the cap on these accidental enhancements to robot cuteness, which we measured through users rating the robot’s energy, happiness, and warmth. We were certain at some point the influence of higher pitch would transition from endearing to annoying, but it seemed to just keep getting cuter. These early results led us to wonder why more roboticists weren’t thinking about nonverbal robot sound and incorporating it into their robot designs in ways that were richer and more useful than backup alarms and operating status alerts. Mad with power, we decided that while changing the natural sound profile of robots was a great starting point, our goal should be to make every robot into WALL-E. Or perhaps not every robot, but at least a variety of personal, service, and industrial robots. We selected videos of robots from each category and worked with sound designers to give the robot’s sound profile a makeover, posing important questions to them that included: “Can you change the sound of this robot from the screech of cheap whiny servos that make my ears bleed to something that fills my heart with joy?” Then, we put the less-hatable results to the test. This robot WALL-E-ifictation (or, in more formal terms, introduction of “ character-like ” sound that combines functional sounds like elevator dings with sounds that express emotion) led to greater ratings of robot happiness, social warmth, and competence for every single robot we studied. From Better Sound to ROI Now, if you’re a hardcore roboticist wondering what this means for the grating sounds of your favorite robot, or a robotics entrepreneur wondering if this does anything to your product’s bottom line, fear not! We have insights for you, too. One sound profile that we manipulated in our work was the familiar and unpleasant sound of a TurtleBot 2’s wheels driving on a concrete floor. With the help of a sound designer, we showed that adding pleasant character-like sound to the robot’s naturally-occurring annoying sounds can improve perceptions of the robot’s happiness, energy level, and social warmth. No sound designers on your team? You can still improve your TurtleBot with the help of open-source code from our 2022 RA-L paper . And for you entrepreneurs worried about ROI, we even found that adding to robots’ natural sonic profiles can lead to a gain in financial value . For better or worse, speech-based communication is the norm for many robotic systems, especially humanoids. Is this a good idea? Or, do we lose something when we use full-fledged speech rather than character-like nonverbal sound? One might expect that verbal speech could lead to heightened expectations, or conversely, that the clarity of verbal speech offers a major advantage. Our work does support both of these expectations . We showed study participants videos of a Stretch RE2 robot picking up objects with either character-like (nonverbal) sound or added speech . Our findings show that if you look only at the people’s opinions after viewing each video, competence and trust ratings for a verbal robot are best. However, if you look at changes in perception of the robot over time in each respective sound condition, we see more initially inflated views of verbal robots’ competence and trustworthiness. Verbal speech is easy to decode for humans who also use verbal speech to communicate, but there was less disappointment with the nonverbal sound case, perhaps stemming from a better-calibrated impression of robot abilities. All it takes is a little zboop to keep humans from getting disappointed with mediocre robots. Naomi Fitter Whether you’re a robotics professional or simply robo-curious, these robot sound findings can help you consider natural and modified robot sounds in a new light. Nonverbal sound alone, in several different forms, can indeed enhance aspects of robotic systems from social warmth to apparent competence and value. When thinking about the tradeoff between nonverbal and verbal robot sound, verbal communication can be great in short-term interactions, especially when one needs to communicate a lot very quickly, but nonverbal robot sound can support more consistent opinions of robots over time. We hope that our findings will help roboticists think twice before defaulting to the verbal communication that is so common for social, personal, and service robots. We are excited for a future with a richer variety of sound in…",
       "sourceMaterialType": "rss",
-      "translatedSourceTitle": "APOD：2026年12月5日 – 信使号的第一天",
-      "translatedSourceMaterial": "APOD科学APODAPOD：2026年12月5日–…今日APOD归档投稿索引搜索日历RSS教育关于讨论APOD每日天文A图探索宇宙！每天都会精选一张我们迷人宇宙的不同图片或照片，并附上一名专业天文学家撰写的简短说明。信使号的第一天 […]",
+      "translatedSourceTitle": "机器人声音的起伏变化",
+      "translatedSourceMaterial": "一些最受喜爱的科幻机器人并不使用语言进行交流。相反，R2-D2、瓦力和钢铁巨人等机器人依靠的是功能性声音（哔哔声、嗡嗡声）、转化性声音（其他声音的变体）和情感性声音（传达快乐或悲伤等情感的旋律模式）。 这些哔哔声、音调和旋律可能既可爱又讨人喜欢，但它们也有实用之处，我们在俄勒冈州立大学的社会触觉、辅助机器人和具身化（SHARE）实验室正在研究这些实用之处。可爱的工业机器人井字游戏小窍门：始终从中间的方格开始。 Naomi Fitter 我实验室最早的机器人之一是一款低成本的机器人手臂，它可以与人类对手玩井字棋，以探索在恶作剧式游戏中人们对机器人的社会反应。对于这种极简主义的机器人形态，我们不愿在游戏互动中为系统配备语音功能，而是开始设计实验，以测试其他类型的基于声音的机器人通信。 我们曾预计，改变机器人的自然声音特征会影响机器人的某些方面，例如明显的社交温暖感，但令我们感到惊讶的是，在人类旁观者的反馈中，我们发现这会对机器人的能力和舒适度评分产生积极影响。在下一轮工作中，我们更加感到惊喜，因为我们意外地创造出了可能是世界上最可爱的工业机器人。 我们改变了UR5e机器人的声音特征，使其音调越来越高……",
       "translationProvider": "MyMemory 公共翻译服务",
       "translationMode": "machine-translation",
       "contentGenerationFallbackReason": "Expecting value: line 1 column 1 (char 0)",
       "contentGenerationMode": "source-grounded-structured-fallback",
-      "contentCharacterCount": 954
+      "contentCharacterCount": 1308
     },
     {
       "id": 117,
@@ -3984,22 +3984,26 @@
       "error": "订阅未返回可解析条目"
     },
     {
+      "source": "中国数字科技馆",
+      "error": "连续 2 次请求失败（42400ms）：<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
       "source": "European Space Agency Science & Exploration",
-      "error": "连续 2 次请求失败（2392ms）：HTTP Error 404: Not Found"
+      "error": "连续 2 次请求失败（2389ms）：HTTP Error 404: Not Found"
     }
   ],
   "collection": {
-    "id": "2026-12-06T03:17:14.750223+00:00",
-    "startedAt": "2026-12-06T03:16:58.495218+00:00",
-    "finishedAt": "2026-12-06T03:17:14.750223+00:00",
+    "id": "2026-12-06T13:37:30.431791+00:00",
+    "startedAt": "2026-12-06T13:36:35.617224+00:00",
+    "finishedAt": "2026-12-06T13:37:30.431791+00:00",
     "status": "partial",
     "sourcesTotal": 36,
-    "sourcesSucceeded": 34,
-    "sourcesFailed": 2,
-    "fetched": 330,
-    "added": 245,
+    "sourcesSucceeded": 33,
+    "sourcesFailed": 3,
+    "fetched": 324,
+    "added": 240,
     "duplicates": 51,
-    "invalid": 1,
+    "invalid": 0,
     "staleSkipped": 33,
     "maxSourceAgeDays": 45,
     "errors": [
@@ -4008,8 +4012,12 @@
         "error": "订阅未返回可解析条目"
       },
       {
+        "source": "中国数字科技馆",
+        "error": "连续 2 次请求失败（42400ms）：<urlopen error _ssl.c:994: The handshake operation timed out>"
+      },
+      {
         "source": "European Space Agency Science & Exploration",
-        "error": "连续 2 次请求失败（2392ms）：HTTP Error 404: Not Found"
+        "error": "连续 2 次请求失败（2389ms）：HTTP Error 404: Not Found"
       }
     ],
     "sourceResults": [
@@ -4018,7 +4026,7 @@
         "source": "中国人民银行",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1336,
+        "durationMs": 2206,
         "fetched": 10,
         "added": 3,
         "duplicates": 7
@@ -4028,7 +4036,7 @@
         "source": "中华人民共和国科学技术部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1230,
+        "durationMs": 1572,
         "fetched": 10,
         "added": 6,
         "duplicates": 4
@@ -4038,7 +4046,7 @@
         "source": "中国科学院",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1769,
+        "durationMs": 2265,
         "fetched": 10,
         "added": 5,
         "duplicates": 5
@@ -4048,7 +4056,7 @@
         "source": "中华人民共和国国家发展和改革委员会",
         "status": "success",
         "attempts": 1,
-        "durationMs": 923,
+        "durationMs": 487,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4058,7 +4066,7 @@
         "source": "中央广播电视总台《创新进行时》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1308,
+        "durationMs": 746,
         "fetched": 10,
         "added": 7,
         "duplicates": 3
@@ -4068,7 +4076,7 @@
         "source": "中央广播电视总台《透视新科技》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1249,
+        "durationMs": 898,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4078,7 +4086,7 @@
         "source": "中央广播电视总台《地理·中国》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1291,
+        "durationMs": 907,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4088,7 +4096,7 @@
         "source": "中央广播电视总台《探索·发现》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1148,
+        "durationMs": 744,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4098,7 +4106,7 @@
         "source": "中央广播电视总台《百家讲坛》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 659,
+        "durationMs": 1278,
         "fetched": 10,
         "added": 7,
         "duplicates": 1
@@ -4108,7 +4116,7 @@
         "source": "科普中国",
         "status": "failed",
         "attempts": 1,
-        "durationMs": 3650,
+        "durationMs": 4089,
         "fetched": 0,
         "added": 0,
         "duplicates": 0,
@@ -4117,19 +4125,20 @@
       {
         "sourceId": "china-digital-science-museum-video",
         "source": "中国数字科技馆",
-        "status": "success",
-        "attempts": 1,
-        "durationMs": 2209,
-        "fetched": 6,
-        "added": 5,
-        "duplicates": 0
+        "status": "failed",
+        "attempts": 2,
+        "durationMs": 42400,
+        "fetched": 0,
+        "added": 0,
+        "duplicates": 0,
+        "error": "连续 2 次请求失败（42400ms）：<urlopen error _ssl.c:994: The handshake operation timed out>"
       },
       {
         "sourceId": "china-stats-releases",
         "source": "中华人民共和国国家统计局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 4065,
+        "durationMs": 6617,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4139,7 +4148,7 @@
         "source": "中华人民共和国国家能源局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1473,
+        "durationMs": 1766,
         "fetched": 10,
         "added": 5,
         "duplicates": 5
@@ -4149,7 +4158,7 @@
         "source": "中华人民共和国农业农村部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2108,
+        "durationMs": 1983,
         "fetched": 10,
         "added": 3,
         "duplicates": 7
@@ -4159,7 +4168,7 @@
         "source": "中华人民共和国文化和旅游部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2057,
+        "durationMs": 1776,
         "fetched": 10,
         "added": 5,
         "duplicates": 2
@@ -4169,7 +4178,7 @@
         "source": "MIT Technology Review",
         "status": "success",
         "attempts": 1,
-        "durationMs": 127,
+        "durationMs": 76,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4179,7 +4188,7 @@
         "source": "IEEE Spectrum",
         "status": "success",
         "attempts": 1,
-        "durationMs": 140,
+        "durationMs": 113,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4189,7 +4198,7 @@
         "source": "Manufacturing Dive",
         "status": "success",
         "attempts": 1,
-        "durationMs": 105,
+        "durationMs": 73,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4199,7 +4208,7 @@
         "source": "Semiconductor Engineering",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1031,
+        "durationMs": 987,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4209,7 +4218,7 @@
         "source": "Global Ag Tech Initiative",
         "status": "success",
         "attempts": 1,
-        "durationMs": 293,
+        "durationMs": 532,
         "fetched": 10,
         "added": 9,
         "duplicates": 0
@@ -4219,7 +4228,7 @@
         "source": "Open Culture",
         "status": "success",
         "attempts": 1,
-        "durationMs": 710,
+        "durationMs": 341,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4229,7 +4238,7 @@
         "source": "European Central Bank",
         "status": "success",
         "attempts": 1,
-        "durationMs": 588,
+        "durationMs": 466,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4239,7 +4248,7 @@
         "source": "U.S. Energy Information Administration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 149,
+        "durationMs": 110,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4249,7 +4258,7 @@
         "source": "U.S. Federal Reserve",
         "status": "success",
         "attempts": 1,
-        "durationMs": 101,
+        "durationMs": 53,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4259,7 +4268,7 @@
         "source": "Bank for International Settlements",
         "status": "success",
         "attempts": 1,
-        "durationMs": 611,
+        "durationMs": 344,
         "fetched": 4,
         "added": 4,
         "duplicates": 0
@@ -4269,7 +4278,7 @@
         "source": "U.S. National Science Foundation",
         "status": "success",
         "attempts": 1,
-        "durationMs": 204,
+        "durationMs": 124,
         "fetched": 10,
         "added": 8,
         "duplicates": 0
@@ -4279,7 +4288,7 @@
         "source": "U.S. National Institute of Standards and Technology",
         "status": "success",
         "attempts": 1,
-        "durationMs": 75,
+        "durationMs": 49,
         "fetched": 10,
         "added": 5,
         "duplicates": 0
@@ -4289,7 +4298,7 @@
         "source": "U.S. Department of Energy",
         "status": "success",
         "attempts": 1,
-        "durationMs": 111,
+        "durationMs": 249,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4299,7 +4308,7 @@
         "source": "USDA Agricultural Research Service",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2274,
+        "durationMs": 372,
         "fetched": 10,
         "added": 2,
         "duplicates": 0
@@ -4309,7 +4318,7 @@
         "source": "National Association of Manufacturers",
         "status": "success",
         "attempts": 1,
-        "durationMs": 292,
+        "durationMs": 325,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4319,7 +4328,7 @@
         "source": "Harvard Gazette Arts & Humanities",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1510,
+        "durationMs": 237,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4329,7 +4338,7 @@
         "source": "NASA Breaking News",
         "status": "success",
         "attempts": 1,
-        "durationMs": 316,
+        "durationMs": 76,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4339,18 +4348,18 @@
         "source": "European Space Agency Science & Exploration",
         "status": "failed",
         "attempts": 2,
-        "durationMs": 2392,
+        "durationMs": 2389,
         "fetched": 0,
         "added": 0,
         "duplicates": 0,
-        "error": "连续 2 次请求失败（2392ms）：HTTP Error 404: Not Found"
+        "error": "连续 2 次请求失败（2389ms）：HTTP Error 404: Not Found"
       },
       {
         "sourceId": "cgiar",
         "source": "CGIAR",
         "status": "success",
         "attempts": 1,
-        "durationMs": 139,
+        "durationMs": 322,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4360,7 +4369,7 @@
         "source": "Intergovernmental Panel on Climate Change",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1488,
+        "durationMs": 899,
         "fetched": 10,
         "added": 8,
         "duplicates": 0
@@ -4370,7 +4379,7 @@
         "source": "Smithsonian Magazine",
         "status": "success",
         "attempts": 1,
-        "durationMs": 124,
+        "durationMs": 86,
         "fetched": 10,
         "added": 7,
         "duplicates": 3
@@ -4388,7 +4397,7 @@
     "articleGeneration": {
       "requested": 32,
       "generated": 32,
-      "translated": 0,
+      "translated": 1,
       "failed": 0,
       "chineseArticlesPrepared": 30,
       "foreignArticlesPrepared": 2,
