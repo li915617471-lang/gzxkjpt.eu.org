@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:37:30.431791+00:00",
+  "generatedAt": "2026-12-06T21:55:39.687689+00:00",
   "stories": [
     {
       "id": 1,
@@ -3984,27 +3984,23 @@
       "error": "订阅未返回可解析条目"
     },
     {
-      "source": "中国数字科技馆",
-      "error": "连续 2 次请求失败（42400ms）：<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
       "source": "European Space Agency Science & Exploration",
-      "error": "连续 2 次请求失败（2389ms）：HTTP Error 404: Not Found"
+      "error": "连续 2 次请求失败（2138ms）：HTTP Error 404: Not Found"
     }
   ],
   "collection": {
-    "id": "2026-12-06T13:37:30.431791+00:00",
-    "startedAt": "2026-12-06T13:36:35.617224+00:00",
-    "finishedAt": "2026-12-06T13:37:30.431791+00:00",
+    "id": "2026-12-06T21:55:39.687689+00:00",
+    "startedAt": "2026-12-06T21:55:05.016006+00:00",
+    "finishedAt": "2026-12-06T21:55:39.687689+00:00",
     "status": "partial",
     "sourcesTotal": 36,
-    "sourcesSucceeded": 33,
-    "sourcesFailed": 3,
-    "fetched": 324,
-    "added": 240,
+    "sourcesSucceeded": 34,
+    "sourcesFailed": 2,
+    "fetched": 330,
+    "added": 244,
     "duplicates": 51,
-    "invalid": 0,
-    "staleSkipped": 33,
+    "invalid": 1,
+    "staleSkipped": 34,
     "maxSourceAgeDays": 45,
     "errors": [
       {
@@ -4012,12 +4008,8 @@
         "error": "订阅未返回可解析条目"
       },
       {
-        "source": "中国数字科技馆",
-        "error": "连续 2 次请求失败（42400ms）：<urlopen error _ssl.c:994: The handshake operation timed out>"
-      },
-      {
         "source": "European Space Agency Science & Exploration",
-        "error": "连续 2 次请求失败（2389ms）：HTTP Error 404: Not Found"
+        "error": "连续 2 次请求失败（2138ms）：HTTP Error 404: Not Found"
       }
     ],
     "sourceResults": [
@@ -4026,7 +4018,7 @@
         "source": "中国人民银行",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2206,
+        "durationMs": 1208,
         "fetched": 10,
         "added": 3,
         "duplicates": 7
@@ -4036,7 +4028,7 @@
         "source": "中华人民共和国科学技术部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1572,
+        "durationMs": 1442,
         "fetched": 10,
         "added": 6,
         "duplicates": 4
@@ -4046,7 +4038,7 @@
         "source": "中国科学院",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2265,
+        "durationMs": 2306,
         "fetched": 10,
         "added": 5,
         "duplicates": 5
@@ -4056,7 +4048,7 @@
         "source": "中华人民共和国国家发展和改革委员会",
         "status": "success",
         "attempts": 1,
-        "durationMs": 487,
+        "durationMs": 607,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4066,7 +4058,7 @@
         "source": "中央广播电视总台《创新进行时》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 746,
+        "durationMs": 797,
         "fetched": 10,
         "added": 7,
         "duplicates": 3
@@ -4076,7 +4068,7 @@
         "source": "中央广播电视总台《透视新科技》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 898,
+        "durationMs": 862,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4086,7 +4078,7 @@
         "source": "中央广播电视总台《地理·中国》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 907,
+        "durationMs": 855,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4096,7 +4088,7 @@
         "source": "中央广播电视总台《探索·发现》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 744,
+        "durationMs": 912,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4106,7 +4098,7 @@
         "source": "中央广播电视总台《百家讲坛》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1278,
+        "durationMs": 664,
         "fetched": 10,
         "added": 7,
         "duplicates": 1
@@ -4116,7 +4108,7 @@
         "source": "科普中国",
         "status": "failed",
         "attempts": 1,
-        "durationMs": 4089,
+        "durationMs": 3209,
         "fetched": 0,
         "added": 0,
         "duplicates": 0,
@@ -4125,20 +4117,19 @@
       {
         "sourceId": "china-digital-science-museum-video",
         "source": "中国数字科技馆",
-        "status": "failed",
-        "attempts": 2,
-        "durationMs": 42400,
-        "fetched": 0,
-        "added": 0,
-        "duplicates": 0,
-        "error": "连续 2 次请求失败（42400ms）：<urlopen error _ssl.c:994: The handshake operation timed out>"
+        "status": "success",
+        "attempts": 1,
+        "durationMs": 2604,
+        "fetched": 6,
+        "added": 5,
+        "duplicates": 0
       },
       {
         "sourceId": "china-stats-releases",
         "source": "中华人民共和国国家统计局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 6617,
+        "durationMs": 2486,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4148,7 +4139,7 @@
         "source": "中华人民共和国国家能源局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1766,
+        "durationMs": 914,
         "fetched": 10,
         "added": 5,
         "duplicates": 5
@@ -4157,8 +4148,8 @@
         "sourceId": "china-moa-news",
         "source": "中华人民共和国农业农村部",
         "status": "success",
-        "attempts": 1,
-        "durationMs": 1983,
+        "attempts": 2,
+        "durationMs": 22938,
         "fetched": 10,
         "added": 3,
         "duplicates": 7
@@ -4168,7 +4159,7 @@
         "source": "中华人民共和国文化和旅游部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1776,
+        "durationMs": 1240,
         "fetched": 10,
         "added": 5,
         "duplicates": 2
@@ -4178,7 +4169,7 @@
         "source": "MIT Technology Review",
         "status": "success",
         "attempts": 1,
-        "durationMs": 76,
+        "durationMs": 47,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4188,7 +4179,7 @@
         "source": "IEEE Spectrum",
         "status": "success",
         "attempts": 1,
-        "durationMs": 113,
+        "durationMs": 487,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4198,7 +4189,7 @@
         "source": "Manufacturing Dive",
         "status": "success",
         "attempts": 1,
-        "durationMs": 73,
+        "durationMs": 72,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4208,7 +4199,7 @@
         "source": "Semiconductor Engineering",
         "status": "success",
         "attempts": 1,
-        "durationMs": 987,
+        "durationMs": 1094,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4218,7 +4209,7 @@
         "source": "Global Ag Tech Initiative",
         "status": "success",
         "attempts": 1,
-        "durationMs": 532,
+        "durationMs": 87,
         "fetched": 10,
         "added": 9,
         "duplicates": 0
@@ -4228,7 +4219,7 @@
         "source": "Open Culture",
         "status": "success",
         "attempts": 1,
-        "durationMs": 341,
+        "durationMs": 342,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4238,7 +4229,7 @@
         "source": "European Central Bank",
         "status": "success",
         "attempts": 1,
-        "durationMs": 466,
+        "durationMs": 487,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4248,7 +4239,7 @@
         "source": "U.S. Energy Information Administration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 110,
+        "durationMs": 4845,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4258,7 +4249,7 @@
         "source": "U.S. Federal Reserve",
         "status": "success",
         "attempts": 1,
-        "durationMs": 53,
+        "durationMs": 67,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4268,7 +4259,7 @@
         "source": "Bank for International Settlements",
         "status": "success",
         "attempts": 1,
-        "durationMs": 344,
+        "durationMs": 524,
         "fetched": 4,
         "added": 4,
         "duplicates": 0
@@ -4278,7 +4269,7 @@
         "source": "U.S. National Science Foundation",
         "status": "success",
         "attempts": 1,
-        "durationMs": 124,
+        "durationMs": 183,
         "fetched": 10,
         "added": 8,
         "duplicates": 0
@@ -4288,7 +4279,7 @@
         "source": "U.S. National Institute of Standards and Technology",
         "status": "success",
         "attempts": 1,
-        "durationMs": 49,
+        "durationMs": 58,
         "fetched": 10,
         "added": 5,
         "duplicates": 0
@@ -4298,7 +4289,7 @@
         "source": "U.S. Department of Energy",
         "status": "success",
         "attempts": 1,
-        "durationMs": 249,
+        "durationMs": 76,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4308,7 +4299,7 @@
         "source": "USDA Agricultural Research Service",
         "status": "success",
         "attempts": 1,
-        "durationMs": 372,
+        "durationMs": 324,
         "fetched": 10,
         "added": 2,
         "duplicates": 0
@@ -4318,7 +4309,7 @@
         "source": "National Association of Manufacturers",
         "status": "success",
         "attempts": 1,
-        "durationMs": 325,
+        "durationMs": 397,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4328,9 +4319,9 @@
         "source": "Harvard Gazette Arts & Humanities",
         "status": "success",
         "attempts": 1,
-        "durationMs": 237,
+        "durationMs": 103,
         "fetched": 10,
-        "added": 10,
+        "added": 9,
         "duplicates": 0
       },
       {
@@ -4338,7 +4329,7 @@
         "source": "NASA Breaking News",
         "status": "success",
         "attempts": 1,
-        "durationMs": 76,
+        "durationMs": 187,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4348,18 +4339,18 @@
         "source": "European Space Agency Science & Exploration",
         "status": "failed",
         "attempts": 2,
-        "durationMs": 2389,
+        "durationMs": 2138,
         "fetched": 0,
         "added": 0,
         "duplicates": 0,
-        "error": "连续 2 次请求失败（2389ms）：HTTP Error 404: Not Found"
+        "error": "连续 2 次请求失败（2138ms）：HTTP Error 404: Not Found"
       },
       {
         "sourceId": "cgiar",
         "source": "CGIAR",
         "status": "success",
         "attempts": 1,
-        "durationMs": 322,
+        "durationMs": 479,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4369,7 +4360,7 @@
         "source": "Intergovernmental Panel on Climate Change",
         "status": "success",
         "attempts": 1,
-        "durationMs": 899,
+        "durationMs": 904,
         "fetched": 10,
         "added": 8,
         "duplicates": 0
@@ -4379,7 +4370,7 @@
         "source": "Smithsonian Magazine",
         "status": "success",
         "attempts": 1,
-        "durationMs": 86,
+        "durationMs": 149,
         "fetched": 10,
         "added": 7,
         "duplicates": 3
@@ -4397,7 +4388,7 @@
     "articleGeneration": {
       "requested": 32,
       "generated": 32,
-      "translated": 1,
+      "translated": 0,
       "failed": 0,
       "chineseArticlesPrepared": 30,
       "foreignArticlesPrepared": 2,
