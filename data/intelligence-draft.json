@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:11:07.807777+00:00",
+  "generatedAt": "2026-12-18T01:30:09.082728+00:00",
   "stories": [
     {
       "id": 1,
@@ -2602,7 +2602,7 @@
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the…",
       "excerpt": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "body": "核心信息\n\n该条目来自公开订阅源，尚待编辑补充中文摘要。\n\n编辑状态\n\n这是一条属于“金融”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。\n\n简要来源\n\n本资料来自“美国联邦储备委员会”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
+      "body": "核心信息 该条目来自公开订阅源，尚待编辑补充中文摘要。 编辑状态 这是一条属于“金融”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“美国联邦储备委员会”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
       "image": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg",
       "imageFallback": "assets/network.jpg",
       "imageSourceType": "source-page",
@@ -2632,28 +2632,30 @@
       "collectedAt": "2026-12-17T22:11:07.591788+00:00",
       "freshnessDays": 0,
       "reviewNote": "正文未达到 800 字公开标准，仅保留在待审核区",
-      "sourceMaterial": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy The Federal Reserve Board on Thursday invited comment on a proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect ch",
+      "sourceMaterial": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy The Federal Reserve Board on Thursday invited comment on a proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect ch The Federal Reserve Board on Thursday invited comment on a proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect ch",
       "sourceMaterialType": "rss",
       "contentGenerationMode": "pending-editorial-expansion",
-      "contentGenerationError": "公开翻译服务不可用：HTTP Error 429: Too Many Requests"
+      "contentGenerationError": "外文来源未取得完整中文译文",
+      "translatedSourceTitle": "",
+      "translatedSourceMaterial": ""
     },
     {
       "id": 195,
       "category": "科技",
-      "categoryEvidenceScore": 4,
+      "categoryEvidenceScore": 5,
       "categoryScores": {
         "金融": 0,
-        "科技": 5,
-        "工业": 3,
+        "科技": 6,
+        "工业": 4,
         "能源": 0,
         "农业": 0,
         "人文": 0
       },
       "categoryClassificationMargin": 2,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "Samsung to Build Three More Chip Fabs in Texas",
-      "excerpt": "The post Samsung to Build Three More Chip Fabs in Texas appeared first on NAM .",
-      "body": "核心信息\n\n该条目来自公开订阅源，尚待编辑补充中文摘要。\n\n编辑状态\n\n这是一条属于“科技”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。\n\n简要来源\n\n本资料来自“美国制造商协会”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
+      "title": "科技前沿观察：三星将在德州再建三座芯片厂",
+      "excerpt": "这篇文章《三星将在德州再建三座芯片厂》最初发表在NAM上。三星计划将其在德州的投资增加至1330亿美元，在该州再新建三座半导体制造厂（CNBC）。背景：该公司已在……拥有一座投入运营的晶圆厂。 三星计划将其在德州的投资增加至1330亿美元，在该州再新建三座半导体制造厂（CNBC）。背景：该公司已在该州拥有一座正在运营的晶圆厂……技术是否产生行业影响…",
+      "body": "核心进展\n\n这篇文章《三星将在德州再建三座芯片厂》最初发表在NAM上。三星计划将其在德州的投资增加至1330亿美元，在该州再新建三座半导体制造厂（CNBC）。背景：该公司已在……拥有一座投入运营的晶圆厂。 三星计划将其在德州的投资增加至1330亿美元，在该州再新建三座半导体制造厂（CNBC）。背景：该公司已在该州拥有一座正在运营的晶圆厂……。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：美国制造商协会公开资料。版权归原作者或发布机构所有，请以原文为准。",
       "image": "https://nam.org/wp-content/uploads/2026/12/quickbuild-5-2.jpg",
       "imageFallback": "assets/datacenter.jpg",
       "imageSourceType": "rss",
@@ -2663,11 +2665,11 @@
       "source": "National Association of Manufacturers",
       "sourceUrl": "https://nam.org/samsung-to-build-three-more-chip-fabs-in-texas/",
       "author": "",
-      "language": "en",
+      "language": "zh-CN",
       "sourceLanguage": "en",
       "confidence": 86,
       "time": "待审核",
-      "readMinutes": 6,
+      "readMinutes": 4,
       "heat": 78,
       "date": "2026-12-17",
       "tags": [
@@ -2682,11 +2684,16 @@
       "sourcePublishedAt": "2026-12-17T20:28:02+00:00",
       "collectedAt": "2026-12-17T22:11:07.676331+00:00",
       "freshnessDays": 0,
-      "reviewNote": "正文未达到 800 字公开标准，仅保留在待审核区",
-      "sourceMaterial": "The post Samsung to Build Three More Chip Fabs in Texas appeared first on NAM . Samsung plans to expand its investment in Texas to $133 billion, building three additional semiconductor manufacturing facilities in the state (CNBC).The background: The company already has one operational fab in...",
+      "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
+      "sourceMaterial": "The post Samsung to Build Three More Chip Fabs in Texas appeared first on NAM . Samsung plans to expand its investment in Texas to $133 billion, building three additional semiconductor manufacturing facilities in the state (CNBC).The background: The company already has one operational fab in... Samsung plans to expand its investment in Texas to $133 billion, building three additional semiconductor manufacturing facilities in the state (CNBC).The background: The company already has one operational fab in...",
       "sourceMaterialType": "rss",
-      "contentGenerationMode": "pending-editorial-expansion",
-      "contentGenerationError": "公开翻译服务不可用：HTTP Error 429: Too Many Requests"
+      "contentGenerationMode": "source-grounded-structured-fallback",
+      "translatedSourceTitle": "三星将在德州再建三座芯片厂",
+      "translatedSourceMaterial": "这篇文章《三星将在德州再建三座芯片厂》最初发表在NAM上。三星计划将其在德州的投资增加至1330亿美元，在该州再新建三座半导体制造厂（CNBC）。背景：该公司已在……拥有一座投入运营的晶圆厂。 三星计划将其在德州的投资增加至1330亿美元，在该州再新建三座半导体制造厂（CNBC）。背景：该公司已在该州拥有一座正在运营的晶圆厂……",
+      "translationProvider": "MyMemory 公共翻译服务",
+      "translationMode": "machine-translation",
+      "contentGenerationFallbackReason": "Expecting value: line 1 column 1 (char 0)",
+      "contentCharacterCount": 988
     },
     {
       "id": 189,
@@ -2808,7 +2815,7 @@
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
       "title": "Tractor makers await farm bill passage, support tech and E15 measures",
       "excerpt": "Deere, CNH and others implored the Senate to pass the omnibus law before the year ends. It would expand lending for precision agriculture technology and allow E15 fuel sales year-round.",
-      "body": "核心信息\n\n该条目来自公开订阅源，尚待编辑补充中文摘要。\n\n编辑状态\n\n这是一条属于“农业”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。\n\n简要来源\n\n本资料来自“制造业行业资讯”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
+      "body": "核心信息 该条目来自公开订阅源，尚待编辑补充中文摘要。 编辑状态 这是一条属于“农业”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“制造业行业资讯”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
       "image": "https://imgproxy.divecdn.com/wWCpgSbKKUrL0J84Dulue4GJe0nKDlv7Us-nrdpEqlg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy03NDExNTE3MC5qcGc=.webp",
       "imageFallback": "assets/solar.jpg",
       "imageSourceType": "rss",
@@ -2839,7 +2846,9 @@
       "freshnessDays": 0,
       "reviewNote": "来源可信度较高，仍需核对标题、摘要和原始链接",
       "sourceMaterial": "Deere, CNH and others implored the Senate to pass the omnibus law before the year ends. It would expand lending for precision agriculture technology and allow E15 fuel sales year-round.",
-      "sourceMaterialType": "rss"
+      "sourceMaterialType": "rss",
+      "translatedSourceTitle": "",
+      "translatedSourceMaterial": ""
     },
     {
       "id": 243,
@@ -2907,8 +2916,8 @@
       "categoryClassificationMargin": 2,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
       "title": "Congress Reauthorizes EXIM Bank",
-      "excerpt": "The post Congress Reauthorizes EXIM Bank appeared first on NAM .",
-      "body": "核心信息\n\n该条目来自公开订阅源，尚待编辑补充中文摘要。\n\n编辑状态\n\n这是一条属于“金融”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。\n\n简要来源\n\n本资料来自“美国制造商协会”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
+      "excerpt": "The Congress Reauthorizes EXIM Bank appeared first on 美国制造商协会.",
+      "body": "核心信息 该条目来自公开订阅源，尚待编辑补充中文摘要。 编辑状态 这是一条属于“金融”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“美国制造商协会”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
       "image": "https://nam.org/wp-content/uploads/2026/12/quickbuild-1-5.jpg",
       "imageFallback": "assets/network.jpg",
       "imageSourceType": "rss",
@@ -2939,7 +2948,9 @@
       "freshnessDays": 0,
       "reviewNote": "来源可信度较高，仍需核对标题、摘要和原始链接",
       "sourceMaterial": "The post Congress Reauthorizes EXIM Bank appeared first on NAM .",
-      "sourceMaterialType": "rss"
+      "sourceMaterialType": "rss",
+      "translatedSourceTitle": "",
+      "translatedSourceMaterial": ""
     },
     {
       "id": 210,
@@ -2957,7 +2968,7 @@
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
       "title": "NASA Updates Exploration Architecture to Align with Space Policy",
       "excerpt": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an…",
-      "body": "核心信息\n\n该条目来自公开订阅源，尚待编辑补充中文摘要。\n\n编辑状态\n\n这是一条属于“科技”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。\n\n简要来源\n\n本资料来自“美国国家航空航天局”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
+      "body": "核心信息 该条目来自公开订阅源，尚待编辑补充中文摘要。 编辑状态 这是一条属于“科技”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“美国国家航空航天局”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png?w=1536",
       "imageFallback": "assets/datacenter.jpg",
       "imageSourceType": "rss",
@@ -2988,7 +2999,9 @@
       "freshnessDays": 0,
       "reviewNote": "来源可信度较高，仍需核对标题、摘要和原始链接",
       "sourceMaterial": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. […]",
-      "sourceMaterialType": "rss"
+      "sourceMaterialType": "rss",
+      "translatedSourceTitle": "",
+      "translatedSourceMaterial": ""
     },
     {
       "id": 190,
@@ -3960,9 +3973,9 @@
     }
   ],
   "collection": {
-    "id": "2026-12-17T22:11:07.807777+00:00",
-    "startedAt": "2026-12-17T22:11:00.838710+00:00",
-    "finishedAt": "2026-12-17T22:11:07.807777+00:00",
+    "id": "2026-12-18T01:30:09.082728+00:00",
+    "startedAt": "2026-12-18T01:30:01.152647+00:00",
+    "finishedAt": "2026-12-18T01:30:09.082728+00:00",
     "status": "partial",
     "sourcesTotal": 36,
     "sourcesSucceeded": 35,
@@ -3985,7 +3998,7 @@
         "source": "中国人民银行",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1121,
+        "durationMs": 1235,
         "fetched": 10,
         "added": 2,
         "duplicates": 8
@@ -3995,7 +4008,7 @@
         "source": "中华人民共和国科学技术部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1249,
+        "durationMs": 1155,
         "fetched": 10,
         "added": 7,
         "duplicates": 3
@@ -4005,7 +4018,7 @@
         "source": "中国科学院",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1616,
+        "durationMs": 1956,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4015,7 +4028,7 @@
         "source": "中华人民共和国国家发展和改革委员会",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1275,
+        "durationMs": 541,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4025,7 +4038,7 @@
         "source": "中央广播电视总台《创新进行时》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 914,
+        "durationMs": 1088,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4035,7 +4048,7 @@
         "source": "中央广播电视总台《透视新科技》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 868,
+        "durationMs": 1041,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4045,7 +4058,7 @@
         "source": "中央广播电视总台《地理·中国》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 845,
+        "durationMs": 1645,
         "fetched": 10,
         "added": 2,
         "duplicates": 8
@@ -4055,7 +4068,7 @@
         "source": "中央广播电视总台《探索·发现》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 886,
+        "durationMs": 1216,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4065,7 +4078,7 @@
         "source": "中央广播电视总台《百家讲坛》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 806,
+        "durationMs": 2017,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4075,7 +4088,7 @@
         "source": "科普中国",
         "status": "failed",
         "attempts": 1,
-        "durationMs": 3027,
+        "durationMs": 3376,
         "fetched": 0,
         "added": 0,
         "duplicates": 0,
@@ -4086,7 +4099,7 @@
         "source": "中国数字科技馆",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2078,
+        "durationMs": 1960,
         "fetched": 6,
         "added": 5,
         "duplicates": 0
@@ -4096,7 +4109,7 @@
         "source": "中华人民共和国国家统计局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2223,
+        "durationMs": 4554,
         "fetched": 10,
         "added": 6,
         "duplicates": 4
@@ -4106,7 +4119,7 @@
         "source": "中华人民共和国国家能源局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1839,
+        "durationMs": 830,
         "fetched": 10,
         "added": 4,
         "duplicates": 6
@@ -4116,7 +4129,7 @@
         "source": "中华人民共和国农业农村部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2026,
+        "durationMs": 2072,
         "fetched": 10,
         "added": 4,
         "duplicates": 6
@@ -4126,7 +4139,7 @@
         "source": "中华人民共和国文化和旅游部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 649,
+        "durationMs": 859,
         "fetched": 10,
         "added": 4,
         "duplicates": 5
@@ -4136,17 +4149,17 @@
         "source": "MIT Technology Review",
         "status": "success",
         "attempts": 1,
-        "durationMs": 57,
+        "durationMs": 74,
         "fetched": 10,
-        "added": 8,
-        "duplicates": 2
+        "added": 10,
+        "duplicates": 0
       },
       {
         "sourceId": "ieee-spectrum",
         "source": "IEEE Spectrum",
         "status": "success",
         "attempts": 1,
-        "durationMs": 128,
+        "durationMs": 213,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4156,17 +4169,17 @@
         "source": "Manufacturing Dive",
         "status": "success",
         "attempts": 1,
-        "durationMs": 72,
+        "durationMs": 145,
         "fetched": 10,
-        "added": 10,
-        "duplicates": 0
+        "added": 9,
+        "duplicates": 1
       },
       {
         "sourceId": "semiconductor-engineering",
         "source": "Semiconductor Engineering",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1197,
+        "durationMs": 1289,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4176,7 +4189,7 @@
         "source": "Global Ag Tech Initiative",
         "status": "success",
         "attempts": 1,
-        "durationMs": 227,
+        "durationMs": 186,
         "fetched": 10,
         "added": 4,
         "duplicates": 0
@@ -4186,7 +4199,7 @@
         "source": "Open Culture",
         "status": "success",
         "attempts": 1,
-        "durationMs": 528,
+        "durationMs": 369,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4196,7 +4209,7 @@
         "source": "European Central Bank",
         "status": "success",
         "attempts": 1,
-        "durationMs": 463,
+        "durationMs": 544,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4206,7 +4219,7 @@
         "source": "U.S. Energy Information Administration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 241,
+        "durationMs": 281,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4216,17 +4229,17 @@
         "source": "U.S. Federal Reserve",
         "status": "success",
         "attempts": 1,
-        "durationMs": 42,
+        "durationMs": 69,
         "fetched": 10,
-        "added": 8,
-        "duplicates": 2
+        "added": 9,
+        "duplicates": 1
       },
       {
         "sourceId": "bank-for-international-settlements",
         "source": "Bank for International Settlements",
         "status": "success",
         "attempts": 1,
-        "durationMs": 516,
+        "durationMs": 444,
         "fetched": 6,
         "added": 6,
         "duplicates": 0
@@ -4236,7 +4249,7 @@
         "source": "U.S. National Science Foundation",
         "status": "success",
         "attempts": 1,
-        "durationMs": 54,
+        "durationMs": 104,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4246,7 +4259,7 @@
         "source": "U.S. National Institute of Standards and Technology",
         "status": "success",
         "attempts": 1,
-        "durationMs": 55,
+        "durationMs": 115,
         "fetched": 10,
         "added": 6,
         "duplicates": 0
@@ -4256,7 +4269,7 @@
         "source": "U.S. Department of Energy",
         "status": "success",
         "attempts": 1,
-        "durationMs": 64,
+        "durationMs": 137,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4266,7 +4279,7 @@
         "source": "USDA Agricultural Research Service",
         "status": "success",
         "attempts": 1,
-        "durationMs": 971,
+        "durationMs": 659,
         "fetched": 10,
         "added": 1,
         "duplicates": 0
@@ -4276,17 +4289,17 @@
         "source": "National Association of Manufacturers",
         "status": "success",
         "attempts": 1,
-        "durationMs": 214,
+        "durationMs": 263,
         "fetched": 10,
-        "added": 8,
-        "duplicates": 2
+        "added": 6,
+        "duplicates": 4
       },
       {
         "sourceId": "harvard-gazette-arts-humanities",
         "source": "Harvard Gazette Arts & Humanities",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1670,
+        "durationMs": 1336,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4296,17 +4309,17 @@
         "source": "NASA Breaking News",
         "status": "success",
         "attempts": 1,
-        "durationMs": 106,
+        "durationMs": 168,
         "fetched": 10,
-        "added": 10,
-        "duplicates": 0
+        "added": 9,
+        "duplicates": 1
       },
       {
         "sourceId": "esa-science-exploration",
         "source": "European Space Agency Science & Exploration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 56,
+        "durationMs": 760,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4316,17 +4329,17 @@
         "source": "CGIAR",
         "status": "success",
         "attempts": 1,
-        "durationMs": 237,
+        "durationMs": 418,
         "fetched": 10,
-        "added": 8,
-        "duplicates": 2
+        "added": 9,
+        "duplicates": 1
       },
       {
         "sourceId": "ipcc",
         "source": "Intergovernmental Panel on Climate Change",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1561,
+        "durationMs": 1175,
         "fetched": 10,
         "added": 5,
         "duplicates": 0
@@ -4336,7 +4349,7 @@
         "source": "Smithsonian Magazine",
         "status": "success",
         "attempts": 1,
-        "durationMs": 52,
+        "durationMs": 104,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4353,11 +4366,11 @@
     },
     "articleGeneration": {
       "requested": 32,
-      "generated": 30,
-      "translated": 0,
-      "failed": 2,
+      "generated": 31,
+      "translated": 1,
+      "failed": 1,
       "chineseArticlesPrepared": 30,
-      "foreignArticlesPrepared": 0,
+      "foreignArticlesPrepared": 1,
       "videosPrepared": 12,
       "minimumCharacters": 800
     }
