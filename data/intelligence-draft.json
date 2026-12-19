@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:15:50.529111+00:00",
+  "generatedAt": "2026-12-19T18:35:08.895881+00:00",
   "stories": [
     {
       "id": 1,
@@ -47,9 +47,9 @@
       "collectedAt": "2026-12-19T07:59:24.546044+00:00",
       "freshnessDays": 1,
       "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "来自公开来源的前沿信息，等待后台进一步编辑摘要。 为促进中国与葡语国家贸易投资便利化。进一步支持澳门发挥中国与葡语国家商贸合作服务平台作用。中国人民银行决定授权中国银行澳门分行担任葡语国家人民币清算行。中国人民银行 2026年12月18日。 为促进中国与葡语国家贸易投资便利化。进一步支持澳门发挥中国与葡语国家商贸合作服务平台作用。中国人民银行决定授权中国银行澳门分行担任葡语国家人民币清算行。中国人民银行 2026年12月18日。",
+      "sourceMaterial": "为促进中国与葡语国家贸易投资便利化。进一步支持澳门发挥中国与葡语国家商贸合作服务平台作用。中国人民银行决定授权中国银行澳门分行担任葡语国家人民币清算行。中国人民银行 2026年12月18日。",
       "sourceMaterialType": "rss",
-      "contentGenerationFallbackReason": "Expecting value: line 1 column 1 (char 0)",
+      "contentGenerationFallbackReason": "来源材料不足 120 字符，不能可靠扩写",
       "translatedSourceTitle": "中国人民银行公告〔2026〕第32号",
       "translatedSourceMaterial": "来自公开来源的前沿信息，等待后台进一步编辑摘要。 为促进中国与葡语国家贸易投资便利化。进一步支持澳门发挥中国与葡语国家商贸合作服务平台作用。中国人民银行决定授权中国银行澳门分行担任葡语国家人民币清算行。中国人民银行 2026年12月18日。",
       "contentGenerationMode": "source-grounded-structured-fallback",
@@ -234,10 +234,10 @@
       "title": "农业前沿观察：全国农业农村厅局长会议在京召开",
       "excerpt": "来自公开来源的前沿信息，等待后台进一步编辑摘要。农业创新的评价除了产量，还包括水肥使用、风险、劳动投入、食品安全、农户负担和生态影响。任何宣传性的增产数字，都应与成本、适用范围和连续多年结果一起核验。",
       "body": "核心进展\n\n来自公开来源的前沿信息，等待后台进一步编辑摘要。。这一进展属于农业领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n农业科技的效果受土壤、气候、品种、灌溉、劳动力和市场共同影响。同一套设备在不同地区的结果可能差异很大，短期试验也不一定代表完整生长季。阅读时应确认样本地块、作物种类、季节和对照组。分析精准农业或生物育种，可以从数据采集、决策模型、田间执行和产后环节追踪。传感器与卫星数据只有转化为可操作的播种、施肥、灌溉或病虫害管理建议，才会真正改变生产流程。\n\n关键内容\n\n分析精准农业或生物育种，可以从数据采集、决策模型、田间执行和产后环节追踪。传感器与卫星数据只有转化为可操作的播种、施肥、灌溉或病虫害管理建议，才会真正改变生产流程。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n农业创新的评价除了产量，还包括水肥使用、风险、劳动投入、食品安全、农户负担和生态影响。任何宣传性的增产数字，都应与成本、适用范围和连续多年结果一起核验。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：中华人民共和国农业农村部公开资料。版权归原作者或发布机构所有，请以原文为准。",
-      "image": "assets/solar.jpg",
+      "image": "https://www.moa.gov.cn/xw/zwdt/202612/assets/solar.jpg",
       "imageFallback": "assets/solar.jpg",
-      "imageSourceType": "category-cover",
-      "imageAttribution": "平台板块封面",
+      "imageSourceType": "source-page",
+      "imageAttribution": "中华人民共和国农业农村部",
       "originalTitle": "全国农业农村厅局长会议在京召开",
       "originalExcerpt": "",
       "source": "中华人民共和国农业农村部",
@@ -774,10 +774,10 @@
       "title": "工业前沿观察：中央财政安排5.23亿元助力畜牧业生产平稳越冬",
       "excerpt": "来自公开来源的前沿信息，等待后台进一步编辑摘要。工业技术的价值常常体现为流程稳定、资源利用率提升和风险下降，而不是一个醒目的发布会数字。读者还应留意项目处于试点、建设、投产还是持续运营阶段，以及数据是否由独立机构验证。",
       "body": "核心进展\n\n来自公开来源的前沿信息，等待后台进一步编辑摘要。。这一进展属于工业领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n工业信息既包含订单、产量和投资，也包含设备、工艺、质量和供应链。单一工厂的扩产消息不能代表整个行业，单月产量也不能直接说明长期趋势，因此需要把企业公告、行业统计和现场条件放在同一时间尺度上比较。分析制造业进展时，可按原料、设备、工艺、人员、质量和交付六个环节追踪。自动化或数字化项目只有在停机时间、良率、能耗、维护和安全等指标上形成可重复改善，才可能从展示项目变成可复制的生产能力。\n\n关键内容\n\n分析制造业进展时，可按原料、设备、工艺、人员、质量和交付六个环节追踪。自动化或数字化项目只有在停机时间、良率、能耗、维护和安全等指标上形成可重复改善，才可能从展示项目变成可复制的生产能力。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n工业技术的价值常常体现为流程稳定、资源利用率提升和风险下降，而不是一个醒目的发布会数字。读者还应留意项目处于试点、建设、投产还是持续运营阶段，以及数据是否由独立机构验证。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：中华人民共和国农业农村部公开资料。版权归原作者或发布机构所有，请以原文为准。",
-      "image": "assets/factory.jpg",
+      "image": "https://www.moa.gov.cn/xw/zwdt/202612/assets/factory.jpg",
       "imageFallback": "assets/factory.jpg",
-      "imageSourceType": "category-cover",
-      "imageAttribution": "平台板块封面",
+      "imageSourceType": "source-page",
+      "imageAttribution": "中华人民共和国农业农村部",
       "originalTitle": "中央财政安排5.23亿元助力畜牧业生产平稳越冬",
       "originalExcerpt": "",
       "source": "中华人民共和国农业农村部",
@@ -3217,6 +3217,67 @@
     {
       "id": 46,
       "category": "人文",
+      "categoryEvidenceScore": 3,
+      "categoryScores": {
+        "金融": 0,
+        "科技": 0,
+        "工业": 0,
+        "能源": 0,
+        "农业": 0,
+        "人文": 6
+      },
+      "categoryClassificationMargin": 6,
+      "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
+      "title": "《探索·发现》 20261219 来者止步——古代墓葬的防盗（1）",
+      "excerpt": "本期节目主要内容：墓葬，是古代人类社会的重要文化遗存之一。“遍看原上累累冢，曾是城中汲汲人”，那些历史中遗存的古代墓葬，是无数鲜活人生的最后定格，也蕴含着珍贵的古代历史文化信息。但是，与墓葬一样古老的还有盗墓。古人遵循事死如事生的观念，在墓葬中埋入了大量的器物，它们引发了盗墓者的觊觎。（《探索·发现》 20261219 来者止步——古代墓葬的防盗（1））",
+      "body": "视频简介\n\n本期节目主要内容：墓葬，是古代人类社会的重要文化遗存之一。“遍看原上累累冢，曾是城中汲汲人”，那些历史中遗存的古代墓葬，是无数鲜活人生的最后定格，也蕴含着珍贵的古代历史文化信息。但是，与墓葬一样古老的还有盗墓。古人遵循事死如事生的观念，在墓葬中埋入了大量的器物，它们引发了盗墓者的觊觎。（《探索·发现》 20261219 来者止步——古代墓葬的防盗（1））\n\n简要来源\n\n本视频来自“中央广播电视总台《探索·发现》”公开发布页面，仅在平台视频区域展示。",
+      "image": "https://p4.img.cctvpic.com/fmspic/2026/12/19/fd9116951e4245f693a7602d1ccdcc87-1.jpg",
+      "imageFallback": "assets/semiconductor.jpg",
+      "imageSourceType": "rss",
+      "imageAttribution": "中央广播电视总台《探索·发现》",
+      "originalTitle": "《探索·发现》 20261219 来者止步——古代墓葬的防盗（1）",
+      "originalExcerpt": "本期节目主要内容：墓葬，是古代人类社会的重要文化遗存之一。“遍看原上累累冢，曾是城中汲汲人”，那些历史中遗存的古代墓葬，是无数鲜活人生的最后定格，也蕴含着珍贵的古代历史文化信息。但是，与墓葬一样古老的还有盗墓。古人遵循事死如事生的观念，在墓葬中埋入了大量的器物，它们引发了盗墓者的觊觎。（《探索·发现》 20261219 来者止步——古代墓葬的防盗（1））",
+      "source": "中央广播电视总台《探索·发现》",
+      "sourceUrl": "https://tv.cctv.com/2026/12/19/VIDETjcXxQjfoBgKyneBoIJ8261219.shtml",
+      "author": "",
+      "language": "zh-CN",
+      "sourceLanguage": "zh-CN",
+      "confidence": 97,
+      "time": "待审核",
+      "readMinutes": 1,
+      "heat": 78,
+      "date": "2026-12-19",
+      "tags": [
+        "人文"
+      ],
+      "status": "review",
+      "collectionSourceId": "china-cctv-discovery-video",
+      "sourceType": "official",
+      "sourceRegion": "中国",
+      "sourceTrustLevel": "authoritative",
+      "originalPublishedAt": "2026-12-19 21:40:00",
+      "sourcePublishedAt": "2026-12-19T21:40:00+00:00",
+      "collectedAt": "2026-12-19T18:35:07.895149+00:00",
+      "freshnessDays": 0,
+      "reviewNote": "视频元数据已通过中文标题、官方链接与传播权限检查",
+      "sourceMaterial": "本期节目主要内容：墓葬，是古代人类社会的重要文化遗存之一。“遍看原上累累冢，曾是城中汲汲人”，那些历史中遗存的古代墓葬，是无数鲜活人生的最后定格，也蕴含着珍贵的古代历史文化信息。但是，与墓葬一样古老的还有盗墓。古人遵循事死如事生的观念，在墓葬中埋入了大量的器物，它们引发了盗墓者的觊觎。（《探索·发现》 20261219 来者止步——古代墓葬的防盗（1））",
+      "sourceMaterialType": "rss",
+      "contentKind": "video",
+      "videoType": "external",
+      "videoUrl": "https://tv.cctv.com/2026/12/19/VIDETjcXxQjfoBgKyneBoIJ8261219.shtml",
+      "videoPoster": "https://p4.img.cctvpic.com/fmspic/2026/12/19/fd9116951e4245f693a7602d1ccdcc87-1.jpg",
+      "videoRightsConfirmed": true,
+      "videoLinkOnly": true,
+      "homeVideoFeatured": true,
+      "homeVideoPriority": 77,
+      "videoDuration": "00:38:17",
+      "videoExternalId": "fd9116951e4245f693a7602d1ccdcc87",
+      "contentGenerationMode": "official-video-metadata",
+      "contentCharacterCount": 193
+    },
+    {
+      "id": 46,
+      "category": "人文",
       "categoryEvidenceScore": 4,
       "categoryScores": {
         "金融": 0,
@@ -3273,7 +3334,9 @@
       "videoDuration": "00:28:34",
       "videoExternalId": "47ecef3e1b354967b4d021cac14e69e7",
       "contentGenerationMode": "official-video-metadata",
-      "contentCharacterCount": 215
+      "contentCharacterCount": 215,
+      "translatedSourceTitle": "",
+      "translatedSourceMaterial": ""
     },
     {
       "id": 46,
@@ -3904,88 +3967,29 @@
       "contentCharacterCount": 210,
       "translatedSourceTitle": "",
       "translatedSourceMaterial": ""
-    },
-    {
-      "id": 47,
-      "category": "人文",
-      "categoryEvidenceScore": 2,
-      "categoryScores": {
-        "金融": 0,
-        "科技": 0,
-        "工业": 0,
-        "能源": 0,
-        "农业": 0,
-        "人文": 5
-      },
-      "categoryClassificationMargin": 5,
-      "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "《地理·中国》 20261210 黑石奇村",
-      "excerpt": "本期节目主要内容：大同盆地有着多样的地貌形态，形成丰富的自然景观和人文景观，比如我们熟知的北岳恒山、云冈石窟等等，它们都有着悠久的历史。此外，这里还分布着众多独具特色的古村落。在桑干河附近就有一座古村，其特别之处在于它的房屋院墙、一些生活用具以及道路、戏台都是用一种黑色的石头建造的。（《地理·中国》 20261210 黑石奇村）",
-      "body": "视频简介\n\n本期节目主要内容：大同盆地有着多样的地貌形态，形成丰富的自然景观和人文景观，比如我们熟知的北岳恒山、云冈石窟等等，它们都有着悠久的历史。此外，这里还分布着众多独具特色的古村落。在桑干河附近就有一座古村，其特别之处在于它的房屋院墙、一些生活用具以及道路、戏台都是用一种黑色的石头建造的。（《地理·中国》 20261210 黑石奇村）\n\n简要来源\n\n本视频来自“中央广播电视总台《地理·中国》”公开发布页面，仅在平台视频区域展示。",
-      "image": "https://p1.img.cctvpic.com/fmspic/2026/12/10/a9d00135d4a041898cab6bf786973c47-1.jpg",
-      "imageFallback": "assets/semiconductor.jpg",
-      "imageSourceType": "rss",
-      "imageAttribution": "中央广播电视总台《地理·中国》",
-      "originalTitle": "《地理·中国》 20261210 黑石奇村",
-      "originalExcerpt": "本期节目主要内容：大同盆地有着多样的地貌形态，形成丰富的自然景观和人文景观，比如我们熟知的北岳恒山、云冈石窟等等，它们都有着悠久的历史。此外，这里还分布着众多独具特色的古村落。在桑干河附近就有一座古村，其特别之处在于它的房屋院墙、一些生活用具以及道路、戏台都是用一种黑色的石头建造的。（《地理·中国》 20261210 黑石奇村）",
-      "source": "中央广播电视总台《地理·中国》",
-      "sourceUrl": "https://tv.cctv.com/2026/12/10/VIDEuvqAk8X72SBOjJbdZWDh261210.shtml",
-      "author": "",
-      "language": "zh-CN",
-      "sourceLanguage": "zh-CN",
-      "confidence": 97,
-      "time": "待审核",
-      "readMinutes": 1,
-      "heat": 78,
-      "date": "2026-12-10",
-      "tags": [
-        "人文"
-      ],
-      "status": "review",
-      "collectionSourceId": "china-cctv-geography-video",
-      "sourceType": "official",
-      "sourceRegion": "中国",
-      "sourceTrustLevel": "authoritative",
-      "originalPublishedAt": "2026-12-10 17:26:00",
-      "sourcePublishedAt": "2026-12-10T17:26:00+00:00",
-      "collectedAt": "2026-12-11T05:56:01.175795+00:00",
-      "freshnessDays": 1,
-      "reviewNote": "视频元数据已通过中文标题、官方链接与传播权限检查",
-      "sourceMaterial": "本期节目主要内容：大同盆地有着多样的地貌形态，形成丰富的自然景观和人文景观，比如我们熟知的北岳恒山、云冈石窟等等，它们都有着悠久的历史。此外，这里还分布着众多独具特色的古村落。在桑干河附近就有一座古村，其特别之处在于它的房屋院墙、一些生活用具以及道路、戏台都是用一种黑色的石头建造的。（《地理·中国》 20261210 黑石奇村）",
-      "sourceMaterialType": "rss",
-      "contentKind": "video",
-      "videoType": "external",
-      "videoUrl": "https://tv.cctv.com/2026/12/10/VIDEuvqAk8X72SBOjJbdZWDh261210.shtml",
-      "videoPoster": "https://p1.img.cctvpic.com/fmspic/2026/12/10/a9d00135d4a041898cab6bf786973c47-1.jpg",
-      "videoRightsConfirmed": true,
-      "videoLinkOnly": true,
-      "homeVideoFeatured": true,
-      "homeVideoPriority": 78,
-      "videoDuration": "00:27:50",
-      "videoExternalId": "a9d00135d4a041898cab6bf786973c47",
-      "contentGenerationMode": "official-video-metadata",
-      "contentCharacterCount": 187,
-      "translatedSourceTitle": "",
-      "translatedSourceMaterial": ""
     }
   ],
   "errors": [
     {
       "source": "科普中国",
       "error": "订阅未返回可解析条目"
+    },
+    {
+      "source": "中华人民共和国农业农村部",
+      "error": "连续 2 次请求失败（2137ms）：HTTP Error 403: Forbidden"
     }
   ],
   "collection": {
-    "id": "2026-12-19T14:15:50.529111+00:00",
-    "startedAt": "2026-12-19T14:15:36.587417+00:00",
-    "finishedAt": "2026-12-19T14:15:50.529111+00:00",
+    "id": "2026-12-19T18:35:08.895881+00:00",
+    "startedAt": "2026-12-19T18:34:58.151634+00:00",
+    "finishedAt": "2026-12-19T18:35:08.895881+00:00",
     "status": "partial",
     "sourcesTotal": 36,
-    "sourcesSucceeded": 35,
-    "sourcesFailed": 1,
-    "fetched": 343,
-    "added": 249,
-    "duplicates": 59,
+    "sourcesSucceeded": 34,
+    "sourcesFailed": 2,
+    "fetched": 333,
+    "added": 245,
+    "duplicates": 53,
     "invalid": 1,
     "staleSkipped": 34,
     "maxSourceAgeDays": 45,
@@ -3993,6 +3997,10 @@
       {
         "source": "科普中国",
         "error": "订阅未返回可解析条目"
+      },
+      {
+        "source": "中华人民共和国农业农村部",
+        "error": "连续 2 次请求失败（2137ms）：HTTP Error 403: Forbidden"
       }
     ],
     "sourceResults": [
@@ -4001,7 +4009,7 @@
         "source": "中国人民银行",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1780,
+        "durationMs": 1912,
         "fetched": 10,
         "added": 2,
         "duplicates": 8
@@ -4011,7 +4019,7 @@
         "source": "中华人民共和国科学技术部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1516,
+        "durationMs": 1339,
         "fetched": 10,
         "added": 7,
         "duplicates": 3
@@ -4021,7 +4029,7 @@
         "source": "中国科学院",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2541,
+        "durationMs": 2744,
         "fetched": 10,
         "added": 7,
         "duplicates": 3
@@ -4031,7 +4039,7 @@
         "source": "中华人民共和国国家发展和改革委员会",
         "status": "success",
         "attempts": 1,
-        "durationMs": 705,
+        "durationMs": 428,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4041,7 +4049,7 @@
         "source": "中央广播电视总台《创新进行时》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1528,
+        "durationMs": 1331,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4051,7 +4059,7 @@
         "source": "中央广播电视总台《透视新科技》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1441,
+        "durationMs": 1553,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4061,27 +4069,27 @@
         "source": "中央广播电视总台《地理·中国》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1532,
+        "durationMs": 1267,
         "fetched": 10,
-        "added": 1,
-        "duplicates": 9
+        "added": 0,
+        "duplicates": 10
       },
       {
         "sourceId": "china-cctv-discovery-video",
         "source": "中央广播电视总台《探索·发现》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1463,
+        "durationMs": 1359,
         "fetched": 10,
-        "added": 8,
-        "duplicates": 2
+        "added": 9,
+        "duplicates": 1
       },
       {
         "sourceId": "china-cctv-humanities-video",
         "source": "中央广播电视总台《百家讲坛》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 5787,
+        "durationMs": 985,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4091,7 +4099,7 @@
         "source": "科普中国",
         "status": "failed",
         "attempts": 1,
-        "durationMs": 3846,
+        "durationMs": 4344,
         "fetched": 0,
         "added": 0,
         "duplicates": 0,
@@ -4102,7 +4110,7 @@
         "source": "中国数字科技馆",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2156,
+        "durationMs": 2256,
         "fetched": 6,
         "added": 5,
         "duplicates": 0
@@ -4112,7 +4120,7 @@
         "source": "中华人民共和国国家统计局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 8007,
+        "durationMs": 5657,
         "fetched": 10,
         "added": 6,
         "duplicates": 4
@@ -4122,7 +4130,7 @@
         "source": "中华人民共和国国家能源局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1360,
+        "durationMs": 1265,
         "fetched": 10,
         "added": 4,
         "duplicates": 6
@@ -4130,19 +4138,20 @@
       {
         "sourceId": "china-moa-news",
         "source": "中华人民共和国农业农村部",
-        "status": "success",
-        "attempts": 1,
-        "durationMs": 6609,
-        "fetched": 10,
-        "added": 4,
-        "duplicates": 6
+        "status": "failed",
+        "attempts": 2,
+        "durationMs": 2137,
+        "fetched": 0,
+        "added": 0,
+        "duplicates": 0,
+        "error": "连续 2 次请求失败（2137ms）：HTTP Error 403: Forbidden"
       },
       {
         "sourceId": "china-mct-culture-news",
         "source": "中华人民共和国文化和旅游部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2458,
+        "durationMs": 960,
         "fetched": 10,
         "added": 4,
         "duplicates": 6
@@ -4152,7 +4161,7 @@
         "source": "MIT Technology Review",
         "status": "success",
         "attempts": 1,
-        "durationMs": 167,
+        "durationMs": 50,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4162,7 +4171,7 @@
         "source": "IEEE Spectrum",
         "status": "success",
         "attempts": 1,
-        "durationMs": 185,
+        "durationMs": 133,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4172,7 +4181,7 @@
         "source": "Manufacturing Dive",
         "status": "success",
         "attempts": 1,
-        "durationMs": 88,
+        "durationMs": 69,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4182,7 +4191,7 @@
         "source": "Semiconductor Engineering",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1079,
+        "durationMs": 1354,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4192,7 +4201,7 @@
         "source": "Global Ag Tech Initiative",
         "status": "success",
         "attempts": 1,
-        "durationMs": 192,
+        "durationMs": 78,
         "fetched": 10,
         "added": 4,
         "duplicates": 0
@@ -4202,7 +4211,7 @@
         "source": "Open Culture",
         "status": "success",
         "attempts": 1,
-        "durationMs": 394,
+        "durationMs": 232,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4212,7 +4221,7 @@
         "source": "European Central Bank",
         "status": "success",
         "attempts": 1,
-        "durationMs": 511,
+        "durationMs": 418,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4222,7 +4231,7 @@
         "source": "U.S. Energy Information Administration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 156,
+        "durationMs": 105,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4232,7 +4241,7 @@
         "source": "U.S. Federal Reserve",
         "status": "success",
         "attempts": 1,
-        "durationMs": 65,
+        "durationMs": 44,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4242,7 +4251,7 @@
         "source": "Bank for International Settlements",
         "status": "success",
         "attempts": 1,
-        "durationMs": 529,
+        "durationMs": 855,
         "fetched": 7,
         "added": 7,
         "duplicates": 0
@@ -4252,7 +4261,7 @@
         "source": "U.S. National Science Foundation",
         "status": "success",
         "attempts": 1,
-        "durationMs": 172,
+        "durationMs": 97,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4262,7 +4271,7 @@
         "source": "U.S. National Institute of Standards and Technology",
         "status": "success",
         "attempts": 1,
-        "durationMs": 113,
+        "durationMs": 104,
         "fetched": 10,
         "added": 7,
         "duplicates": 0
@@ -4272,7 +4281,7 @@
         "source": "U.S. Department of Energy",
         "status": "success",
         "attempts": 1,
-        "durationMs": 143,
+        "durationMs": 108,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4282,7 +4291,7 @@
         "source": "USDA Agricultural Research Service",
         "status": "success",
         "attempts": 1,
-        "durationMs": 642,
+        "durationMs": 406,
         "fetched": 10,
         "added": 1,
         "duplicates": 0
@@ -4292,7 +4301,7 @@
         "source": "National Association of Manufacturers",
         "status": "success",
         "attempts": 1,
-        "durationMs": 250,
+        "durationMs": 93,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4302,7 +4311,7 @@
         "source": "Harvard Gazette Arts & Humanities",
         "status": "success",
         "attempts": 1,
-        "durationMs": 154,
+        "durationMs": 291,
         "fetched": 10,
         "added": 9,
         "duplicates": 0
@@ -4312,7 +4321,7 @@
         "source": "NASA Breaking News",
         "status": "success",
         "attempts": 1,
-        "durationMs": 212,
+        "durationMs": 42,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4322,7 +4331,7 @@
         "source": "European Space Agency Science & Exploration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 443,
+        "durationMs": 351,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4332,7 +4341,7 @@
         "source": "CGIAR",
         "status": "success",
         "attempts": 1,
-        "durationMs": 321,
+        "durationMs": 223,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4342,7 +4351,7 @@
         "source": "Intergovernmental Panel on Climate Change",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1191,
+        "durationMs": 952,
         "fetched": 10,
         "added": 5,
         "duplicates": 0
@@ -4352,7 +4361,7 @@
         "source": "Smithsonian Magazine",
         "status": "success",
         "attempts": 1,
-        "durationMs": 134,
+        "durationMs": 153,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
