@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:30:52.406365+00:00",
+  "generatedAt": "2026-12-23T02:30:07.787162+00:00",
   "stories": [
     {
       "id": 1,
@@ -47,7 +47,7 @@
       "collectedAt": "2026-12-22T15:55:38.843603+00:00",
       "freshnessDays": 0,
       "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "来自公开来源的前沿信息，等待后台进一步编辑摘要。 中国人民银行定于2026年12月25日发行2027年贺岁金银纪念币一套。其中金质纪念币1枚。银质纪念币1枚。一、纪念币图案（一）正面图案。该套金银纪念币正面图案均为中国传统吉祥纹饰组合图案。（二）背面图案。1克圆形金质纪念币背面图案为。并刊面额。8克菱形银质纪念币背面图案为。二、纪念币规格及发行量1克圆形金质纪念币为普制币。成色99.9%。8克菱形银质纪念币为普制币。含纯银8克。中国金币。 中国人民银行定于2026年12月25日发行2027年贺岁金银纪念币一套。其中金质纪念币1枚。银质纪念币1枚。一、纪念币图案（一）正面图案。该套金银纪念币正面图案均为中国传统吉祥纹饰组合图案。（二）背面图案。1克圆形金质纪念币背面图案为。并刊面额。8克菱形银质纪念币背面图案为。二、纪念币规格及发行量1克圆形金质纪念币为普制币。成色99.9%。8克菱形银质纪念币为普制币。含纯银8克。中国金币。",
+      "sourceMaterial": "中国人民银行定于2026年12月25日发行2027年贺岁金银纪念币一套。其中金质纪念币1枚。银质纪念币1枚。一、纪念币图案（一）正面图案。该套金银纪念币正面图案均为中国传统吉祥纹饰组合图案。（二）背面图案。1克圆形金质纪念币背面图案为。并刊面额。8克菱形银质纪念币背面图案为。二、纪念币规格及发行量1克圆形金质纪念币为普制币。成色99.9%。8克菱形银质纪念币为普制币。含纯银8克。中国金币。",
       "sourceMaterialType": "rss",
       "contentGenerationFallbackReason": "Expecting value: line 1 column 1 (char 0)",
       "translatedSourceTitle": "中国人民银行公告﹝2026﹞第33号",
@@ -2719,7 +2719,7 @@
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
       "title": "Experts debate impact of tariffs on US manufacturing in 2026",
       "excerpt": "Trade protections have boosted some sectors but hurt others. Other factors have contributed to the domestic manufacturing resurgence, analysts and industry representatives said.",
-      "body": "核心信息\n\n该条目来自公开订阅源，尚待编辑补充中文摘要。\n\n编辑状态\n\n这是一条属于“工业”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。\n\n简要来源\n\n本资料来自“制造业行业资讯”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
+      "body": "核心信息 该条目来自公开订阅源，尚待编辑补充中文摘要。 编辑状态 这是一条属于“工业”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“制造业行业资讯”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
       "image": "https://imgproxy.divecdn.com/IHkfrEZdsddbKSeI1Z0TySdLkOnhN92OMwjBC5heJ7c/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NaWNyb24taW1hZ2VfYmx1cnJlZC0yLTIuanBn.webp",
       "imageFallback": "assets/factory.jpg",
       "imageSourceType": "rss",
@@ -2750,7 +2750,9 @@
       "freshnessDays": 0,
       "reviewNote": "来源可信度较高，仍需核对标题、摘要和原始链接",
       "sourceMaterial": "Trade protections have boosted some sectors but hurt others. Other factors have contributed to the domestic manufacturing resurgence, analysts and industry representatives said.",
-      "sourceMaterialType": "rss"
+      "sourceMaterialType": "rss",
+      "translatedSourceTitle": "",
+      "translatedSourceMaterial": ""
     },
     {
       "id": 144,
@@ -2870,7 +2872,7 @@
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
       "title": "New Discoveries in Dentistry, Violence and Species Interbreeding Are Among 2026’s Biggest Stories in Human Evolution",
       "excerpt": "Two scientists from the Smithsonian’s National Museum of Natural History look back on the year in human anthropology",
-      "body": "核心信息\n\n该条目来自公开订阅源，尚待编辑补充中文摘要。\n\n编辑状态\n\n这是一条属于“人文”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。\n\n简要来源\n\n本资料来自“史密森学会杂志”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
+      "body": "核心信息 该条目来自公开订阅源，尚待编辑补充中文摘要。 编辑状态 这是一条属于“人文”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“史密森学会杂志”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
       "image": "https://th-thumbnailer.cdn-si-edu.com/c4qN8knKkXBiwQ3Ly7yzf-kfds4=/420x240/filters:focal(960x549:961x550)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d5/24/d524d9c3-7107-4ca6-bc6c-5b1308dd9551/untitled_design.jpg",
       "imageFallback": "assets/semiconductor.jpg",
       "imageSourceType": "rss",
@@ -2901,7 +2903,9 @@
       "freshnessDays": 0,
       "reviewNote": "来源可信度较高，仍需核对标题、摘要和原始链接",
       "sourceMaterial": "Two scientists from the Smithsonian’s National Museum of Natural History look back on the year in human anthropology",
-      "sourceMaterialType": "rss"
+      "sourceMaterialType": "rss",
+      "translatedSourceTitle": "",
+      "translatedSourceMaterial": ""
     },
     {
       "id": 138,
@@ -3977,22 +3981,22 @@
       "error": "订阅未返回可解析条目"
     },
     {
-      "source": "中华人民共和国农业农村部",
-      "error": "连续 2 次请求失败（2422ms）：HTTP Error 403: Forbidden"
+      "source": "中国数字科技馆",
+      "error": "连续 2 次请求失败（42658ms）：<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
   "collection": {
-    "id": "2026-12-22T21:30:52.406365+00:00",
-    "startedAt": "2026-12-22T21:30:41.532197+00:00",
-    "finishedAt": "2026-12-22T21:30:52.406365+00:00",
+    "id": "2026-12-23T02:30:07.787162+00:00",
+    "startedAt": "2026-12-23T02:29:21.753911+00:00",
+    "finishedAt": "2026-12-23T02:30:07.787162+00:00",
     "status": "partial",
     "sourcesTotal": 36,
     "sourcesSucceeded": 34,
     "sourcesFailed": 2,
-    "fetched": 333,
-    "added": 242,
-    "duplicates": 52,
-    "invalid": 1,
+    "fetched": 337,
+    "added": 240,
+    "duplicates": 59,
+    "invalid": 0,
     "staleSkipped": 38,
     "maxSourceAgeDays": 45,
     "errors": [
@@ -4001,8 +4005,8 @@
         "error": "订阅未返回可解析条目"
       },
       {
-        "source": "中华人民共和国农业农村部",
-        "error": "连续 2 次请求失败（2422ms）：HTTP Error 403: Forbidden"
+        "source": "中国数字科技馆",
+        "error": "连续 2 次请求失败（42658ms）：<urlopen error _ssl.c:994: The handshake operation timed out>"
       }
     ],
     "sourceResults": [
@@ -4011,7 +4015,7 @@
         "source": "中国人民银行",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1684,
+        "durationMs": 1621,
         "fetched": 10,
         "added": 2,
         "duplicates": 8
@@ -4021,7 +4025,7 @@
         "source": "中华人民共和国科学技术部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2091,
+        "durationMs": 1548,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4031,7 +4035,7 @@
         "source": "中国科学院",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2534,
+        "durationMs": 2520,
         "fetched": 10,
         "added": 6,
         "duplicates": 4
@@ -4041,7 +4045,7 @@
         "source": "中华人民共和国国家发展和改革委员会",
         "status": "success",
         "attempts": 1,
-        "durationMs": 812,
+        "durationMs": 671,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4051,7 +4055,7 @@
         "source": "中央广播电视总台《创新进行时》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1260,
+        "durationMs": 1157,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4061,7 +4065,7 @@
         "source": "中央广播电视总台《透视新科技》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1230,
+        "durationMs": 1110,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4071,7 +4075,7 @@
         "source": "中央广播电视总台《地理·中国》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1169,
+        "durationMs": 1100,
         "fetched": 10,
         "added": 0,
         "duplicates": 10
@@ -4081,7 +4085,7 @@
         "source": "中央广播电视总台《探索·发现》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1380,
+        "durationMs": 1203,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4091,7 +4095,7 @@
         "source": "中央广播电视总台《百家讲坛》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 625,
+        "durationMs": 676,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4101,7 +4105,7 @@
         "source": "科普中国",
         "status": "failed",
         "attempts": 1,
-        "durationMs": 2887,
+        "durationMs": 3599,
         "fetched": 0,
         "added": 0,
         "duplicates": 0,
@@ -4110,19 +4114,20 @@
       {
         "sourceId": "china-digital-science-museum-video",
         "source": "中国数字科技馆",
-        "status": "success",
-        "attempts": 1,
-        "durationMs": 2654,
-        "fetched": 6,
-        "added": 5,
-        "duplicates": 0
+        "status": "failed",
+        "attempts": 2,
+        "durationMs": 42658,
+        "fetched": 0,
+        "added": 0,
+        "duplicates": 0,
+        "error": "连续 2 次请求失败（42658ms）：<urlopen error _ssl.c:994: The handshake operation timed out>"
       },
       {
         "sourceId": "china-stats-releases",
         "source": "中华人民共和国国家统计局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 4740,
+        "durationMs": 4771,
         "fetched": 10,
         "added": 6,
         "duplicates": 4
@@ -4132,7 +4137,7 @@
         "source": "中华人民共和国国家能源局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1158,
+        "durationMs": 1347,
         "fetched": 10,
         "added": 4,
         "duplicates": 6
@@ -4140,20 +4145,19 @@
       {
         "sourceId": "china-moa-news",
         "source": "中华人民共和国农业农村部",
-        "status": "failed",
-        "attempts": 2,
-        "durationMs": 2422,
-        "fetched": 0,
-        "added": 0,
-        "duplicates": 0,
-        "error": "连续 2 次请求失败（2422ms）：HTTP Error 403: Forbidden"
+        "status": "success",
+        "attempts": 1,
+        "durationMs": 1961,
+        "fetched": 10,
+        "added": 3,
+        "duplicates": 7
       },
       {
         "sourceId": "china-mct-culture-news",
         "source": "中华人民共和国文化和旅游部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 964,
+        "durationMs": 1575,
         "fetched": 10,
         "added": 4,
         "duplicates": 6
@@ -4163,37 +4167,37 @@
         "source": "MIT Technology Review",
         "status": "success",
         "attempts": 1,
-        "durationMs": 59,
+        "durationMs": 90,
         "fetched": 10,
-        "added": 9,
-        "duplicates": 1
+        "added": 10,
+        "duplicates": 0
       },
       {
         "sourceId": "ieee-spectrum",
         "source": "IEEE Spectrum",
         "status": "success",
         "attempts": 1,
-        "durationMs": 153,
+        "durationMs": 252,
         "fetched": 10,
-        "added": 8,
-        "duplicates": 2
+        "added": 9,
+        "duplicates": 1
       },
       {
         "sourceId": "manufacturing-dive",
         "source": "Manufacturing Dive",
         "status": "success",
         "attempts": 1,
-        "durationMs": 76,
+        "durationMs": 83,
         "fetched": 10,
-        "added": 9,
-        "duplicates": 1
+        "added": 7,
+        "duplicates": 3
       },
       {
         "sourceId": "semiconductor-engineering",
         "source": "Semiconductor Engineering",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1139,
+        "durationMs": 1198,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4203,7 +4207,7 @@
         "source": "Global Ag Tech Initiative",
         "status": "success",
         "attempts": 1,
-        "durationMs": 106,
+        "durationMs": 188,
         "fetched": 10,
         "added": 4,
         "duplicates": 0
@@ -4213,7 +4217,7 @@
         "source": "Open Culture",
         "status": "success",
         "attempts": 1,
-        "durationMs": 341,
+        "durationMs": 462,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4223,7 +4227,7 @@
         "source": "European Central Bank",
         "status": "success",
         "attempts": 1,
-        "durationMs": 357,
+        "durationMs": 376,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4233,7 +4237,7 @@
         "source": "U.S. Energy Information Administration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 149,
+        "durationMs": 253,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4243,7 +4247,7 @@
         "source": "U.S. Federal Reserve",
         "status": "success",
         "attempts": 1,
-        "durationMs": 62,
+        "durationMs": 110,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4253,7 +4257,7 @@
         "source": "Bank for International Settlements",
         "status": "success",
         "attempts": 1,
-        "durationMs": 375,
+        "durationMs": 446,
         "fetched": 7,
         "added": 7,
         "duplicates": 0
@@ -4263,7 +4267,7 @@
         "source": "U.S. National Science Foundation",
         "status": "success",
         "attempts": 1,
-        "durationMs": 97,
+        "durationMs": 135,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4273,7 +4277,7 @@
         "source": "U.S. National Institute of Standards and Technology",
         "status": "success",
         "attempts": 1,
-        "durationMs": 148,
+        "durationMs": 122,
         "fetched": 10,
         "added": 7,
         "duplicates": 0
@@ -4283,7 +4287,7 @@
         "source": "U.S. Department of Energy",
         "status": "success",
         "attempts": 1,
-        "durationMs": 43,
+        "durationMs": 92,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4293,7 +4297,7 @@
         "source": "USDA Agricultural Research Service",
         "status": "success",
         "attempts": 1,
-        "durationMs": 391,
+        "durationMs": 934,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4303,17 +4307,17 @@
         "source": "National Association of Manufacturers",
         "status": "success",
         "attempts": 1,
-        "durationMs": 251,
+        "durationMs": 260,
         "fetched": 10,
-        "added": 8,
-        "duplicates": 2
+        "added": 9,
+        "duplicates": 1
       },
       {
         "sourceId": "harvard-gazette-arts-humanities",
         "source": "Harvard Gazette Arts & Humanities",
         "status": "success",
         "attempts": 1,
-        "durationMs": 66,
+        "durationMs": 327,
         "fetched": 10,
         "added": 7,
         "duplicates": 0
@@ -4323,7 +4327,7 @@
         "source": "NASA Breaking News",
         "status": "success",
         "attempts": 1,
-        "durationMs": 89,
+        "durationMs": 192,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4333,7 +4337,7 @@
         "source": "European Space Agency Science & Exploration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 384,
+        "durationMs": 704,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4343,7 +4347,7 @@
         "source": "CGIAR",
         "status": "success",
         "attempts": 1,
-        "durationMs": 151,
+        "durationMs": 364,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4353,7 +4357,7 @@
         "source": "Intergovernmental Panel on Climate Change",
         "status": "success",
         "attempts": 1,
-        "durationMs": 477,
+        "durationMs": 1145,
         "fetched": 10,
         "added": 4,
         "duplicates": 0
@@ -4363,10 +4367,10 @@
         "source": "Smithsonian Magazine",
         "status": "success",
         "attempts": 1,
-        "durationMs": 139,
+        "durationMs": 128,
         "fetched": 10,
-        "added": 8,
-        "duplicates": 2
+        "added": 7,
+        "duplicates": 3
       }
     ],
     "queueCount": 72,
@@ -4381,7 +4385,7 @@
     "articleGeneration": {
       "requested": 32,
       "generated": 32,
-      "translated": 2,
+      "translated": 0,
       "failed": 0,
       "chineseArticlesPrepared": 30,
       "foreignArticlesPrepared": 2,
