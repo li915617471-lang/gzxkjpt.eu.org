@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:18:37.260994+00:00",
+  "generatedAt": "2026-12-24T23:01:41.795675+00:00",
   "stories": [
     {
       "id": 1,
@@ -47,7 +47,7 @@
       "collectedAt": "2026-12-24T08:56:52.132297+00:00",
       "freshnessDays": 0,
       "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "来自公开来源的前沿信息，等待后台进一步编辑摘要。 中国人民银行与哈萨克斯坦国家银行举行中哈合作委员会金融合作分委会第十四次会议。中国人民银行副行长陆磊与哈萨克斯坦国家银行副行长阿基尔詹•拜马甘别托夫共同主持了中哈合作委员会金融合作分委会第十四次会议。双方就双边本币合作、支付结算合作、金融市场合作、贸易和项目融资合作等议题进行讨论。并达成广泛共识。 中国人民银行与哈萨克斯坦国家银行举行中哈合作委员会金融合作分委会第十四次会议。中国人民银行副行长陆磊与哈萨克斯坦国家银行副行长阿基尔詹•拜马甘别托夫共同主持了中哈合作委员会金融合作分委会第十四次会议。双方就双边本币合作、支付结算合作、金融市场合作、贸易和项目融资合作等议题进行讨论。并达成广泛共识。",
+      "sourceMaterial": "中国人民银行与哈萨克斯坦国家银行举行中哈合作委员会金融合作分委会第十四次会议。中国人民银行副行长陆磊与哈萨克斯坦国家银行副行长阿基尔詹•拜马甘别托夫共同主持了中哈合作委员会金融合作分委会第十四次会议。双方就双边本币合作、支付结算合作、金融市场合作、贸易和项目融资合作等议题进行讨论。并达成广泛共识。",
       "sourceMaterialType": "rss",
       "contentGenerationFallbackReason": "Expecting value: line 1 column 1 (char 0)",
       "translatedSourceTitle": "中国人民银行与哈萨克斯坦国家银行举行中哈合作委员会金融合作分委会第十四...",
@@ -329,16 +329,16 @@
     {
       "id": 2,
       "category": "金融",
-      "categoryEvidenceScore": 6,
+      "categoryEvidenceScore": 8,
       "categoryScores": {
-        "金融": 11,
+        "金融": 13,
         "科技": 0,
         "工业": 0,
         "能源": 0,
         "农业": 0,
         "人文": 0
       },
-      "categoryClassificationMargin": 11,
+      "categoryClassificationMargin": 13,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
       "title": "金融前沿观察：中国人民银行行长潘功胜会见香港金融管理局总裁余伟文",
       "excerpt": "来自公开来源的前沿信息，等待后台进一步编辑摘要。 中国人民银行行长潘功胜会见了香港金融管理局总裁余伟文。双方就促进香港离岸人民币市场发展、深化内地与香港金融市场互联互通等共同关心的议题交换了意见。 。对普通读者而言，重点不是预测涨跌，而是识别谁会受到影响、影响通过什么渠道传递、是否存在新的合规要求，以及公开材料是否给出了可复核的时间表、样本和定义。",
@@ -372,9 +372,9 @@
       "collectedAt": "2026-12-24T17:18:36.182516+00:00",
       "freshnessDays": 0,
       "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "来自公开来源的前沿信息，等待后台进一步编辑摘要。 中国人民银行行长潘功胜会见了香港金融管理局总裁余伟文。双方就促进香港离岸人民币市场发展、深化内地与香港金融市场互联互通等共同关心的议题交换了意见。 。",
+      "sourceMaterial": "来自公开来源的前沿信息，等待后台进一步编辑摘要。 中国人民银行行长潘功胜会见了香港金融管理局总裁余伟文。双方就促进香港离岸人民币市场发展、深化内地与香港金融市场互联互通等共同关心的议题交换了意见。 。 中国人民银行行长潘功胜会见了香港金融管理局总裁余伟文。双方就促进香港离岸人民币市场发展、深化内地与香港金融市场互联互通等共同关心的议题交换了意见。 。",
       "sourceMaterialType": "rss",
-      "contentGenerationFallbackReason": "来源材料不足 120 字符，不能可靠扩写",
+      "contentGenerationFallbackReason": "Expecting value: line 1 column 1 (char 0)",
       "translatedSourceTitle": "中国人民银行行长潘功胜会见香港金融管理局总裁余伟文",
       "translatedSourceMaterial": "来自公开来源的前沿信息，等待后台进一步编辑摘要。 中国人民银行行长潘功胜会见了香港金融管理局总裁余伟文。双方就促进香港离岸人民币市场发展、深化内地与香港金融市场互联互通等共同关心的议题交换了意见。 。",
       "contentGenerationMode": "source-grounded-structured-fallback",
@@ -696,9 +696,9 @@
       "collectedAt": "2026-12-24T08:56:52.133565+00:00",
       "freshnessDays": 0,
       "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "来自公开来源的前沿信息，等待后台进一步编辑摘要。 中国人民银行副行长宣昌能出席了金砖国家财政和央行副手视频会。会议总结了2026年金砖国家轮值主席国印度任期内的财金渠道工作成果。并就未来工作重点交换了意见。会上。印度与2027年金砖国家轮值主席国中国进行了财金渠道的工作交接。 中国人民银行副行长宣昌能出席了金砖国家财政和央行副手视频会。会议总结了2026年金砖国家轮值主席国印度任期内的财金渠道工作成果。并就未来工作重点交换了意见。会上。印度与2027年金砖国家轮值主席国中国进行了财金渠道的工作交接。",
+      "sourceMaterial": "中国人民银行副行长宣昌能出席了金砖国家财政和央行副手视频会。会议总结了2026年金砖国家轮值主席国印度任期内的财金渠道工作成果。并就未来工作重点交换了意见。会上。印度与2027年金砖国家轮值主席国中国进行了财金渠道的工作交接。",
       "sourceMaterialType": "rss",
-      "contentGenerationFallbackReason": "Expecting value: line 1 column 1 (char 0)",
+      "contentGenerationFallbackReason": "来源材料不足 120 字符，不能可靠扩写",
       "translatedSourceTitle": "中国人民银行副行长宣昌能出席金砖国家财政和央行副手视频会",
       "translatedSourceMaterial": "来自公开来源的前沿信息，等待后台进一步编辑摘要。 中国人民银行副行长宣昌能出席了金砖国家财政和央行副手视频会。会议总结了2026年金砖国家轮值主席国印度任期内的财金渠道工作成果。并就未来工作重点交换了意见。会上。印度与2027年金砖国家轮值主席国中国进行了财金渠道的工作交接。",
       "contentGenerationMode": "source-grounded-structured-fallback",
@@ -977,16 +977,16 @@
     {
       "id": 1,
       "category": "金融",
-      "categoryEvidenceScore": 3,
+      "categoryEvidenceScore": 4,
       "categoryScores": {
-        "金融": 7,
+        "金融": 8,
         "科技": 0,
         "工业": 0,
         "能源": 0,
         "农业": 0,
         "人文": 0
       },
-      "categoryClassificationMargin": 7,
+      "categoryClassificationMargin": 8,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
       "title": "金融前沿观察：中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "excerpt": "来自公开来源的前沿信息，等待后台进一步编辑摘要。 中国人民银行行长潘功胜与中国证监会主席吴清举行会谈。双方就共同推动用好支持资本市场两项工具。提供充足流动性保障。完善资本市场稳市机制。深化资本市场改革。推动债券市场互联互通和协同监管等议题进行了深入讨论。中国人民银行副行长邹澜、中国证监会副主席陈华平及中国人民银行、中国证监会有关部门负责同志参加会谈…",
@@ -1020,7 +1020,7 @@
       "collectedAt": "2026-12-24T17:18:36.180703+00:00",
       "freshnessDays": 0,
       "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "来自公开来源的前沿信息，等待后台进一步编辑摘要。 中国人民银行行长潘功胜与中国证监会主席吴清举行会谈。双方就共同推动用好支持资本市场两项工具。提供充足流动性保障。完善资本市场稳市机制。深化资本市场改革。推动债券市场互联互通和协同监管等议题进行了深入讨论。中国人民银行副行长邹澜、中国证监会副主席陈华平及中国人民银行、中国证监会有关部门负责同志参加会谈。",
+      "sourceMaterial": "来自公开来源的前沿信息，等待后台进一步编辑摘要。 中国人民银行行长潘功胜与中国证监会主席吴清举行会谈。双方就共同推动用好支持资本市场两项工具。提供充足流动性保障。完善资本市场稳市机制。深化资本市场改革。推动债券市场互联互通和协同监管等议题进行了深入讨论。中国人民银行副行长邹澜、中国证监会副主席陈华平及中国人民银行、中国证监会有关部门负责同志参加会谈。 中国人民银行行长潘功胜与中国证监会主席吴清举行会谈。双方就共同推动用好支持资本市场两项工具。提供充足流动性保障。完善资本市场稳市机制。深化资本市场改革。推动债券市场互联互通和协同监管等议题进行了深入讨论。中国人民银行副行长邹澜、中国证监会副主席陈华平及中国人民银行、中国证监会有关部门负责同志参加会谈。",
       "sourceMaterialType": "rss",
       "contentGenerationFallbackReason": "Expecting value: line 1 column 1 (char 0)",
       "translatedSourceTitle": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
@@ -2964,16 +2964,16 @@
     {
       "id": 91,
       "category": "科技",
-      "categoryEvidenceScore": 4,
+      "categoryEvidenceScore": 5,
       "categoryScores": {
         "金融": 0,
-        "科技": 8,
+        "科技": 9,
         "工业": 0,
         "能源": 0,
         "农业": 0,
         "人文": 1
       },
-      "categoryClassificationMargin": 7,
+      "categoryClassificationMargin": 8,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
       "title": "科技前沿观察：人工智能正在给人们带来极端的未来冲击",
       "excerpt": "去年8月，约翰斯·霍普金斯大学历史学教授路易斯·海曼（Louis Hyman）正在马里兰州大洋城的沙滩上与儿子玩耍。当Hyman休息并享受一段美好时光时，Anthropic的AI软件Claude正在辛勤工作，组织一场最终将有1600多人参加的关于AI和……的会议。目前，这项技术的发展速度超出了我们监管它的能力，但过去的 创新带来了一些信心…",
@@ -3007,7 +3007,7 @@
       "collectedAt": "2026-12-24T17:18:36.478645+00:00",
       "freshnessDays": 0,
       "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the… The technology is currently racing ahead of our ability to regulate it, but past cycles of innovation offer some reassurance.",
+      "sourceMaterial": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the… The technology is currently racing ahead of our ability to regulate it, but past cycles of innovation offer some reassurance. The technology is currently racing ahead of our ability to regulate it, but past cycles of innovation offer some reassurance.",
       "sourceMaterialType": "rss",
       "translatedSourceTitle": "人工智能正在给人们带来极端的未来冲击",
       "translatedSourceMaterial": "去年8月，约翰斯·霍普金斯大学历史学教授路易斯·海曼（Louis Hyman）正在马里兰州大洋城的沙滩上与儿子玩耍。当Hyman休息并享受一段美好时光时，Anthropic的AI软件Claude正在辛勤工作，组织一场最终将有1600多人参加的关于AI和……的会议。目前，这项技术的发展速度超出了我们监管它的能力，但过去的 创新带来了一些信心。",
@@ -3280,7 +3280,9 @@
       "videoDuration": "00:27:45",
       "videoExternalId": "64806e824d1240b8a2b38e601eb5bc43",
       "contentGenerationMode": "official-video-metadata",
-      "contentCharacterCount": 235
+      "contentCharacterCount": 235,
+      "translatedSourceTitle": "",
+      "translatedSourceMaterial": ""
     },
     {
       "id": 49,
@@ -3983,16 +3985,16 @@
     }
   ],
   "collection": {
-    "id": "2026-12-24T17:18:37.260994+00:00",
-    "startedAt": "2026-12-24T17:18:21.074563+00:00",
-    "finishedAt": "2026-12-24T17:18:37.260994+00:00",
+    "id": "2026-12-24T23:01:41.795675+00:00",
+    "startedAt": "2026-12-24T23:00:59.372367+00:00",
+    "finishedAt": "2026-12-24T23:01:41.795675+00:00",
     "status": "partial",
     "sourcesTotal": 36,
     "sourcesSucceeded": 35,
     "sourcesFailed": 1,
     "fetched": 343,
-    "added": 246,
-    "duplicates": 56,
+    "added": 243,
+    "duplicates": 59,
     "invalid": 1,
     "staleSkipped": 40,
     "maxSourceAgeDays": 45,
@@ -4008,17 +4010,17 @@
         "source": "中国人民银行",
         "status": "success",
         "attempts": 1,
-        "durationMs": 6465,
+        "durationMs": 1528,
         "fetched": 10,
-        "added": 4,
-        "duplicates": 6
+        "added": 2,
+        "duplicates": 8
       },
       {
         "sourceId": "china-most-news",
         "source": "中华人民共和国科学技术部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1317,
+        "durationMs": 1555,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4028,7 +4030,7 @@
         "source": "中国科学院",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1397,
+        "durationMs": 2717,
         "fetched": 10,
         "added": 6,
         "duplicates": 4
@@ -4038,7 +4040,7 @@
         "source": "中华人民共和国国家发展和改革委员会",
         "status": "success",
         "attempts": 1,
-        "durationMs": 979,
+        "durationMs": 826,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4048,7 +4050,7 @@
         "source": "中央广播电视总台《创新进行时》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1129,
+        "durationMs": 1478,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4058,7 +4060,7 @@
         "source": "中央广播电视总台《透视新科技》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 997,
+        "durationMs": 1426,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4068,17 +4070,17 @@
         "source": "中央广播电视总台《地理·中国》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1132,
+        "durationMs": 1537,
         "fetched": 10,
-        "added": 1,
-        "duplicates": 9
+        "added": 0,
+        "duplicates": 10
       },
       {
         "sourceId": "china-cctv-discovery-video",
         "source": "中央广播电视总台《探索·发现》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1079,
+        "durationMs": 1465,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4088,7 +4090,7 @@
         "source": "中央广播电视总台《百家讲坛》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 692,
+        "durationMs": 1051,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4097,8 +4099,8 @@
         "sourceId": "china-kepuchina-video",
         "source": "科普中国",
         "status": "failed",
-        "attempts": 1,
-        "durationMs": 3371,
+        "attempts": 2,
+        "durationMs": 38546,
         "fetched": 0,
         "added": 0,
         "duplicates": 0,
@@ -4109,7 +4111,7 @@
         "source": "中国数字科技馆",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2163,
+        "durationMs": 2157,
         "fetched": 6,
         "added": 5,
         "duplicates": 0
@@ -4119,7 +4121,7 @@
         "source": "中华人民共和国国家统计局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 9619,
+        "durationMs": 3665,
         "fetched": 10,
         "added": 6,
         "duplicates": 4
@@ -4129,7 +4131,7 @@
         "source": "中华人民共和国国家能源局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1654,
+        "durationMs": 1117,
         "fetched": 10,
         "added": 4,
         "duplicates": 6
@@ -4139,7 +4141,7 @@
         "source": "中华人民共和国农业农村部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 4024,
+        "durationMs": 2471,
         "fetched": 10,
         "added": 3,
         "duplicates": 7
@@ -4149,7 +4151,7 @@
         "source": "中华人民共和国文化和旅游部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2087,
+        "durationMs": 2530,
         "fetched": 10,
         "added": 4,
         "duplicates": 6
@@ -4159,27 +4161,27 @@
         "source": "MIT Technology Review",
         "status": "success",
         "attempts": 1,
-        "durationMs": 111,
+        "durationMs": 78,
         "fetched": 10,
-        "added": 9,
-        "duplicates": 1
+        "added": 8,
+        "duplicates": 2
       },
       {
         "sourceId": "ieee-spectrum",
         "source": "IEEE Spectrum",
         "status": "success",
         "attempts": 1,
-        "durationMs": 158,
+        "durationMs": 145,
         "fetched": 10,
-        "added": 9,
-        "duplicates": 1
+        "added": 8,
+        "duplicates": 2
       },
       {
         "sourceId": "manufacturing-dive",
         "source": "Manufacturing Dive",
         "status": "success",
         "attempts": 1,
-        "durationMs": 135,
+        "durationMs": 88,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4189,7 +4191,7 @@
         "source": "Semiconductor Engineering",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1022,
+        "durationMs": 1082,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4199,7 +4201,7 @@
         "source": "Global Ag Tech Initiative",
         "status": "success",
         "attempts": 1,
-        "durationMs": 263,
+        "durationMs": 98,
         "fetched": 10,
         "added": 3,
         "duplicates": 0
@@ -4209,7 +4211,7 @@
         "source": "Open Culture",
         "status": "success",
         "attempts": 1,
-        "durationMs": 588,
+        "durationMs": 274,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4219,7 +4221,7 @@
         "source": "European Central Bank",
         "status": "success",
         "attempts": 1,
-        "durationMs": 456,
+        "durationMs": 272,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4229,7 +4231,7 @@
         "source": "U.S. Energy Information Administration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 155,
+        "durationMs": 59,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4239,7 +4241,7 @@
         "source": "U.S. Federal Reserve",
         "status": "success",
         "attempts": 1,
-        "durationMs": 108,
+        "durationMs": 59,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4249,7 +4251,7 @@
         "source": "Bank for International Settlements",
         "status": "success",
         "attempts": 1,
-        "durationMs": 459,
+        "durationMs": 382,
         "fetched": 7,
         "added": 7,
         "duplicates": 0
@@ -4259,7 +4261,7 @@
         "source": "U.S. National Science Foundation",
         "status": "success",
         "attempts": 1,
-        "durationMs": 73,
+        "durationMs": 129,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4269,7 +4271,7 @@
         "source": "U.S. National Institute of Standards and Technology",
         "status": "success",
         "attempts": 1,
-        "durationMs": 113,
+        "durationMs": 83,
         "fetched": 10,
         "added": 7,
         "duplicates": 0
@@ -4279,7 +4281,7 @@
         "source": "U.S. Department of Energy",
         "status": "success",
         "attempts": 1,
-        "durationMs": 300,
+        "durationMs": 200,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4289,7 +4291,7 @@
         "source": "USDA Agricultural Research Service",
         "status": "success",
         "attempts": 1,
-        "durationMs": 841,
+        "durationMs": 406,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4299,7 +4301,7 @@
         "source": "National Association of Manufacturers",
         "status": "success",
         "attempts": 1,
-        "durationMs": 286,
+        "durationMs": 139,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4309,7 +4311,7 @@
         "source": "Harvard Gazette Arts & Humanities",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1198,
+        "durationMs": 1317,
         "fetched": 10,
         "added": 7,
         "duplicates": 0
@@ -4319,17 +4321,17 @@
         "source": "NASA Breaking News",
         "status": "success",
         "attempts": 1,
-        "durationMs": 141,
+        "durationMs": 94,
         "fetched": 10,
-        "added": 8,
-        "duplicates": 2
+        "added": 10,
+        "duplicates": 0
       },
       {
         "sourceId": "esa-science-exploration",
         "source": "European Space Agency Science & Exploration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 774,
+        "durationMs": 538,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4339,7 +4341,7 @@
         "source": "CGIAR",
         "status": "success",
         "attempts": 1,
-        "durationMs": 371,
+        "durationMs": 168,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4349,7 +4351,7 @@
         "source": "Intergovernmental Panel on Climate Change",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1471,
+        "durationMs": 969,
         "fetched": 10,
         "added": 3,
         "duplicates": 0
@@ -4359,7 +4361,7 @@
         "source": "Smithsonian Magazine",
         "status": "success",
         "attempts": 1,
-        "durationMs": 108,
+        "durationMs": 154,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4377,7 +4379,7 @@
     "articleGeneration": {
       "requested": 32,
       "generated": 32,
-      "translated": 2,
+      "translated": 0,
       "failed": 0,
       "chineseArticlesPrepared": 30,
       "foreignArticlesPrepared": 2,
