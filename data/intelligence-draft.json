@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:08:54.964543+00:00",
+  "generatedAt": "2026-12-26T06:04:31.271529+00:00",
   "stories": [
     {
       "id": 1,
@@ -2646,7 +2646,7 @@
       "translatedSourceMaterial": ""
     },
     {
-      "id": 206,
+      "id": 204,
       "category": "科技",
       "categoryEvidenceScore": 2,
       "categoryScores": {
@@ -2659,25 +2659,25 @@
       },
       "categoryClassificationMargin": 4,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "科技前沿观察：APOD：2026年12月25日 – 星云形成区S106：天体雪天使",
-      "excerpt": "APOD科学APODAPOD：2026年12月25日–…今日APOD存档投稿搜索APOD日历RSS教育关于讨论APOD每日天文A图探索宇宙！每天都会精选一张我们迷人宇宙的不同图像或照片，并附上一名专业天文学家撰写的简短说明。恒星形成区 […]技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来…",
-      "body": "核心进展\n\nAPOD科学APODAPOD：2026年12月25日–…今日APOD存档投稿搜索APOD日历RSS教育关于讨论APOD每日天文A图探索宇宙！每天都会精选一张我们迷人宇宙的不同图像或照片，并附上一名专业天文学家撰写的简短说明。恒星形成区 […]。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：美国国家航空航天局公开资料。版权归原作者或发布机构所有，请以原文为准。",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "excerpt": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a…",
+      "body": "核心信息\n\n该条目来自公开订阅源，尚待编辑补充中文摘要。\n\n编辑状态\n\n这是一条属于“科技”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。\n\n简要来源\n\n本资料来自“美国国家航空航天局”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip",
       "imageFallback": "assets/datacenter.jpg",
       "imageSourceType": "rss",
       "imageAttribution": "NASA Breaking News",
-      "originalTitle": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "originalExcerpt": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
+      "originalTitle": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "originalExcerpt": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
       "source": "NASA Breaking News",
-      "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
       "author": "",
-      "language": "zh-CN",
+      "language": "en",
       "sourceLanguage": "en",
       "confidence": 95,
       "time": "待审核",
-      "readMinutes": 4,
+      "readMinutes": 6,
       "heat": 78,
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "tags": [
         "科技"
       ],
@@ -2686,20 +2686,15 @@
       "sourceType": "official",
       "sourceRegion": "全球",
       "sourceTrustLevel": "authoritative",
-      "originalPublishedAt": "Fri, 25 Dec 2026 05:05:00 +0000",
-      "sourcePublishedAt": "2026-12-25T05:05:00+00:00",
-      "collectedAt": "2026-12-25T06:15:58.472492+00:00",
+      "originalPublishedAt": "Sat, 26 Dec 2026 05:05:00 +0000",
+      "sourcePublishedAt": "2026-12-26T05:05:00+00:00",
+      "collectedAt": "2026-12-26T06:04:31.174801+00:00",
       "freshnessDays": 0,
-      "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
+      "reviewNote": "正文未达到 800 字公开标准，仅保留在待审核区",
+      "sourceMaterial": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
       "sourceMaterialType": "rss",
-      "translatedSourceTitle": "APOD：2026年12月25日 – 星云形成区S106：天体雪天使",
-      "translatedSourceMaterial": "APOD科学APODAPOD：2026年12月25日–…今日APOD存档投稿搜索APOD日历RSS教育关于讨论APOD每日天文A图探索宇宙！每天都会精选一张我们迷人宇宙的不同图像或照片，并附上一名专业天文学家撰写的简短说明。恒星形成区 […]",
-      "translationProvider": "MyMemory 公共翻译服务",
-      "translationMode": "machine-translation",
-      "contentGenerationFallbackReason": "Expecting value: line 1 column 1 (char 0)",
-      "contentGenerationMode": "source-grounded-structured-fallback",
-      "contentCharacterCount": 955
+      "contentGenerationMode": "pending-editorial-expansion",
+      "contentGenerationError": "公开翻译服务不可用：HTTP Error 429: Too Many Requests"
     },
     {
       "id": 109,
@@ -2964,60 +2959,60 @@
       "translatedSourceMaterial": ""
     },
     {
-      "id": 99,
+      "id": 206,
       "category": "科技",
-      "categoryEvidenceScore": 5,
+      "categoryEvidenceScore": 2,
       "categoryScores": {
         "金融": 0,
-        "科技": 8,
+        "科技": 5,
         "工业": 0,
-        "能源": 1,
+        "能源": 0,
         "农业": 0,
-        "人文": 6
+        "人文": 1
       },
-      "categoryClassificationMargin": 2,
+      "categoryClassificationMargin": 4,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "科技前沿观察：IEEE 纪念电话发明 150 周年",
-      "excerpt": "您可能不会三思而后行，而是直接打电话给远方的朋友和家人，与他们分享消息。但在150年前电话发明之前，如果有人想这样做，就必须寄信，而信件的送达可能需要数周甚至数月的时间。直到1876年，亚历山大·格雷厄姆·贝尔才使用他的谐波电报机拨打了第一通电话。 为庆祝贝尔取得成就150周年，IEEE联合举办了一场活动，纪念其基础专利获得授权的周年…",
-      "body": "核心进展\n\n您可能不会三思而后行，而是直接打电话给远方的朋友和家人，与他们分享消息。但在150年前电话发明之前，如果有人想这样做，就必须寄信，而信件的送达可能需要数周甚至数月的时间。直到1876年，亚历山大·格雷厄姆·贝尔才使用他的谐波电报机拨打了第一通电话。 为庆祝贝尔取得成就150周年，IEEE联合举办了一场活动，纪念其基础专利获得授权的周年。该活动在美国专利商标局（USPTO）位于华盛顿特区的总部举行。IEEE与贝尔的后裔、AT&T、美国 美国国会图书馆、高通公司、史密森尼学会以及多家专利和专业组织。与会嘉宾讨论了专利的历史以及专利为何仍然重要。IEEE历史与传承小组首次推出了两个IEEE全球博物馆虚拟展览和关于贝尔以及具有里程碑意义的首次电话通话的纪录短片。 “作为IEEE的创始成员之一，亚历山大·格雷厄姆·贝尔正是那种以好奇心为驱动、跨学科的思维方式的代表，而这种思维方式一直是我们社区的标志。”2026年IEEE候任主席吉尔·戈斯廷（Jill Gostin）在一份新闻稿中表示。贝尔是美国电气工程师学会（IEEE的前身）的创始副主席。 “本次展览展示了贝尔的全部作品，以及帮助塑造现代……的创新思维。”。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：电气电子工程师学会科技观察公开资料。版权归原作者或发布机构所有，请以原文为准。",
-      "image": "https://spectrum.ieee.org/media-library/a-replica-of-alexander-graham-bells-liquid-transmitter-which-consists-of-a-funnel-shaped-diaphragm-with-a-needle-at-the-bottom.jpg?id=68992396&width=980",
+      "title": "科技前沿观察：APOD：2026年12月25日 – 星云形成区S106：天体雪天使",
+      "excerpt": "APOD科学APODAPOD：2026年12月25日–…今日APOD存档投稿搜索APOD日历RSS教育关于讨论APOD每日天文A图探索宇宙！每天都会精选一张我们迷人宇宙的不同图像或照片，并附上一名专业天文学家撰写的简短说明。恒星形成区 […]技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来…",
+      "body": "核心进展\n\nAPOD科学APODAPOD：2026年12月25日–…今日APOD存档投稿搜索APOD日历RSS教育关于讨论APOD每日天文A图探索宇宙！每天都会精选一张我们迷人宇宙的不同图像或照片，并附上一名专业天文学家撰写的简短说明。恒星形成区 […]。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：美国国家航空航天局公开资料。版权归原作者或发布机构所有，请以原文为准。",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
       "imageFallback": "assets/datacenter.jpg",
       "imageSourceType": "rss",
-      "imageAttribution": "IEEE Spectrum",
-      "originalTitle": "IEEE Commemorates 150 Years of the Telephone",
-      "originalExcerpt": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the first phone call using his harmonic telegraph. To celebrate the 150th anniversary of Bell’s achievement, IEEE cohosted an event marking the anniversary of his foundational patent being granted. The event was held at the U.S. Patent and Trademark Office ’s (USPTO) headquarters in Washington, D.C. IEEE collaborated with descendents of Bell, AT&T , the U.S. Library of Congress , Qualcomm , the Smithsonian Institution , and a number of patent and professional organizations. Panelists at the event discussed the history of patents and why they are still important. The IEEE History and Heritage group debuted two IEEE Global Museum virtual exhibits and documentary shorts about Bell and the landmark first telephone call . “As one of IEEE’s founders, Alexander Graham Bell represents exactly the kind of curiosity-driven, cross-disciplinary thinking that has always defined our community,” Jill Gostin , 2026 IEEE president-elect, said in a news release . Bell was a founding vice president of the American Institute of Electrical Engineers , an IEEE predecessor society. “This exhibit shows the full arc of Bell’s work and the inventive thinking that helped shape modern communication, right through to the Internet and artificial intelligence,” Gostin said. Bell’s groundbreaking work is honored with three separate IEEE Milestones : first intelligible voice transmission over electric wire; first distant speech transmission in Canada ; and the early achievements of Bell Telephone Laboratories . Reviewed by the IEEE History Committee and approved by the IEEE Board of Directors , IEEE Milestones recognize outstanding technical developments around the world that are at least 25…",
-      "source": "IEEE Spectrum",
-      "sourceUrl": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "imageAttribution": "NASA Breaking News",
+      "originalTitle": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "originalExcerpt": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
+      "source": "NASA Breaking News",
+      "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
       "author": "",
       "language": "zh-CN",
       "sourceLanguage": "en",
-      "confidence": 90,
+      "confidence": 95,
       "time": "待审核",
       "readMinutes": 4,
       "heat": 78,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "tags": [
         "科技"
       ],
       "status": "review",
-      "collectionSourceId": "ieee-spectrum",
-      "sourceType": "research",
+      "collectionSourceId": "nasa-breaking-news",
+      "sourceType": "official",
       "sourceRegion": "全球",
       "sourceTrustLevel": "authoritative",
-      "originalPublishedAt": "Thu, 24 Dec 2026 19:00:03 +0000",
-      "sourcePublishedAt": "2026-12-24T19:00:03+00:00",
-      "collectedAt": "2026-12-26T00:08:54.221195+00:00",
-      "freshnessDays": 2,
+      "originalPublishedAt": "Fri, 25 Dec 2026 05:05:00 +0000",
+      "sourcePublishedAt": "2026-12-25T05:05:00+00:00",
+      "collectedAt": "2026-12-25T06:15:58.472492+00:00",
+      "freshnessDays": 0,
       "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the first phone call using his harmonic telegraph. To celebrate the 150th anniversary of Bell’s achievement, IEEE cohosted an event marking the anniversary of his foundational patent being granted. The event was held at the U.S. Patent and Trademark Office ’s (USPTO) headquarters in Washington, D.C. IEEE collaborated with descendents of Bell, AT&T , the U.S. Library of Congress , Qualcomm , the Smithsonian Institution , and a number of patent and professional organizations. Panelists at the event discussed the history of patents and why they are still important. The IEEE History and Heritage group debuted two IEEE Global Museum virtual exhibits and documentary shorts about Bell and the landmark first telephone call . “As one of IEEE’s founders, Alexander Graham Bell represents exactly the kind of curiosity-driven, cross-disciplinary thinking that has always defined our community,” Jill Gostin , 2026 IEEE president-elect, said in a news release . Bell was a founding vice president of the American Institute of Electrical Engineers , an IEEE predecessor society. “This exhibit shows the full arc of Bell’s work and the inventive thinking that helped shape modern communication, right through to the Internet and artificial intelligence,” Gostin said. Bell’s groundbreaking work is honored with three separate IEEE Milestones : first intelligible voice transmission over electric wire; first distant speech transmission in Canada ; and the early achievements of Bell Telephone Laboratories . Reviewed by the IEEE History Committee and approved by the IEEE Board of Directors , IEEE Milestones recognize outstanding technical developments around the world that are at least 25 years old. The program is administered by the IEEE History and Heritage group. How the telephone came to be Bell was born and raised in Edinburgh. His father, Alexander Melville Bell , was an educator and researcher who devised a set of symbols that represented speech sounds, which he called “visible speech.” The elder Bell used the technique to teach deaf people to speak , according to the Engineering and Technology History Wiki . The younger Bell followed in his father’s footsteps and taught visible speech in London. In 1872 he joined Boston University as a professor of elocution, but he was interested in the technological application of electricity and conducted research on the side. Combining his passions, Bell began developing a “harmonic telegraph” in 1872. It would transmit multiple messages by using musical tones of several frequencies. He based it off of a telegraph, which encoded text as sequences of on-and-off electrical pulses—Morse code—sent over a conducting wire. The pulses were decoded at the receiving end into readable text. Two years later Bell had the idea to use an “induced undulating current,” or an analog signal rather than a digital one, to transmit a person’s voice electrically. By June 1875 he had succeeded in transmitting sounds. He filed an application for a U.S. patent in February 1876 describing a process for transmitting vocal sounds, according to the IEEE Global Museum exhibit . The USPTO issued it to Bell on 7 March. Three days later, Bell spoke to his assistant Thomas Watson , who was in the next room, using the harmonic telegraph. Why are patents important? In late 2025 IEEE was approached by W. Bernard “Bernie” Carlson , a former IEEE Life Members’ Fellow in Electrical History, to partner on an event focused on Bell’s patent in connection to the 250th anniversary of the United States. Carlson is a professor emeritus of humanities and of engineering and society at the University of Virginia , in Charlottesville. “The patent has its own lore associated with it,” says Lindsay Meck , the executive producer of content transformation and immersive experiences for IEEE . The patent sparked hundreds of lawsuits and disputes. Bell framed his patent as an improvement to telegraphy. “Initially, the invention was seen as a speaking telegraph rather than a telephone,” says Daniel Jon Mitchell , director of heritage programs within the IEEE History and Heritage group. “That’s just one way in which you can see a continuous improvement in communications that goes from the beginnings of electrical messaging at a distance [in the late 1830s] right through to the present day and the Internet, and computers communicating with computers.” To recognize the significance of Bell’s patent, IEEE Conferences, Events, and Experiences co-produced the 150th anniversary event on 7 March. The half-day program included a keynote speech from Vint Cerf , 2023 IEEE Medal of Honor recipient, who is known as the “Father of the Internet.” Cerf was vice president and chief Internet evangelist at Google in Reston, Va., until he retired in July. Bell’s great-granddaughter Sarah Grosvenor discussed her ancestor at the event. She is founder and president of the Bell Legacy Foundation , in Chestertown, Md. The event’s schedule included two panels. The first focused on Bell and his impact on modern technology. Gostin moderated the session, which included Edwin S. Grosvenor , president and editor in chief of American Heritage ; Sheldon Hochheiser , corporate historian emeritus at AT&T Josh Levy , historian of science and technology for the Library of Congress’s manuscript division; and Brian Wood , curator at the Bell Homestead National Historic Site . The second panel session, moderated by Louis Foreman , focused on patents and who they serve, what they protect, and their relevance today. Foreman is CEO of Enventys Partners in Charlotte, N.C. The panelists were Giulia McHenry , senior vice president for policy at AT&T ; Christopher…",
+      "sourceMaterial": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
       "sourceMaterialType": "rss",
-      "translatedSourceTitle": "IEEE 纪念电话发明 150 周年",
-      "translatedSourceMaterial": "您可能不会三思而后行，而是直接打电话给远方的朋友和家人，与他们分享消息。但在150年前电话发明之前，如果有人想这样做，就必须寄信，而信件的送达可能需要数周甚至数月的时间。直到1876年，亚历山大·格雷厄姆·贝尔才使用他的谐波电报机拨打了第一通电话。 为庆祝贝尔取得成就150周年，IEEE联合举办了一场活动，纪念其基础专利获得授权的周年。该活动在美国专利商标局（USPTO）位于华盛顿特区的总部举行。IEEE与贝尔的后裔、AT&T、美国 美国国会图书馆、高通公司、史密森尼学会以及多家专利和专业组织。与会嘉宾讨论了专利的历史以及专利为何仍然重要。IEEE历史与传承小组首次推出了两个IEEE全球博物馆虚拟展览和关于贝尔以及具有里程碑意义的首次电话通话的纪录短片。 “作为IEEE的创始成员之一，亚历山大·格雷厄姆·贝尔正是那种以好奇心为驱动、跨学科的思维方式的代表，而这种思维方式一直是我们社区的标志。”2026年IEEE候任主席吉尔·戈斯廷（Jill Gostin）在一份新闻稿中表示。贝尔是美国电气工程师学会（IEEE的前身）的创始副主席。 “本次展览展示了贝尔的全部作品，以及帮助塑造现代……的创新思维。”",
+      "translatedSourceTitle": "APOD：2026年12月25日 – 星云形成区S106：天体雪天使",
+      "translatedSourceMaterial": "APOD科学APODAPOD：2026年12月25日–…今日APOD存档投稿搜索APOD日历RSS教育关于讨论APOD每日天文A图探索宇宙！每天都会精选一张我们迷人宇宙的不同图像或照片，并附上一名专业天文学家撰写的简短说明。恒星形成区 […]",
       "translationProvider": "MyMemory 公共翻译服务",
       "translationMode": "machine-translation",
       "contentGenerationFallbackReason": "Expecting value: line 1 column 1 (char 0)",
       "contentGenerationMode": "source-grounded-structured-fallback",
-      "contentCharacterCount": 1303
+      "contentCharacterCount": 955
     },
     {
       "id": 103,
@@ -3987,9 +3982,9 @@
     }
   ],
   "collection": {
-    "id": "2026-12-26T00:08:54.964543+00:00",
-    "startedAt": "2026-12-26T00:08:46.358420+00:00",
-    "finishedAt": "2026-12-26T00:08:54.964543+00:00",
+    "id": "2026-12-26T06:04:31.271529+00:00",
+    "startedAt": "2026-12-26T06:04:23.387292+00:00",
+    "finishedAt": "2026-12-26T06:04:31.271529+00:00",
     "status": "partial",
     "sourcesTotal": 36,
     "sourcesSucceeded": 35,
@@ -4012,7 +4007,7 @@
         "source": "中国人民银行",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1261,
+        "durationMs": 1858,
         "fetched": 10,
         "added": 2,
         "duplicates": 8
@@ -4022,7 +4017,7 @@
         "source": "中华人民共和国科学技术部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1255,
+        "durationMs": 1175,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4032,7 +4027,7 @@
         "source": "中国科学院",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2524,
+        "durationMs": 1618,
         "fetched": 10,
         "added": 7,
         "duplicates": 3
@@ -4042,7 +4037,7 @@
         "source": "中华人民共和国国家发展和改革委员会",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1125,
+        "durationMs": 834,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4052,7 +4047,7 @@
         "source": "中央广播电视总台《创新进行时》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1578,
+        "durationMs": 971,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4062,7 +4057,7 @@
         "source": "中央广播电视总台《透视新科技》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1520,
+        "durationMs": 1045,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4072,7 +4067,7 @@
         "source": "中央广播电视总台《地理·中国》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1506,
+        "durationMs": 1030,
         "fetched": 10,
         "added": 0,
         "duplicates": 10
@@ -4082,7 +4077,7 @@
         "source": "中央广播电视总台《探索·发现》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1546,
+        "durationMs": 953,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4092,7 +4087,7 @@
         "source": "中央广播电视总台《百家讲坛》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1026,
+        "durationMs": 622,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4102,7 +4097,7 @@
         "source": "科普中国",
         "status": "failed",
         "attempts": 1,
-        "durationMs": 4246,
+        "durationMs": 3244,
         "fetched": 0,
         "added": 0,
         "duplicates": 0,
@@ -4113,7 +4108,7 @@
         "source": "中国数字科技馆",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2325,
+        "durationMs": 1997,
         "fetched": 6,
         "added": 5,
         "duplicates": 0
@@ -4123,7 +4118,7 @@
         "source": "中华人民共和国国家统计局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 4341,
+        "durationMs": 3370,
         "fetched": 10,
         "added": 6,
         "duplicates": 4
@@ -4133,7 +4128,7 @@
         "source": "中华人民共和国国家能源局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 816,
+        "durationMs": 1365,
         "fetched": 10,
         "added": 3,
         "duplicates": 7
@@ -4143,7 +4138,7 @@
         "source": "中华人民共和国农业农村部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1423,
+        "durationMs": 2248,
         "fetched": 10,
         "added": 3,
         "duplicates": 7
@@ -4153,7 +4148,7 @@
         "source": "中华人民共和国文化和旅游部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1566,
+        "durationMs": 1431,
         "fetched": 10,
         "added": 5,
         "duplicates": 5
@@ -4163,7 +4158,7 @@
         "source": "MIT Technology Review",
         "status": "success",
         "attempts": 1,
-        "durationMs": 48,
+        "durationMs": 68,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4173,7 +4168,7 @@
         "source": "IEEE Spectrum",
         "status": "success",
         "attempts": 1,
-        "durationMs": 194,
+        "durationMs": 83,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4183,7 +4178,7 @@
         "source": "Manufacturing Dive",
         "status": "success",
         "attempts": 1,
-        "durationMs": 89,
+        "durationMs": 73,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4193,7 +4188,7 @@
         "source": "Semiconductor Engineering",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1021,
+        "durationMs": 1499,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4203,7 +4198,7 @@
         "source": "Global Ag Tech Initiative",
         "status": "success",
         "attempts": 1,
-        "durationMs": 80,
+        "durationMs": 211,
         "fetched": 10,
         "added": 2,
         "duplicates": 0
@@ -4213,7 +4208,7 @@
         "source": "Open Culture",
         "status": "success",
         "attempts": 1,
-        "durationMs": 350,
+        "durationMs": 604,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4223,7 +4218,7 @@
         "source": "European Central Bank",
         "status": "success",
         "attempts": 1,
-        "durationMs": 289,
+        "durationMs": 462,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4233,7 +4228,7 @@
         "source": "U.S. Energy Information Administration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 182,
+        "durationMs": 144,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4243,7 +4238,7 @@
         "source": "U.S. Federal Reserve",
         "status": "success",
         "attempts": 1,
-        "durationMs": 56,
+        "durationMs": 131,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4253,7 +4248,7 @@
         "source": "Bank for International Settlements",
         "status": "success",
         "attempts": 1,
-        "durationMs": 374,
+        "durationMs": 575,
         "fetched": 7,
         "added": 6,
         "duplicates": 0
@@ -4263,7 +4258,7 @@
         "source": "U.S. National Science Foundation",
         "status": "success",
         "attempts": 1,
-        "durationMs": 129,
+        "durationMs": 59,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4273,7 +4268,7 @@
         "source": "U.S. National Institute of Standards and Technology",
         "status": "success",
         "attempts": 1,
-        "durationMs": 62,
+        "durationMs": 118,
         "fetched": 10,
         "added": 7,
         "duplicates": 0
@@ -4283,7 +4278,7 @@
         "source": "U.S. Department of Energy",
         "status": "success",
         "attempts": 1,
-        "durationMs": 132,
+        "durationMs": 64,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4293,7 +4288,7 @@
         "source": "USDA Agricultural Research Service",
         "status": "success",
         "attempts": 1,
-        "durationMs": 522,
+        "durationMs": 956,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4303,7 +4298,7 @@
         "source": "National Association of Manufacturers",
         "status": "success",
         "attempts": 1,
-        "durationMs": 194,
+        "durationMs": 200,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4313,7 +4308,7 @@
         "source": "Harvard Gazette Arts & Humanities",
         "status": "success",
         "attempts": 1,
-        "durationMs": 204,
+        "durationMs": 112,
         "fetched": 10,
         "added": 7,
         "duplicates": 0
@@ -4323,7 +4318,7 @@
         "source": "NASA Breaking News",
         "status": "success",
         "attempts": 1,
-        "durationMs": 90,
+        "durationMs": 117,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4333,7 +4328,7 @@
         "source": "European Space Agency Science & Exploration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 788,
+        "durationMs": 79,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4343,7 +4338,7 @@
         "source": "CGIAR",
         "status": "success",
         "attempts": 1,
-        "durationMs": 191,
+        "durationMs": 327,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4353,7 +4348,7 @@
         "source": "Intergovernmental Panel on Climate Change",
         "status": "success",
         "attempts": 1,
-        "durationMs": 666,
+        "durationMs": 1489,
         "fetched": 10,
         "added": 3,
         "duplicates": 0
@@ -4363,7 +4358,7 @@
         "source": "Smithsonian Magazine",
         "status": "success",
         "attempts": 1,
-        "durationMs": 102,
+        "durationMs": 54,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4380,11 +4375,11 @@
     },
     "articleGeneration": {
       "requested": 32,
-      "generated": 32,
-      "translated": 1,
-      "failed": 0,
+      "generated": 31,
+      "translated": 0,
+      "failed": 1,
       "chineseArticlesPrepared": 30,
-      "foreignArticlesPrepared": 2,
+      "foreignArticlesPrepared": 1,
       "videosPrepared": 12,
       "minimumCharacters": 800
     }
