@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:28:55.358929+00:00",
+  "generatedAt": "2026-12-27T18:54:31.333622+00:00",
   "stories": [
     {
       "id": 1,
@@ -2964,34 +2964,34 @@
       "translatedSourceMaterial": ""
     },
     {
-      "id": 204,
+      "id": 103,
       "category": "科技",
-      "categoryEvidenceScore": 2,
+      "categoryEvidenceScore": 6,
       "categoryScores": {
         "金融": 0,
-        "科技": 5,
-        "工业": 0,
-        "能源": 0,
+        "科技": 9,
+        "工业": 1,
+        "能源": 1,
         "农业": 0,
-        "人文": 1
+        "人文": 0
       },
-      "categoryClassificationMargin": 4,
+      "categoryClassificationMargin": 8,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "科技前沿观察：APOD：2026年12月26日 – 让-弗朗索瓦·米勒的《星夜》",
-      "excerpt": "APOD 科学 APOD APOD：2026年12月26日 –… 今日APOD 存档 投稿 搜索 APOD 日历 RSS 教育 关于 讨论 APOD 天文每日一图 探索宇宙！每天都会精选一张我们迷人宇宙的不同图片或照片，并附上一段由专业天文学家撰写的简短说明。星夜，作者：[…]技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件…",
-      "body": "核心进展\n\nAPOD 科学 APOD APOD：2026年12月26日 –… 今日APOD 存档 投稿 搜索 APOD 日历 RSS 教育 关于 讨论 APOD 天文每日一图 探索宇宙！每天都会精选一张我们迷人宇宙的不同图片或照片，并附上一段由专业天文学家撰写的简短说明。星夜，作者：[…]。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：美国国家航空航天局公开资料。版权归原作者或发布机构所有，请以原文为准。",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip",
+      "title": "科技前沿观察：耗能巨大的数据中心将在 2027 年迎来模拟芯片",
+      "excerpt": "2027年，芯片制造商Mythic AI将推出Vanguard ，这是一款专为大型语言模型的繁重工作负载而设计的数据处理设备。如今，AI加速器和相关硬件比比皆是，但Vanguard的产品在一点上与大多数产品截然不同：它进行的是模拟计算。模拟人工智能并不是一个新概念。 它直接在计算机内存中运行，消除了数据在内存和逻辑芯片之间移动时耗时耗能的等待…",
+      "body": "核心进展\n\n2027年，芯片制造商Mythic AI将推出Vanguard ，这是一款专为大型语言模型的繁重工作负载而设计的数据处理设备。如今，AI加速器和相关硬件比比皆是，但Vanguard的产品在一点上与大多数产品截然不同：它进行的是模拟计算。模拟人工智能并不是一个新概念。 它直接在计算机内存中运行，消除了数据在内存和逻辑芯片之间移动时耗时耗能的等待。研究人员已探索将其应用于可穿戴设备和自动驾驶汽车等边缘设备，在这些设备中，快速、低功耗的推理至关重要。由于精度较低，模拟技术一直无法处理高负载的 LLM。 然而，Mythic、EnCharge AI等芯片设计公司现在正在探索将模拟技术用于以前属于GPU的任务，因为与此相比，数据中心对功耗的无尽渴求使低功耗模拟技术看起来极具吸引力。如果他们是对的，那么模拟技术可以用上当今数据中心系统所需功耗的一小部分来运行LLM。 EnCharge首席执行官兼普林斯顿大学电气工程师Naveen Verma表示：“目前，整个行业的全面能效已成为制约因素。” 模拟技术应对冯·诺依曼瓶颈数据中心以耗电量大而闻名，这在一定程度上归因于一项基本的设计原则。 几十年来，芯片制造商将逻辑和存储器划分为计算机内的不同区域，使用数据总线在两者之间传输信息。类比的作用……。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：电气电子工程师学会科技观察公开资料。版权归原作者或发布机构所有，请以原文为准。",
+      "image": "https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&width=980",
       "imageFallback": "assets/datacenter.jpg",
       "imageSourceType": "rss",
-      "imageAttribution": "NASA Breaking News",
-      "originalTitle": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "originalExcerpt": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
-      "source": "NASA Breaking News",
-      "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "imageAttribution": "IEEE Spectrum",
+      "originalTitle": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+      "originalExcerpt": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea. It operates right on the computer memory, eliminating the time- and energy-consuming wait for data to move between memory and logic chips. Researchers have explored it for edge devices like wearables and autonomous vehicles , where fast, low-power inference is of the essence. Low accuracy has kept analog from handling heavy-duty LLMs. Yet chip designers like Mythic, EnCharge AI , and others are now exploring analog for tasks that formerly belonged to GPUs because data centers’ endless hunger for power makes low-power analog look temptingly attractive by comparison. If they are right, analog could run LLMs with a fraction of the power of today’s data-center systems. “The industry is at a point right now where power efficiency across the board is the binding constraint,” says Naveen Verma , EnCharge’s CEO and an electrical engineer at Princeton University. Analog Confronts the von Neumann Bottleneck Data centers are notorious gluttons for power, owing in part to a fundamental design principle. For decades, chipmakers zoned logic and memory into different neighborhoods within a computer, using data buses to shuttle information between the two. WHAT ANALOGIZATION DOES FOR COMPUTING Traditional GPUs lose energy and time moving data between memory and processors. If analog chips can keep the noise down, they could move calculations to the memory, saving energy and time. WHAT ANALOGIZATION DOES FOR COMPUTING Traditional GPUs lose energy and time moving data between memory and processors. If analog chips can keep the noise down, they could move calculations to the memory, saving energy and time. GPU or other AI accelerator Traditional GPUs have to move data…",
+      "source": "IEEE Spectrum",
+      "sourceUrl": "https://spectrum.ieee.org/analog-ai-chips",
       "author": "",
       "language": "zh-CN",
       "sourceLanguage": "en",
-      "confidence": 95,
+      "confidence": 90,
       "time": "待审核",
       "readMinutes": 4,
       "heat": 78,
@@ -3000,24 +3000,24 @@
         "科技"
       ],
       "status": "review",
-      "collectionSourceId": "nasa-breaking-news",
-      "sourceType": "official",
+      "collectionSourceId": "ieee-spectrum",
+      "sourceType": "research",
       "sourceRegion": "全球",
       "sourceTrustLevel": "authoritative",
-      "originalPublishedAt": "Sat, 26 Dec 2026 05:05:00 +0000",
-      "sourcePublishedAt": "2026-12-26T05:05:00+00:00",
-      "collectedAt": "2026-12-26T06:04:31.174801+00:00",
-      "freshnessDays": 0,
+      "originalPublishedAt": "Sat, 26 Dec 2026 15:00:02 +0000",
+      "sourcePublishedAt": "2026-12-26T15:00:02+00:00",
+      "collectedAt": "2026-12-27T18:54:30.651445+00:00",
+      "freshnessDays": 1,
       "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
+      "sourceMaterial": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea. It operates right on the computer memory, eliminating the time- and energy-consuming wait for data to move between memory and logic chips. Researchers have explored it for edge devices like wearables and autonomous vehicles , where fast, low-power inference is of the essence. Low accuracy has kept analog from handling heavy-duty LLMs. Yet chip designers like Mythic, EnCharge AI , and others are now exploring analog for tasks that formerly belonged to GPUs because data centers’ endless hunger for power makes low-power analog look temptingly attractive by comparison. If they are right, analog could run LLMs with a fraction of the power of today’s data-center systems. “The industry is at a point right now where power efficiency across the board is the binding constraint,” says Naveen Verma , EnCharge’s CEO and an electrical engineer at Princeton University. Analog Confronts the von Neumann Bottleneck Data centers are notorious gluttons for power, owing in part to a fundamental design principle. For decades, chipmakers zoned logic and memory into different neighborhoods within a computer, using data buses to shuttle information between the two. WHAT ANALOGIZATION DOES FOR COMPUTING Traditional GPUs lose energy and time moving data between memory and processors. If analog chips can keep the noise down, they could move calculations to the memory, saving energy and time. WHAT ANALOGIZATION DOES FOR COMPUTING Traditional GPUs lose energy and time moving data between memory and processors. If analog chips can keep the noise down, they could move calculations to the memory, saving energy and time. GPU or other AI accelerator Traditional GPUs have to move data between memory and processor at a high energy cost and with limited bandwidth. Early current-based analog AI chip Analog approaches perform calculations using current in the memory, saving energy. But errors accumulate, limiting the size of computation. New analog AI chip Newer analog approaches limit errors, allowing for large computations while still saving energy. Alas, modern AI has outgrown its hardware’s transport infrastructure. Since at least the 1990s , interconnect bandwidth has not kept pace with the explosion in peak processing power. The resulting congestion, known as the von Neumann bottleneck , means processors must often wait for their data to arrive. AI computing is particularly vulnerable because it requires the repetitive retrieval of model weights from memory. When researchers tested several different open-source LLMs on an Nvidia H100 GPU, they found its processors idled for more than half the time on average. This explains why the vast majority of a GPU’s power budget is spent on memory access. Typically, more power buys more operations per second, but those returns diminish sharply in today’s data-center systems. Engineers have floated many ideas for relieving the congestion. One is to redesign the hardware to cut trips short by ensuring that data doesn’t leave its local district, since shorter trips require less power. The company d-Matrix ’s Raptor, for example, stacks logic atop memory, shortening most data movement from millimeters to micrometers. What, then, if you cut the distance to zero by computing in the memory itself, as some conventional digital chipmakers are doing ? This is where analog enters the scene. In analog hardware like resistive RAM, flash memory, and analog SRAM, you can store values as electrical conductance (or equivalently, as resistance) that interacts with passing current. This approach is particularly beneficial for neural networks because it’s easy to store model weights in those values. Applying a voltage representing an activation value performs the needed multiplication because the resulting current represents the product of voltage (activation) times conductance (weight). Analog AI seems elegant, but it faces some fundamental issues. Analog hardware tends to be “fuzzy”—it’s less accurate than digital memory, and it’s more vulnerable to manufacturing variations and to fluctuations in voltage and temperature. For these reasons, engineers at Syntiant , in Irvine, Calif., who had initially hoped to carry out analog computing within flash memory, shifted to a purely digital design in 2019. Even if they overcome these problems, many analog AI companies are looking beyond LLMs. Low power use and low latency may suit small models, such as machine vision in wearables and autonomous vehicles, which must run on batteries and may lack cloud access. Mythic and Anaflash are offering hardware for such edge applications. “Edge AI will be the first landing spot for [analog in-memory computing] in the market,” says Daniele Ielmini , an electrical engineer at the Polytechnic University of Milan. “That is where energy efficiency is most needed.” How a Hybrid Analog-Digital Approach Could Save Energy Yet, faced with traditional computing’s never-ending thirst for power, more than one company has devised a way to apply analog in-memory computing to LLMs. They do it by hybridizing analog and digital components. EnCharge’s EN100 is a good example. The EN100 chip uses a new architecture to carry out the multiply-and-sum operations that are so essential to neural-network computation. Instead of doing all the summing digitally, EnCharge, in Santa Clara, Calif., cleverly uses a network of switched capacitors mated to the RAM holding the network weights. The chip adds the charges on those capacitors together passively to perform summation. This approach, which EnCharge calls “virtualized in-memory computing,” allows the EN100 to handle LLM workloads. The company claims the EN100 can reach 40 tera…",
       "sourceMaterialType": "rss",
-      "contentGenerationMode": "source-grounded-structured-fallback",
-      "translatedSourceTitle": "APOD：2026年12月26日 – 让-弗朗索瓦·米勒的《星夜》",
-      "translatedSourceMaterial": "APOD 科学 APOD APOD：2026年12月26日 –… 今日APOD 存档 投稿 搜索 APOD 日历 RSS 教育 关于 讨论 APOD 天文每日一图 探索宇宙！每天都会精选一张我们迷人宇宙的不同图片或照片，并附上一段由专业天文学家撰写的简短说明。星夜，作者：[…]",
+      "translatedSourceTitle": "耗能巨大的数据中心将在 2027 年迎来模拟芯片",
+      "translatedSourceMaterial": "2027年，芯片制造商Mythic AI将推出Vanguard ，这是一款专为大型语言模型的繁重工作负载而设计的数据处理设备。如今，AI加速器和相关硬件比比皆是，但Vanguard的产品在一点上与大多数产品截然不同：它进行的是模拟计算。模拟人工智能并不是一个新概念。 它直接在计算机内存中运行，消除了数据在内存和逻辑芯片之间移动时耗时耗能的等待。研究人员已探索将其应用于可穿戴设备和自动驾驶汽车等边缘设备，在这些设备中，快速、低功耗的推理至关重要。由于精度较低，模拟技术一直无法处理高负载的 LLM。 然而，Mythic、EnCharge AI等芯片设计公司现在正在探索将模拟技术用于以前属于GPU的任务，因为与此相比，数据中心对功耗的无尽渴求使低功耗模拟技术看起来极具吸引力。如果他们是对的，那么模拟技术可以用上当今数据中心系统所需功耗的一小部分来运行LLM。 EnCharge首席执行官兼普林斯顿大学电气工程师Naveen Verma表示：“目前，整个行业的全面能效已成为制约因素。” 模拟技术应对冯·诺依曼瓶颈数据中心以耗电量大而闻名，这在一定程度上归因于一项基本的设计原则。 几十年来，芯片制造商将逻辑和存储器划分为计算机内的不同区域，使用数据总线在两者之间传输信息。类比的作用……",
       "translationProvider": "MyMemory 公共翻译服务",
       "translationMode": "machine-translation",
       "contentGenerationFallbackReason": "Expecting value: line 1 column 1 (char 0)",
-      "contentCharacterCount": 955
+      "contentGenerationMode": "source-grounded-structured-fallback",
+      "contentCharacterCount": 1347
     },
     {
       "id": 103,
@@ -3987,18 +3987,18 @@
     }
   ],
   "collection": {
-    "id": "2026-12-27T13:28:55.358929+00:00",
-    "startedAt": "2026-12-27T13:28:48.366358+00:00",
-    "finishedAt": "2026-12-27T13:28:55.358929+00:00",
+    "id": "2026-12-27T18:54:31.333622+00:00",
+    "startedAt": "2026-12-27T18:54:23.479223+00:00",
+    "finishedAt": "2026-12-27T18:54:31.333622+00:00",
     "status": "partial",
     "sourcesTotal": 36,
     "sourcesSucceeded": 35,
     "sourcesFailed": 1,
     "fetched": 343,
     "added": 246,
-    "duplicates": 54,
+    "duplicates": 53,
     "invalid": 1,
-    "staleSkipped": 42,
+    "staleSkipped": 43,
     "maxSourceAgeDays": 45,
     "errors": [
       {
@@ -4012,7 +4012,7 @@
         "source": "中国人民银行",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1202,
+        "durationMs": 1623,
         "fetched": 10,
         "added": 2,
         "duplicates": 8
@@ -4022,7 +4022,7 @@
         "source": "中华人民共和国科学技术部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1313,
+        "durationMs": 1698,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4032,7 +4032,7 @@
         "source": "中国科学院",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2331,
+        "durationMs": 2915,
         "fetched": 10,
         "added": 7,
         "duplicates": 3
@@ -4042,7 +4042,7 @@
         "source": "中华人民共和国国家发展和改革委员会",
         "status": "success",
         "attempts": 1,
-        "durationMs": 414,
+        "durationMs": 214,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4052,7 +4052,7 @@
         "source": "中央广播电视总台《创新进行时》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 749,
+        "durationMs": 1136,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4062,7 +4062,7 @@
         "source": "中央广播电视总台《透视新科技》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 764,
+        "durationMs": 988,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4072,7 +4072,7 @@
         "source": "中央广播电视总台《地理·中国》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 700,
+        "durationMs": 1031,
         "fetched": 10,
         "added": 2,
         "duplicates": 8
@@ -4082,17 +4082,17 @@
         "source": "中央广播电视总台《探索·发现》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 894,
+        "durationMs": 1022,
         "fetched": 10,
-        "added": 9,
-        "duplicates": 1
+        "added": 10,
+        "duplicates": 0
       },
       {
         "sourceId": "china-cctv-humanities-video",
         "source": "中央广播电视总台《百家讲坛》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1061,
+        "durationMs": 915,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4102,7 +4102,7 @@
         "source": "科普中国",
         "status": "failed",
         "attempts": 1,
-        "durationMs": 3847,
+        "durationMs": 3993,
         "fetched": 0,
         "added": 0,
         "duplicates": 0,
@@ -4113,7 +4113,7 @@
         "source": "中国数字科技馆",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2022,
+        "durationMs": 2589,
         "fetched": 6,
         "added": 5,
         "duplicates": 0
@@ -4123,7 +4123,7 @@
         "source": "中华人民共和国国家统计局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 3462,
+        "durationMs": 3410,
         "fetched": 10,
         "added": 7,
         "duplicates": 3
@@ -4133,7 +4133,7 @@
         "source": "中华人民共和国国家能源局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1593,
+        "durationMs": 990,
         "fetched": 10,
         "added": 3,
         "duplicates": 7
@@ -4143,7 +4143,7 @@
         "source": "中华人民共和国农业农村部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1325,
+        "durationMs": 1672,
         "fetched": 10,
         "added": 3,
         "duplicates": 7
@@ -4153,7 +4153,7 @@
         "source": "中华人民共和国文化和旅游部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1763,
+        "durationMs": 1457,
         "fetched": 10,
         "added": 5,
         "duplicates": 5
@@ -4163,7 +4163,7 @@
         "source": "MIT Technology Review",
         "status": "success",
         "attempts": 1,
-        "durationMs": 72,
+        "durationMs": 60,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4173,7 +4173,7 @@
         "source": "IEEE Spectrum",
         "status": "success",
         "attempts": 1,
-        "durationMs": 193,
+        "durationMs": 289,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4183,7 +4183,7 @@
         "source": "Manufacturing Dive",
         "status": "success",
         "attempts": 1,
-        "durationMs": 85,
+        "durationMs": 67,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4193,7 +4193,7 @@
         "source": "Semiconductor Engineering",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1145,
+        "durationMs": 1024,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4203,9 +4203,9 @@
         "source": "Global Ag Tech Initiative",
         "status": "success",
         "attempts": 1,
-        "durationMs": 87,
+        "durationMs": 168,
         "fetched": 10,
-        "added": 2,
+        "added": 1,
         "duplicates": 0
       },
       {
@@ -4213,7 +4213,7 @@
         "source": "Open Culture",
         "status": "success",
         "attempts": 1,
-        "durationMs": 282,
+        "durationMs": 397,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4223,7 +4223,7 @@
         "source": "European Central Bank",
         "status": "success",
         "attempts": 1,
-        "durationMs": 281,
+        "durationMs": 332,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4233,7 +4233,7 @@
         "source": "U.S. Energy Information Administration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 132,
+        "durationMs": 82,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4253,7 +4253,7 @@
         "source": "Bank for International Settlements",
         "status": "success",
         "attempts": 1,
-        "durationMs": 372,
+        "durationMs": 705,
         "fetched": 7,
         "added": 6,
         "duplicates": 0
@@ -4263,7 +4263,7 @@
         "source": "U.S. National Science Foundation",
         "status": "success",
         "attempts": 1,
-        "durationMs": 132,
+        "durationMs": 110,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4273,7 +4273,7 @@
         "source": "U.S. National Institute of Standards and Technology",
         "status": "success",
         "attempts": 1,
-        "durationMs": 76,
+        "durationMs": 57,
         "fetched": 10,
         "added": 7,
         "duplicates": 0
@@ -4283,7 +4283,7 @@
         "source": "U.S. Department of Energy",
         "status": "success",
         "attempts": 1,
-        "durationMs": 41,
+        "durationMs": 192,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4293,7 +4293,7 @@
         "source": "USDA Agricultural Research Service",
         "status": "success",
         "attempts": 1,
-        "durationMs": 388,
+        "durationMs": 469,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4303,7 +4303,7 @@
         "source": "National Association of Manufacturers",
         "status": "success",
         "attempts": 1,
-        "durationMs": 218,
+        "durationMs": 259,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4313,7 +4313,7 @@
         "source": "Harvard Gazette Arts & Humanities",
         "status": "success",
         "attempts": 1,
-        "durationMs": 288,
+        "durationMs": 264,
         "fetched": 10,
         "added": 7,
         "duplicates": 0
@@ -4323,7 +4323,7 @@
         "source": "NASA Breaking News",
         "status": "success",
         "attempts": 1,
-        "durationMs": 99,
+        "durationMs": 62,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4333,7 +4333,7 @@
         "source": "European Space Agency Science & Exploration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 536,
+        "durationMs": 604,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4343,7 +4343,7 @@
         "source": "CGIAR",
         "status": "success",
         "attempts": 1,
-        "durationMs": 315,
+        "durationMs": 348,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4353,7 +4353,7 @@
         "source": "Intergovernmental Panel on Climate Change",
         "status": "success",
         "attempts": 1,
-        "durationMs": 848,
+        "durationMs": 1271,
         "fetched": 10,
         "added": 3,
         "duplicates": 0
@@ -4363,7 +4363,7 @@
         "source": "Smithsonian Magazine",
         "status": "success",
         "attempts": 1,
-        "durationMs": 92,
+        "durationMs": 112,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
