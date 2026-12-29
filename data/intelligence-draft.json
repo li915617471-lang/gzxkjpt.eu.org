@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:41:40.041436+00:00",
+  "generatedAt": "2026-12-29T21:15:46.486354+00:00",
   "stories": [
     {
       "id": 1,
@@ -2646,34 +2646,34 @@
       "translatedSourceMaterial": ""
     },
     {
-      "id": 90,
+      "id": 95,
       "category": "科技",
-      "categoryEvidenceScore": 3,
+      "categoryEvidenceScore": 2,
       "categoryScores": {
         "金融": 0,
-        "科技": 6,
+        "科技": 5,
         "工业": 0,
-        "能源": 0,
+        "能源": 1,
         "农业": 0,
         "人文": 0
       },
-      "categoryClassificationMargin": 6,
+      "categoryClassificationMargin": 4,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "科技前沿观察：我们如何知道自己发现了地球以外的生命？",
-      "excerpt": "《麻省理工科技评论》解读：让我们的撰稿人为您梳理复杂而纷繁的科技世界，帮助您了解未来将发生什么。您可以在此处阅读该系列的更多内容。五十年前，一个笨拙的机器人独自站在火星克里斯平原寒冷干燥的平原上，伸出采样臂，舀起……经过数十年的夸大宣传，天体生物学家正试图以更系统的方式…… 潜在的生物标志。技术是否产生行业影响…",
-      "body": "核心进展\n\n《麻省理工科技评论》解读：让我们的撰稿人为您梳理复杂而纷繁的科技世界，帮助您了解未来将发生什么。您可以在此处阅读该系列的更多内容。五十年前，一个笨拙的机器人独自站在火星克里斯平原寒冷干燥的平原上，伸出采样臂，舀起……经过数十年的夸大宣传，天体生物学家正试图以更系统的方式…… 潜在的生物标志。。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：麻省理工科技评论公开资料。版权归原作者或发布机构所有，请以原文为准。",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots.jpg?w=840",
+      "title": "科技前沿观察：谁将获得月球的无线电频谱？",
+      "excerpt": "2027年10月和11月，预计来自约160个国家的代表将齐聚上海，为地球上以及现在月球上的不同应用分配无线电频谱。他们将齐聚国际电信联盟2027年世界无线电通信大会（WRC-27），这是已有百余年历史的无线电通信会议系列中的最新一届。 历年来，这些会议制定了全球无线电规则…",
+      "body": "核心进展\n\n2027年10月和11月，预计来自约160个国家的代表将齐聚上海，为地球上以及现在月球上的不同应用分配无线电频谱。他们将齐聚国际电信联盟2027年世界无线电通信大会（WRC-27），这是已有百余年历史的无线电通信会议系列中的最新一届。 历年来，这些会议制定了全球无线电规则，包括SOS遇险呼叫（1906年）和无线电天文专用频段（1959年、1963年和1971年）。即将召开的会议预计将首次审议月球上及周围的无线电通信专用频段。美国宇航局计划于2027年执行“阿耳特弥斯”登月任务，预计于2028年实现载人着陆。 总部位于休斯顿的Intuitive Machines和总部位于德州锡达帕克的Firefly Aerospace也计划在2027年或此后不久实施登月任务。伦敦咨询公司Access Partnership的空间与连接事务副总监Xochitl Hernández Medina表示：“月球具有经济潜力、科学潜力以及旅游潜力。”该公司为企业提供有关WRC-27流程的咨询服务。 为了提前应对预计将出现的月球通信流量激增，WRC-27代表将审议月球表面以及月球轨道飞行器与月球表面之间无线电链路的最佳频率。（11月，国际电联成员通过了首项月球通信决定……。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：电气电子工程师学会科技观察公开资料。版权归原作者或发布机构所有，请以原文为准。",
+      "image": "https://spectrum.ieee.org/media-library/digital-collage-of-earth-and-moon-linked-by-colorful-geometric-data-patterns.png?id=68942953&width=980",
       "imageFallback": "assets/datacenter.jpg",
       "imageSourceType": "rss",
-      "imageAttribution": "MIT Technology Review",
-      "originalTitle": "How will we know when we’ve found life beyond Earth?",
-      "originalExcerpt": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "imageAttribution": "IEEE Spectrum",
+      "originalTitle": "Who Gets the Moon’s Radio Spectrum?",
+      "originalExcerpt": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the International Telecommunication Union ’s World Radiocommunication Conference 2027 (WRC-27), the latest in a line of radio gatherings tracing back more than a century. These meetings have historically organized global radio rules, including the SOS distress call (1906) and protected bands for radio astronomy (1959, 1963, and 1971). The coming conference is expected to consider, for the first time , dedicated frequency bands for radio communication on and around the moon. NASA is slated to have an Artemis mission to the moon in 2027, with a crewed landing expected in 2028 . Houston-based Intuitive Machines and Cedar Park, Texas–based Firefly Aerospace also plan to have missions landing on the lunar surface in 2027 or soon after . “The moon has economic potential, scientific potential, and touristic potential,” says Xochitl Hernández Medina , associate director of space and connectivity at Access Partnership , a London consultancy that advises companies on WRC-27 processes. To get ahead of the expected glut of lunar communications traffic, WRC-27 delegates will consider the best frequencies for radio links on the lunar surface and between moon-orbiting craft and the surface. (In November, ITU members adopted their first lunar communications decision , although they did not set aside any frequency bands.) Ruhai Wang , professor of electrical and computer engineering at Lamar University, in Beaumont, Texas, researches the systems that will run over whatever frequencies WRC-27 assigns. To build a standardized communications backbone, he says, it is “better to have the frequency bandwidth allocated for lunar and [Solar System Internet] networks as early as possible.” TESTING 456 NASA, the European Space Agency, and the Japanese Aerospace Exploration…",
+      "source": "IEEE Spectrum",
+      "sourceUrl": "https://spectrum.ieee.org/moon-radio-spectrum",
       "author": "",
       "language": "zh-CN",
       "sourceLanguage": "en",
-      "confidence": 88,
+      "confidence": 90,
       "time": "待审核",
       "readMinutes": 4,
       "heat": 78,
@@ -2682,24 +2682,24 @@
         "科技"
       ],
       "status": "review",
-      "collectionSourceId": "mit-technology-review",
-      "sourceType": "professional",
+      "collectionSourceId": "ieee-spectrum",
+      "sourceType": "research",
       "sourceRegion": "全球",
-      "sourceTrustLevel": "professional",
-      "originalPublishedAt": "Tue, 29 Dec 2026 10:00:00 +0000",
-      "sourcePublishedAt": "2026-12-29T10:00:00+00:00",
-      "collectedAt": "2026-12-29T12:41:39.283262+00:00",
+      "sourceTrustLevel": "authoritative",
+      "originalPublishedAt": "Tue, 29 Dec 2026 15:00:03 +0000",
+      "sourcePublishedAt": "2026-12-29T15:00:03+00:00",
+      "collectedAt": "2026-12-29T21:15:45.817967+00:00",
       "freshnessDays": 0,
       "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a… After decades of hyped results, astrobiologists are trying to be more systematic about potential biosignatures.",
+      "sourceMaterial": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the International Telecommunication Union ’s World Radiocommunication Conference 2027 (WRC-27), the latest in a line of radio gatherings tracing back more than a century. These meetings have historically organized global radio rules, including the SOS distress call (1906) and protected bands for radio astronomy (1959, 1963, and 1971). The coming conference is expected to consider, for the first time , dedicated frequency bands for radio communication on and around the moon. NASA is slated to have an Artemis mission to the moon in 2027, with a crewed landing expected in 2028 . Houston-based Intuitive Machines and Cedar Park, Texas–based Firefly Aerospace also plan to have missions landing on the lunar surface in 2027 or soon after . “The moon has economic potential, scientific potential, and touristic potential,” says Xochitl Hernández Medina , associate director of space and connectivity at Access Partnership , a London consultancy that advises companies on WRC-27 processes. To get ahead of the expected glut of lunar communications traffic, WRC-27 delegates will consider the best frequencies for radio links on the lunar surface and between moon-orbiting craft and the surface. (In November, ITU members adopted their first lunar communications decision , although they did not set aside any frequency bands.) Ruhai Wang , professor of electrical and computer engineering at Lamar University, in Beaumont, Texas, researches the systems that will run over whatever frequencies WRC-27 assigns. To build a standardized communications backbone, he says, it is “better to have the frequency bandwidth allocated for lunar and [Solar System Internet] networks as early as possible.” TESTING 456 NASA, the European Space Agency, and the Japanese Aerospace Exploration Agency have developed a protocol called LunaNet for radio communications around the moon. A 2027 conference in Shanghai (WRC-27) will be weighing systems like LunaNet as inspiration for new, universal lunar radio standards. Chris Philpot NASA, the European Space Agency (ESA), and the Japan Aerospace Exploration Agency (JAXA) have laid out plans for a shared set of lunar communications protocols. Called LunaNet , the protocols will use separate frequency bands for tasks such as orbit-to-surface radio links. (See diagram, “Title.”) According to Chris Johnson —space-law lecturer at Leiden University in the Netherlands, who follows ITU and WRC work but is not part of the WRC talks—engineers already know enough about lunar radio communications for the conference to start divvying up frequencies. “I think we have enough knowledge to know which frequencies are best for cislunar uplink, downlink, crosslink, surface operations, and Earth-moon,” he says. As with terrestrial radio standards, he says it’s expected that countries will mostly police themselves. “Each country with national space activities on the moon is responsible for those activities,” Johnson says. “So each state has a duty to ensure they are not interfering with others.” What Will Still Be Left Open? According to Hernández, WRC-27 will still leave plenty of room for future negotiations. For instance, it will not decide on a lunar standard time or on protocols for handling communications disruptions. “This WRC is just focused on having new allocations for frequencies and setting the principles,” she says. “But for the details on how they are going to work, we’ll need new recommendations.” Wang says one of his specialties, disruption-tolerant communications networks , will not be considered at WRC-27, but it will be implemented in LunaNet. Wang’s protocol starts storing data whenever a lunar radio link drops—which for typical lunar communications, he says, could be for hours or days. Once the link is restored, the nodes will begin retransmission from where the severed connection left off. “The effect will be the same as entering a very long tunnel while in a video call on your phone,” he says. Will Lunar Communications Interfere With Other Activities on the Moon? The far side of the moon, which never faces Earth and thus is permanently shielded from the noise of terrestrial radio communications, is considered one of the best locations in the solar system for radio astronomy. However, that splendid isolation is threatened by visiting spacecraft crammed with electronics. Although previous WRC standards have helped to preserve the quiet, Johnson says, they “do not create a completely radio-silent lunar far side.” Without concerted efforts, the far side’s radio noise problem will get worse. One estimate from last July projects that by 2029 up to 16 lunar satellites could be flying over the far side’s mostly pristine radio environment. According to Jack Burns , a professor emeritus of astrophysical and planetary sciences at the University of Colorado, Boulder, who has long championed putting a radio telescope on the far side, the radio noise problem goes beyond even what WRC-27 regulates. “The problem is…power supplies, computers, etc., leak low-frequency emission that can contaminate our observational band,” he says. But, he adds, there’s a simple hack: Putting a metal shell blocking stray signals (a Faraday cage) around the satellites’ electronics should reduce the leakage.",
       "sourceMaterialType": "rss",
-      "translatedSourceTitle": "我们如何知道自己发现了地球以外的生命？",
-      "translatedSourceMaterial": "《麻省理工科技评论》解读：让我们的撰稿人为您梳理复杂而纷繁的科技世界，帮助您了解未来将发生什么。您可以在此处阅读该系列的更多内容。五十年前，一个笨拙的机器人独自站在火星克里斯平原寒冷干燥的平原上，伸出采样臂，舀起……经过数十年的夸大宣传，天体生物学家正试图以更系统的方式…… 潜在的生物标志。",
+      "translatedSourceTitle": "谁将获得月球的无线电频谱？",
+      "translatedSourceMaterial": "2027年10月和11月，预计来自约160个国家的代表将齐聚上海，为地球上以及现在月球上的不同应用分配无线电频谱。他们将齐聚国际电信联盟2027年世界无线电通信大会（WRC-27），这是已有百余年历史的无线电通信会议系列中的最新一届。 历年来，这些会议制定了全球无线电规则，包括SOS遇险呼叫（1906年）和无线电天文专用频段（1959年、1963年和1971年）。即将召开的会议预计将首次审议月球上及周围的无线电通信专用频段。美国宇航局计划于2027年执行“阿耳特弥斯”登月任务，预计于2028年实现载人着陆。 总部位于休斯顿的Intuitive Machines和总部位于德州锡达帕克的Firefly Aerospace也计划在2027年或此后不久实施登月任务。伦敦咨询公司Access Partnership的空间与连接事务副总监Xochitl Hernández Medina表示：“月球具有经济潜力、科学潜力以及旅游潜力。”该公司为企业提供有关WRC-27流程的咨询服务。 为了提前应对预计将出现的月球通信流量激增，WRC-27代表将审议月球表面以及月球轨道飞行器与月球表面之间无线电链路的最佳频率。（11月，国际电联成员通过了首项月球通信决定……",
       "translationProvider": "MyMemory 公共翻译服务",
       "translationMode": "machine-translation",
       "contentGenerationFallbackReason": "Expecting value: line 1 column 1 (char 0)",
       "contentGenerationMode": "source-grounded-structured-fallback",
-      "contentCharacterCount": 973
+      "contentCharacterCount": 1332
     },
     {
       "id": 109,
@@ -2753,55 +2753,60 @@
       "translatedSourceMaterial": ""
     },
     {
-      "id": 99,
+      "id": 229,
       "category": "能源",
-      "categoryEvidenceScore": 6,
+      "categoryEvidenceScore": 4,
       "categoryScores": {
         "金融": 0,
-        "科技": 5,
+        "科技": 0,
         "工业": 0,
-        "能源": 7,
+        "能源": 5,
         "农业": 0,
-        "人文": 0
+        "人文": 3
       },
       "categoryClassificationMargin": 2,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "Guarding the Planet from Solar Storms",
-      "excerpt": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the way for cheaper, more agile deep-space exploration using…",
-      "body": "核心信息 该条目来自公开订阅源，尚待编辑补充中文摘要。 编辑状态 这是一条属于“能源”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“电气电子工程师学会科技观察”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
-      "image": "https://spectrum.ieee.org/media-library/a-metal-assembly-containing-a-cylindrical-object-is-connected-to-multiple-wiring-harnesses-and-emits-a-faint-plume-of-bluish-lig.jpg?id=68908748&width=980",
+      "title": "能源前沿观察：加利福尼亚州已成功救助500多只沾满原油的鸟类。罪魁祸首是一艘1953年在旧金山附近沉没的船只",
+      "excerpt": "最近的暴风雨和高潮使“雅各布·卢肯巴赫”号（S.S. Jacob Luckenbach）的燃油泄漏。“雅各布·卢肯巴赫”号是一艘长468英尺的蒸汽船，在浓雾中被另一艘船撞击后，于距该市17英里处沉没。能源技术能否扩大应用，往往取决于系统成本、峰谷匹配、并网条件、备用能力和当地规则。关注这些约束，可以避免把一次性项目成功误认为所有地区都能复制。",
+      "body": "核心进展\n\n最近的暴风雨和高潮使“雅各布·卢肯巴赫”号（S.S. Jacob Luckenbach）的燃油泄漏。“雅各布·卢肯巴赫”号是一艘长468英尺的蒸汽船，在浓雾中被另一艘船撞击后，于距该市17英里处沉没。。这一进展属于能源领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n能源信息同时受到资源禀赋、基础设施、政策、气候、价格和国际贸易影响。装机容量、发电量、储能时长、利用率和碳排放是不同概念，不能直接互换。报道中的同比、环比和预测值也必须确认各自的基期。理解能源项目可以拆成资源端、转换端、网络端和消费端：资源决定可获得性，设备决定转换效率，电网或管网决定可调度性，终端需求决定商业价值。储能、氢能和可再生能源还要考虑材料、寿命、回收和安全。\n\n关键内容\n\n理解能源项目可以拆成资源端、转换端、网络端和消费端：资源决定可获得性，设备决定转换效率，电网或管网决定可调度性，终端需求决定商业价值。储能、氢能和可再生能源还要考虑材料、寿命、回收和安全。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n能源技术能否扩大应用，往往取决于系统成本、峰谷匹配、并网条件、备用能力和当地规则。关注这些约束，可以避免把一次性项目成功误认为所有地区都能复制。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：史密森学会杂志公开资料。版权归原作者或发布机构所有，请以原文为准。",
+      "image": "https://th-thumbnailer.cdn-si-edu.com/RM1uMJvDVHeHY9ex2eZa3VYv7HE=/420x240/filters:focal(3000x2000:3001x2001)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/81/2c/812ca732-56bc-4935-ac17-4e53ab126cbf/owcn_oiled_american_loon_credit_owcn.jpg",
       "imageFallback": "assets/energy.jpg",
       "imageSourceType": "rss",
-      "imageAttribution": "IEEE Spectrum",
-      "originalTitle": "Guarding the Planet from Solar Storms",
-      "originalExcerpt": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the way for cheaper, more agile deep-space exploration using CubeSats. HENON will be the first CubeSat to use its own thrusters to cross a vast region of space to reach a destination, a distant retrograde orbit around the sun that’s never before been occupied by an artificial satellite. The CubeSat is set to launch in March aboard an Ariane 6 rocket, as a piggyback on the Plato mission , which will search for earthlike exoplanets. “The first and foremost objective of the HENON mission is to demonstrate that CubeSats can fly by themselves in deep space and perform missions,” says Roger Walker , head of the In-Orbit Technology Demonstration & Validation Division at the European Space Agency , which developed the mission. “In HENON’s case, it will also prove whether we can provide those advanced warnings of CMEs, which would be a big improvement on what we currently have.” Why are CMEs such a big problem? CMEs, or coronal mass ejections , are the expulsions of magnetized plasma from the sun’s upper atmosphere that hurtle toward our planet. In its remote orbit, HENON will spend around three months a year directly between the sun and Earth, having a unique view of the intensity of CMEs. Although space weather forecasters on Earth see when the sun blasts out a CME, they currently have very limited means of predicting how powerful the impacts of that mass ejection will be. CMEs take about three days to reach Earth. When they hit the planet’s magnetosphere, they can disrupt its magnetic field, triggering mesmerizing auroral displays but also geomagnetic storms that can knock out power grids, damage satellites and oil pipelines, and disrupt GPS signals. The scale of the impact does not depend only on the mass ejection’s size. The orientation of the plasma’s…",
-      "source": "IEEE Spectrum",
-      "sourceUrl": "https://spectrum.ieee.org/guarding-from-solar-storms",
+      "imageAttribution": "Smithsonian Magazine",
+      "originalTitle": "More Than 500 Oil-Covered Birds Have Been Rescued in California. A 1953 Shipwreck Near San Francisco Is to Blame",
+      "originalExcerpt": "Recent storms and high tides have dislodged oil from the S.S. Jacob Luckenbach, a 468-foot steamship that sank 17 miles from the city after being struck by another ship amid dense fog",
+      "source": "Smithsonian Magazine",
+      "sourceUrl": "https://www.smithsonianmag.com/smart-news/more-than-500-oil-covered-birds-have-been-rescued-in-california-a-1953-shipwreck-near-san-francisco-is-to-blame-180990112/",
       "author": "",
-      "language": "en",
+      "language": "zh-CN",
       "sourceLanguage": "en",
-      "confidence": 90,
+      "confidence": 89,
       "time": "待审核",
-      "readMinutes": 6,
+      "readMinutes": 4,
       "heat": 78,
-      "date": "2026-12-23",
+      "date": "2026-12-29",
       "tags": [
         "能源"
       ],
       "status": "review",
-      "collectionSourceId": "ieee-spectrum",
+      "collectionSourceId": "smithsonian-magazine",
       "sourceType": "research",
       "sourceRegion": "全球",
-      "sourceTrustLevel": "authoritative",
-      "originalPublishedAt": "Wed, 23 Dec 2026 14:00:01 +0000",
-      "sourcePublishedAt": "2026-12-23T14:00:01+00:00",
-      "collectedAt": "2026-12-23T19:04:09.644813+00:00",
+      "sourceTrustLevel": "professional",
+      "originalPublishedAt": "Tue, 29 Dec 2026 14:34:45 +0000",
+      "sourcePublishedAt": "2026-12-29T14:34:45+00:00",
+      "collectedAt": "2026-12-29T21:15:46.469626+00:00",
       "freshnessDays": 0,
-      "reviewNote": "来源可信度较高，仍需核对标题、摘要和原始链接",
-      "sourceMaterial": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the way for cheaper, more agile deep-space exploration using CubeSats. HENON will be the first CubeSat to use its own thrusters to cross a vast region of space to reach a destination, a distant retrograde orbit around the sun that’s never before been occupied by an artificial satellite. The CubeSat is set to launch in March aboard an Ariane 6 rocket, as a piggyback on the Plato mission , which will search for earthlike exoplanets. “The first and foremost objective of the HENON mission is to demonstrate that CubeSats can fly by themselves in deep space and perform missions,” says Roger Walker , head of the In-Orbit Technology Demonstration & Validation Division at the European Space Agency , which developed the mission. “In HENON’s case, it will also prove whether we can provide those advanced warnings of CMEs, which would be a big improvement on what we currently have.” Why are CMEs such a big problem? CMEs, or coronal mass ejections , are the expulsions of magnetized plasma from the sun’s upper atmosphere that hurtle toward our planet. In its remote orbit, HENON will spend around three months a year directly between the sun and Earth, having a unique view of the intensity of CMEs. Although space weather forecasters on Earth see when the sun blasts out a CME, they currently have very limited means of predicting how powerful the impacts of that mass ejection will be. CMEs take about three days to reach Earth. When they hit the planet’s magnetosphere, they can disrupt its magnetic field, triggering mesmerizing auroral displays but also geomagnetic storms that can knock out power grids, damage satellites and oil pipelines, and disrupt GPS signals. The scale of the impact does not depend only on the mass ejection’s size. The orientation of the plasma’s magnetic field affects whether the charged cloud slides past our planet or breaks through its magnetic field, inducing currents in Earth’s crust and atmosphere. Geomagnetic storms can knock out power grids, damage satellites and oil pipelines, and disrupt GPS signals. “We can’t tell from a picture of the sun where the CME’s magnetic field is pointing,” says Jonathan Eastwood , a professor of space physics at Imperial College London , and a leader of the team that built one of the instruments aboard HENON. “The only way to know is to measure it in situ with a satellite, but the satellites that do that currently sit at the Lagrange point 1 between the sun and Earth.” Imagery from the ESA Proba-3 spacecraft shows mass ejections from the sun in the inner corona (green) and outer corona (red). Proba-2/Proba-3/SOHO/SWAP/ASPIICS/LASCO C2/NASA/ESA The Lagrange point 1 (L1) is a region on the sun-Earth axis, around 1.5 million km from Earth, where the gravitational forces of the two bodies are in balance. When a CME reaches L1, satellites such as the National Oceanic and Atmospheric Administration’s SOLAR-1 and DSCOVR measure its strength and magnetic orientation and beam the data to Earth. But the warning only reaches Earth one hour—at best—before the CME does. That’s not enough. “ Power grid operators need at least 2 to 3 hours’ advance warning to take operational measures to protect the grids from the worst effects of severe space weather,” says Eastwood. How will HENON warn us about CMEs? This is where the 30-kilogram HENON will make a difference. In its distant retrograde orbit, the CubeSat will circle the sun on a slightly elliptical trajectory overlapping with Earth’s more circular orbit. (The retrograde part means that the satellite will appear from Earth to be orbiting around it in the opposite direction of the moon’s orbit.) An object in a distant retrograde orbit can move within a range from 12 million to 24 million km from Earth. For about three months each year, the spacecraft will be traversing between the sun and Earth about 10 times as close as L1 to the sun. The HENON acronym nods to French astronomer Michel Hénon , who in 1969 first described the distant retrograde orbit. And it took some lexical gymnastics to make the satellite’s official name fit that acronym: “HEliospheric pioNeer for sOlar and interplanetary threats defeNce.” The HENON CubeSat is powered by two solar panels that generate about 200 watts altogether. HENON’s suite of sensors includes a magnetometer, an energetic particle flux telescope, and a Faraday Cup Analyzer, which catches energetic particles and measures their charge. The CubeSat will use these tools to sample the passing mass ejection up to 6 hours before its encounter with Earth. “The magnetometer will be measuring the interplanetary magnetic field and the perturbations caused by a passing CME,” says Walker , of the European Space Agency (ESA). “The other two instruments are measuring the properties of the particles of the solar wind and the flux of the relativistic particles that precedes the arrival of the CME.” HENON’s onboard computer will process the measurements and send warnings to Earth when it determines that a CME is on course to Earth and has a concerning magnetic-field orientation. Walker emphasizes that HENON’s alerts won’t be used for official forecasting of space weather, but hopes the mission will be a stepping-stone for an entire constellation of satellites in distant retrograde orbits that will provide early warnings year-round. Other CubeSats have been sent on deep space missions before, but HENON will be the first mini-satellite to venture out beyond the Earth-moon system using only onboard propulsion. The satellite’s miniaturized xenon-fueled gridded ion thruster will take a little over a year to push the spacecraft to its solar orbit. One of the chief goals of HENON “is to lower the entry-level cost of deep space exploration by more than an order of magnitude,” says Walker.…",
+      "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
+      "sourceMaterial": "Recent storms and high tides have dislodged oil from the S.S. Jacob Luckenbach, a 468-foot steamship that sank 17 miles from the city after being struck by another ship amid dense fog",
       "sourceMaterialType": "rss",
-      "translatedSourceTitle": "",
-      "translatedSourceMaterial": ""
+      "translatedSourceTitle": "加利福尼亚州已成功救助500多只沾满原油的鸟类。罪魁祸首是一艘1953年在旧金山附近沉没的船只",
+      "translatedSourceMaterial": "最近的暴风雨和高潮使“雅各布·卢肯巴赫”号（S.S. Jacob Luckenbach）的燃油泄漏。“雅各布·卢肯巴赫”号是一艘长468英尺的蒸汽船，在浓雾中被另一艘船撞击后，于距该市17英里处沉没。",
+      "translationProvider": "MyMemory 公共翻译服务",
+      "translationMode": "machine-translation",
+      "contentGenerationFallbackReason": "Expecting value: line 1 column 1 (char 0)",
+      "contentGenerationMode": "source-grounded-structured-fallback",
+      "contentCharacterCount": 919
     },
     {
       "id": 89,
@@ -2875,7 +2880,7 @@
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
       "title": "What Happened to the Seven Wonders of the Ancient World — and What They Looked Like During Their Glory Days",
       "excerpt": "Here in the twenty-first century, only one of the seven wonders of the ancient world still stands: the Great Pyramid of Giza. Ironically, it’s by far the oldest of the group, to the extent that it would have been regarded as ancient even by the ancients themselves. A full…",
-      "body": "核心信息\n\n该条目来自公开订阅源，尚待编辑补充中文摘要。\n\n编辑状态\n\n这是一条属于“人文”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。\n\n简要来源\n\n本资料来自“开放文化资讯”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
+      "body": "核心信息 该条目来自公开订阅源，尚待编辑补充中文摘要。 编辑状态 这是一条属于“人文”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“开放文化资讯”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
       "image": "https://i.ytimg.com/vi/F0e4fHK_ka0/maxresdefault.jpg",
       "imageFallback": "assets/semiconductor.jpg",
       "imageSourceType": "rss",
@@ -2906,7 +2911,9 @@
       "freshnessDays": 0,
       "reviewNote": "需要编辑核验来源、摘要与分类后再发布",
       "sourceMaterial": "Here in the twenty-first century, only one of the seven wonders of the ancient world still stands: the Great Pyramid of Giza. Ironically, it’s by far the oldest of the group, to the extent that it would have been regarded as ancient even by the ancients themselves. A full touristic circuit would also have included […]",
-      "sourceMaterialType": "rss"
+      "sourceMaterialType": "rss",
+      "translatedSourceTitle": "",
+      "translatedSourceMaterial": ""
     },
     {
       "id": 136,
@@ -2961,61 +2968,60 @@
       "translatedSourceMaterial": ""
     },
     {
-      "id": 116,
+      "id": 90,
       "category": "科技",
-      "categoryEvidenceScore": 9,
+      "categoryEvidenceScore": 3,
       "categoryScores": {
         "金融": 0,
-        "科技": 14,
-        "工业": 1,
+        "科技": 6,
+        "工业": 0,
         "能源": 0,
         "农业": 0,
         "人文": 0
       },
-      "categoryClassificationMargin": 13,
+      "categoryClassificationMargin": 6,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "科技前沿观察：半导体工程的热门技术视频",
-      "excerpt": "行业专家深入探讨了向小芯片的转变、内存和数据移动的新方法，以及人工智能在设计、制造和测试中日益重要的作用。《半导体工程》的热门技术视频文章最初发布在《半导体工程》上。行业专家深入探讨了向小芯片的转变、内存和数据移动的新方法，以及人工智能在设计、制造和测试中日益重要的作用。技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件…",
-      "body": "核心进展\n\n行业专家深入探讨了向小芯片的转变、内存和数据移动的新方法，以及人工智能在设计、制造和测试中日益重要的作用。《半导体工程》的热门技术视频文章最初发布在《半导体工程》上。行业专家深入探讨了向小芯片的转变、内存和数据移动的新方法，以及人工智能在设计、制造和测试中日益重要的作用。。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：半导体工程资讯公开资料。版权归原作者或发布机构所有，请以原文为准。",
-      "image": "https://semiengineering.com/wp-content/uploads/2026/02/AdobeStock_617037143-scaled.jpeg?fit=2560%2C1707&ssl=1",
+      "title": "科技前沿观察：我们如何知道自己发现了地球以外的生命？",
+      "excerpt": "《麻省理工科技评论》解读：让我们的撰稿人为您梳理复杂而纷繁的科技世界，帮助您了解未来将发生什么。您可以在此处阅读该系列的更多内容。五十年前，一个笨拙的机器人独自站在火星克里斯平原寒冷干燥的平原上，伸出采样臂，舀起……经过数十年的夸大宣传，天体生物学家正试图以更系统的方式…… 潜在的生物标志。技术是否产生行业影响…",
+      "body": "核心进展 《麻省理工科技评论》解读：让我们的撰稿人为您梳理复杂而纷繁的科技世界，帮助您了解未来将发生什么。您可以在此处阅读该系列的更多内容。五十年前，一个笨拙的机器人独自站在火星克里斯平原寒冷干燥的平原上，伸出采样臂，舀起……经过数十年的夸大宣传，天体生物学家正试图以更系统的方式…… 潜在的生物标志。。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。 背景与原理 科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。 关键内容 理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。 应用与影响 技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。 简要来源 来源：麻省理工科技评论公开资料。版权归原作者或发布机构所有，请以原文为准。",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots.jpg?w=840",
       "imageFallback": "assets/datacenter.jpg",
-      "imageSourceType": "source-page",
-      "imageAttribution": "Semiconductor Engineering",
-      "originalTitle": "Semiconductor Engineering’s Top Tech Videos",
-      "originalExcerpt": "Industry experts drill down on the shift to chiplets, new approaches to memory and data movement, and AI’s growing role in design, manufacturing, and test. The post Semiconductor Engineering’s Top Tech Videos appeared first on Semiconductor Engineering .",
-      "source": "Semiconductor Engineering",
-      "sourceUrl": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/",
+      "imageSourceType": "rss",
+      "imageAttribution": "MIT Technology Review",
+      "originalTitle": "How will we know when we’ve found life beyond Earth?",
+      "originalExcerpt": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
       "author": "",
       "language": "zh-CN",
       "sourceLanguage": "en",
-      "confidence": 86,
+      "confidence": 88,
       "time": "待审核",
       "readMinutes": 4,
       "heat": 78,
       "date": "2026-12-29",
       "tags": [
-        "科技",
-        "Chiplet"
+        "科技"
       ],
       "status": "review",
-      "collectionSourceId": "semiconductor-engineering",
-      "sourceType": "industry",
+      "collectionSourceId": "mit-technology-review",
+      "sourceType": "professional",
       "sourceRegion": "全球",
       "sourceTrustLevel": "professional",
-      "originalPublishedAt": "Tue, 29 Dec 2026 08:01:00 +0000",
-      "sourcePublishedAt": "2026-12-29T08:01:00+00:00",
-      "collectedAt": "2026-12-29T12:41:39.684001+00:00",
+      "originalPublishedAt": "Tue, 29 Dec 2026 10:00:00 +0000",
+      "sourcePublishedAt": "2026-12-29T10:00:00+00:00",
+      "collectedAt": "2026-12-29T12:41:39.283262+00:00",
       "freshnessDays": 0,
       "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "Industry experts drill down on the shift to chiplets, new approaches to memory and data movement, and AI’s growing role in design, manufacturing, and test. The post Semiconductor Engineering’s Top Tech Videos appeared first on Semiconductor Engineering . Industry experts drill down on the shift to chiplets, new approaches to memory and data movement, and AI’s growing role in design, manufacturing, and test.",
+      "sourceMaterial": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a… After decades of hyped results, astrobiologists are trying to be more systematic about potential biosignatures.",
       "sourceMaterialType": "rss",
-      "translatedSourceTitle": "半导体工程的热门技术视频",
-      "translatedSourceMaterial": "行业专家深入探讨了向小芯片的转变、内存和数据移动的新方法，以及人工智能在设计、制造和测试中日益重要的作用。《半导体工程》的热门技术视频文章最初发布在《半导体工程》上。行业专家深入探讨了向小芯片的转变、内存和数据移动的新方法，以及人工智能在设计、制造和测试中日益重要的作用。",
+      "translatedSourceTitle": "我们如何知道自己发现了地球以外的生命？",
+      "translatedSourceMaterial": "《麻省理工科技评论》解读：让我们的撰稿人为您梳理复杂而纷繁的科技世界，帮助您了解未来将发生什么。您可以在此处阅读该系列的更多内容。五十年前，一个笨拙的机器人独自站在火星克里斯平原寒冷干燥的平原上，伸出采样臂，舀起……经过数十年的夸大宣传，天体生物学家正试图以更系统的方式…… 潜在的生物标志。",
       "translationProvider": "MyMemory 公共翻译服务",
       "translationMode": "machine-translation",
       "contentGenerationFallbackReason": "Expecting value: line 1 column 1 (char 0)",
       "contentGenerationMode": "source-grounded-structured-fallback",
-      "contentCharacterCount": 965
+      "contentCharacterCount": 973
     },
     {
       "id": 103,
@@ -3069,30 +3075,30 @@
       "translatedSourceMaterial": ""
     },
     {
-      "id": 144,
+      "id": 139,
       "category": "能源",
       "categoryEvidenceScore": 4,
       "categoryScores": {
         "金融": 0,
         "科技": 0,
-        "工业": 0,
+        "工业": 1,
         "能源": 8,
         "农业": 0,
         "人文": 0
       },
-      "categoryClassificationMargin": 8,
+      "categoryClassificationMargin": 7,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "EU natural gas storage levels are the lowest since 2012",
-      "excerpt": "EU natural gas inventories are the lowest they've been at this time of year since 2012. Slow injection rates during the refill season are contributing to the low inventories, with EU-wide storage beginning the winter season about 75% full as of October 31 compared with 81% at the…",
-      "body": "核心信息 该条目来自公开订阅源，尚待编辑补充中文摘要。 编辑状态 这是一条属于“能源”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“美国能源信息署”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
+      "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+      "excerpt": "U.S. natural gas pipeline exports to Mexico averaged a record 7.6 billion cubic feet per day (Bcf/d) in the third quarter of 2026, marking the fourth consecutive year that summer exports set a record. Rising natural gas consumption in Mexico, particularly in the electric power…",
+      "body": "核心信息\n\n该条目来自公开订阅源，尚待编辑补充中文摘要。\n\n编辑状态\n\n这是一条属于“能源”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。\n\n简要来源\n\n本资料来自“美国能源信息署”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
       "image": "assets/energy.jpg",
       "imageFallback": "assets/energy.jpg",
       "imageSourceType": "category-cover",
       "imageAttribution": "平台板块封面",
-      "originalTitle": "EU natural gas storage levels are the lowest since 2012",
-      "originalExcerpt": "EU natural gas inventories are the lowest they've been at this time of year since 2012. Slow injection rates during the refill season are contributing to the low inventories, with EU-wide storage beginning the winter season about 75% full as of October 31 compared with 81% at the same time in 2025, according to data from Gas Infrastructure Europe.",
+      "originalTitle": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+      "originalExcerpt": "U.S. natural gas pipeline exports to Mexico averaged a record 7.6 billion cubic feet per day (Bcf/d) in the third quarter of 2026, marking the fourth consecutive year that summer exports set a record. Rising natural gas consumption in Mexico, particularly in the electric power sector, and declining domestic production have increased Mexico's reliance on U.S. natural gas.",
       "source": "U.S. Energy Information Administration",
-      "sourceUrl": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+      "sourceUrl": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
       "author": "",
       "language": "en",
       "sourceLanguage": "en",
@@ -3100,7 +3106,7 @@
       "time": "待审核",
       "readMinutes": 6,
       "heat": 78,
-      "date": "2026-12-21",
+      "date": "2026-12-29",
       "tags": [
         "能源"
       ],
@@ -3109,15 +3115,13 @@
       "sourceType": "official",
       "sourceRegion": "北美",
       "sourceTrustLevel": "authoritative",
-      "originalPublishedAt": "Mon, 21 Dec 2026 09:00:00 EST",
-      "sourcePublishedAt": "2026-12-21T14:00:00+00:00",
-      "collectedAt": "2026-12-21T15:38:42.098241+00:00",
+      "originalPublishedAt": "Tue, 29 Dec 2026 09:00:00 EST",
+      "sourcePublishedAt": "2026-12-29T14:00:00+00:00",
+      "collectedAt": "2026-12-29T21:15:46.185847+00:00",
       "freshnessDays": 0,
       "reviewNote": "来源可信度较高，仍需核对标题、摘要和原始链接",
-      "sourceMaterial": "EU natural gas inventories are the lowest they've been at this time of year since 2012. Slow injection rates during the refill season are contributing to the low inventories, with EU-wide storage beginning the winter season about 75% full as of October 31 compared with 81% at the same time in 2025, according to data from Gas Infrastructure Europe.",
-      "sourceMaterialType": "rss",
-      "translatedSourceTitle": "",
-      "translatedSourceMaterial": ""
+      "sourceMaterial": "U.S. natural gas pipeline exports to Mexico averaged a record 7.6 billion cubic feet per day (Bcf/d) in the third quarter of 2026, marking the fourth consecutive year that summer exports set a record. Rising natural gas consumption in Mexico, particularly in the electric power sector, and declining domestic production have increased Mexico's reliance on U.S. natural gas.",
+      "sourceMaterialType": "rss"
     },
     {
       "id": 234,
@@ -3285,7 +3289,9 @@
       "videoDuration": "00:28:16",
       "videoExternalId": "b33e41d15d424b52b13ba897df1a3d6f",
       "contentGenerationMode": "official-video-metadata",
-      "contentCharacterCount": 137
+      "contentCharacterCount": 137,
+      "translatedSourceTitle": "",
+      "translatedSourceMaterial": ""
     },
     {
       "id": 29,
@@ -3984,35 +3990,27 @@
   "errors": [
     {
       "source": "科普中国",
-      "error": "连续 2 次请求失败（3161ms）：HTTP Error 405: Not Allowed"
-    },
-    {
-      "source": "NASA Breaking News",
-      "error": "连续 2 次请求失败（902ms）：HTTP Error 429: Too Many Requests"
+      "error": "连续 2 次请求失败（3273ms）：HTTP Error 405: Not Allowed"
     }
   ],
   "collection": {
-    "id": "2026-12-29T12:41:40.041436+00:00",
-    "startedAt": "2026-12-29T12:41:10.475168+00:00",
-    "finishedAt": "2026-12-29T12:41:40.041436+00:00",
+    "id": "2026-12-29T21:15:46.486354+00:00",
+    "startedAt": "2026-12-29T21:15:40.384975+00:00",
+    "finishedAt": "2026-12-29T21:15:46.486354+00:00",
     "status": "partial",
     "sourcesTotal": 36,
-    "sourcesSucceeded": 34,
-    "sourcesFailed": 2,
-    "fetched": 333,
-    "added": 227,
-    "duplicates": 55,
+    "sourcesSucceeded": 35,
+    "sourcesFailed": 1,
+    "fetched": 343,
+    "added": 234,
+    "duplicates": 58,
     "invalid": 1,
     "staleSkipped": 50,
     "maxSourceAgeDays": 45,
     "errors": [
       {
         "source": "科普中国",
-        "error": "连续 2 次请求失败（3161ms）：HTTP Error 405: Not Allowed"
-      },
-      {
-        "source": "NASA Breaking News",
-        "error": "连续 2 次请求失败（902ms）：HTTP Error 429: Too Many Requests"
+        "error": "连续 2 次请求失败（3273ms）：HTTP Error 405: Not Allowed"
       }
     ],
     "sourceResults": [
@@ -4021,7 +4019,7 @@
         "source": "中国人民银行",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1878,
+        "durationMs": 1537,
         "fetched": 10,
         "added": 2,
         "duplicates": 8
@@ -4031,7 +4029,7 @@
         "source": "中华人民共和国科学技术部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 4850,
+        "durationMs": 1551,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4041,17 +4039,17 @@
         "source": "中国科学院",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2045,
+        "durationMs": 2781,
         "fetched": 10,
-        "added": 7,
-        "duplicates": 3
+        "added": 6,
+        "duplicates": 4
       },
       {
         "sourceId": "china-ndrc-releases",
         "source": "中华人民共和国国家发展和改革委员会",
         "status": "success",
         "attempts": 1,
-        "durationMs": 512,
+        "durationMs": 660,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4061,7 +4059,7 @@
         "source": "中央广播电视总台《创新进行时》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1012,
+        "durationMs": 951,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4071,7 +4069,7 @@
         "source": "中央广播电视总台《透视新科技》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1013,
+        "durationMs": 1019,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4081,17 +4079,17 @@
         "source": "中央广播电视总台《地理·中国》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1125,
+        "durationMs": 990,
         "fetched": 10,
-        "added": 3,
-        "duplicates": 7
+        "added": 2,
+        "duplicates": 8
       },
       {
         "sourceId": "china-cctv-discovery-video",
         "source": "中央广播电视总台《探索·发现》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1204,
+        "durationMs": 1506,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4101,7 +4099,7 @@
         "source": "中央广播电视总台《百家讲坛》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 658,
+        "durationMs": 759,
         "fetched": 10,
         "added": 7,
         "duplicates": 0
@@ -4111,18 +4109,18 @@
         "source": "科普中国",
         "status": "failed",
         "attempts": 2,
-        "durationMs": 3161,
+        "durationMs": 3273,
         "fetched": 0,
         "added": 0,
         "duplicates": 0,
-        "error": "连续 2 次请求失败（3161ms）：HTTP Error 405: Not Allowed"
+        "error": "连续 2 次请求失败（3273ms）：HTTP Error 405: Not Allowed"
       },
       {
         "sourceId": "china-digital-science-museum-video",
         "source": "中国数字科技馆",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2392,
+        "durationMs": 2572,
         "fetched": 6,
         "added": 5,
         "duplicates": 0
@@ -4132,17 +4130,17 @@
         "source": "中华人民共和国国家统计局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 5582,
+        "durationMs": 2557,
         "fetched": 10,
-        "added": 8,
-        "duplicates": 2
+        "added": 6,
+        "duplicates": 4
       },
       {
         "sourceId": "china-nea-news",
         "source": "中华人民共和国国家能源局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1145,
+        "durationMs": 1378,
         "fetched": 10,
         "added": 3,
         "duplicates": 7
@@ -4151,18 +4149,18 @@
         "sourceId": "china-moa-news",
         "source": "中华人民共和国农业农村部",
         "status": "success",
-        "attempts": 2,
-        "durationMs": 23467,
+        "attempts": 1,
+        "durationMs": 2344,
         "fetched": 10,
-        "added": 1,
-        "duplicates": 9
+        "added": 2,
+        "duplicates": 8
       },
       {
         "sourceId": "china-mct-culture-news",
         "source": "中华人民共和国文化和旅游部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2243,
+        "durationMs": 1979,
         "fetched": 10,
         "added": 5,
         "duplicates": 5
@@ -4172,17 +4170,17 @@
         "source": "MIT Technology Review",
         "status": "success",
         "attempts": 1,
-        "durationMs": 62,
+        "durationMs": 49,
         "fetched": 10,
-        "added": 9,
-        "duplicates": 1
+        "added": 8,
+        "duplicates": 2
       },
       {
         "sourceId": "ieee-spectrum",
         "source": "IEEE Spectrum",
         "status": "success",
         "attempts": 1,
-        "durationMs": 307,
+        "durationMs": 204,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4192,7 +4190,7 @@
         "source": "Manufacturing Dive",
         "status": "success",
         "attempts": 1,
-        "durationMs": 65,
+        "durationMs": 99,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4202,17 +4200,17 @@
         "source": "Semiconductor Engineering",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1073,
+        "durationMs": 1110,
         "fetched": 10,
-        "added": 8,
-        "duplicates": 2
+        "added": 9,
+        "duplicates": 1
       },
       {
         "sourceId": "global-ag-tech-initiative",
         "source": "Global Ag Tech Initiative",
         "status": "success",
         "attempts": 1,
-        "durationMs": 489,
+        "durationMs": 590,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4222,17 +4220,17 @@
         "source": "Open Culture",
         "status": "success",
         "attempts": 1,
-        "durationMs": 256,
+        "durationMs": 328,
         "fetched": 10,
-        "added": 10,
-        "duplicates": 0
+        "added": 9,
+        "duplicates": 1
       },
       {
         "sourceId": "european-central-bank",
         "source": "European Central Bank",
         "status": "success",
         "attempts": 1,
-        "durationMs": 388,
+        "durationMs": 440,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4242,7 +4240,7 @@
         "source": "U.S. Energy Information Administration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 108,
+        "durationMs": 89,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4252,7 +4250,7 @@
         "source": "U.S. Federal Reserve",
         "status": "success",
         "attempts": 1,
-        "durationMs": 69,
+        "durationMs": 57,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4262,7 +4260,7 @@
         "source": "Bank for International Settlements",
         "status": "success",
         "attempts": 1,
-        "durationMs": 310,
+        "durationMs": 327,
         "fetched": 7,
         "added": 6,
         "duplicates": 0
@@ -4272,7 +4270,7 @@
         "source": "U.S. National Science Foundation",
         "status": "success",
         "attempts": 1,
-        "durationMs": 161,
+        "durationMs": 181,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4282,7 +4280,7 @@
         "source": "U.S. National Institute of Standards and Technology",
         "status": "success",
         "attempts": 1,
-        "durationMs": 49,
+        "durationMs": 65,
         "fetched": 10,
         "added": 7,
         "duplicates": 0
@@ -4292,7 +4290,7 @@
         "source": "U.S. Department of Energy",
         "status": "success",
         "attempts": 1,
-        "durationMs": 167,
+        "durationMs": 128,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4302,7 +4300,7 @@
         "source": "USDA Agricultural Research Service",
         "status": "success",
         "attempts": 1,
-        "durationMs": 341,
+        "durationMs": 395,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4312,7 +4310,7 @@
         "source": "National Association of Manufacturers",
         "status": "success",
         "attempts": 1,
-        "durationMs": 167,
+        "durationMs": 176,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4322,7 +4320,7 @@
         "source": "Harvard Gazette Arts & Humanities",
         "status": "success",
         "attempts": 1,
-        "durationMs": 311,
+        "durationMs": 100,
         "fetched": 10,
         "added": 6,
         "duplicates": 0
@@ -4330,20 +4328,19 @@
       {
         "sourceId": "nasa-breaking-news",
         "source": "NASA Breaking News",
-        "status": "failed",
-        "attempts": 2,
-        "durationMs": 902,
-        "fetched": 0,
-        "added": 0,
-        "duplicates": 0,
-        "error": "连续 2 次请求失败（902ms）：HTTP Error 429: Too Many Requests"
+        "status": "success",
+        "attempts": 1,
+        "durationMs": 192,
+        "fetched": 10,
+        "added": 10,
+        "duplicates": 0
       },
       {
         "sourceId": "esa-science-exploration",
         "source": "European Space Agency Science & Exploration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 577,
+        "durationMs": 385,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4353,7 +4350,7 @@
         "source": "CGIAR",
         "status": "success",
         "attempts": 1,
-        "durationMs": 158,
+        "durationMs": 146,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4363,7 +4360,7 @@
         "source": "Intergovernmental Panel on Climate Change",
         "status": "success",
         "attempts": 1,
-        "durationMs": 912,
+        "durationMs": 939,
         "fetched": 10,
         "added": 1,
         "duplicates": 0
@@ -4373,10 +4370,10 @@
         "source": "Smithsonian Magazine",
         "status": "success",
         "attempts": 1,
-        "durationMs": 116,
+        "durationMs": 155,
         "fetched": 10,
-        "added": 8,
-        "duplicates": 2
+        "added": 9,
+        "duplicates": 1
       }
     ],
     "queueCount": 72,
