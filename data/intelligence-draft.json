@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:15:46.486354+00:00",
+  "generatedAt": "2026-12-30T02:44:39.111274+00:00",
   "stories": [
     {
       "id": 1,
@@ -2002,7 +2002,7 @@
       "contentCharacterCount": 1082
     },
     {
-      "id": 12,
+      "id": 13,
       "category": "科技",
       "categoryEvidenceScore": 0,
       "categoryScores": {
@@ -2011,21 +2011,21 @@
         "工业": 0,
         "能源": 0,
         "农业": 0,
-        "人文": 1
+        "人文": 0
       },
-      "categoryClassificationMargin": 2,
+      "categoryClassificationMargin": 3,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "大口径光栅衍射波前波长调谐干涉测量研究获进展",
-      "excerpt": "人才教育 中国科学院教育简介 中国科学技术大学 中国科学院大学 上海科技大学 工作动态 信息公开 信息公开规定 信息公开指南 信息公开目录 信息公开申请 信息公开联系方式 中国科学院贯彻落实党中央关于科技创新的方针政策和决策部署，在履行职责过程中坚持党中央对科技工作的集中统一领导。主要职责是： 一、开展使命导向的自然科学领域基础研究，承担国家重大基础研究、应用基础研究、前沿交叉共性技术研究和引领性颠覆性技术研究任务，打造原始创新策源地。 更多+ 面向世界科技前沿，面向经济主战场，面向国家重大需求，面向人民生命健康，率先实现科学技术跨越发展…",
-      "body": "核心信息 人才教育 中国科学院教育简介 中国科学技术大学 中国科学院大学 上海科技大学 工作动态 信息公开 信息公开规定 信息公开指南 信息公开目录 信息公开申请 信息公开联系方式 中国科学院贯彻落实党中央关于科技创新的方针政策和决策部署，在履行职责过程中坚持党中央对科技工作的集中统一领导。主要职责是： 一、开展使命导向的自然科学领域基础研究，承担国家重大基础研究、应用基础研究、前沿交叉共性技术研究和引领性颠覆性技术研究任务，打造原始创新策源地。 更多+ 面向世界科技前沿，面向经济主战场，面向国家重大需求，面向人民生命健康，率先实现科学技术跨越发展… 编辑状态 这是一条属于“待分类”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“中国科学院”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
+      "title": "银河系分子气体盘研究取得进展",
+      "excerpt": "来自公开来源的前沿信息，等待后台进一步编辑摘要。",
+      "body": "核心信息\n\n来自公开来源的前沿信息，等待后台进一步编辑摘要。\n\n编辑状态\n\n这是一条属于“科技”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。\n\n简要来源\n\n本资料来自“中国科学院”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
       "image": "assets/datacenter.jpg",
       "imageFallback": "assets/datacenter.jpg",
       "imageSourceType": "category-cover",
       "imageAttribution": "平台板块封面",
-      "originalTitle": "大口径光栅衍射波前波长调谐干涉测量研究获进展",
+      "originalTitle": "银河系分子气体盘研究取得进展",
       "originalExcerpt": "",
       "source": "中国科学院",
-      "sourceUrl": "https://www.cas.cn/syky/202612/t20261228_5127473.shtml",
+      "sourceUrl": "https://www.cas.cn/syky/202612/t20261229_5127550.shtml",
       "author": "",
       "language": "zh-CN",
       "sourceLanguage": "zh-CN",
@@ -2033,7 +2033,7 @@
       "time": "待审核",
       "readMinutes": 6,
       "heat": 78,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "tags": [
         "科技"
       ],
@@ -2042,16 +2042,13 @@
       "sourceType": "research",
       "sourceRegion": "中国",
       "sourceTrustLevel": "authoritative",
-      "originalPublishedAt": "2026-12-28",
-      "sourcePublishedAt": "2026-12-28T00:00:00+00:00",
-      "collectedAt": "2026-12-29T03:01:06.223626+00:00",
+      "originalPublishedAt": "2026-12-29",
+      "sourcePublishedAt": "2026-12-29T00:00:00+00:00",
+      "collectedAt": "2026-12-30T02:44:38.089473+00:00",
       "freshnessDays": 1,
       "reviewNote": "来源可信度较高，仍需核对标题、摘要和原始链接",
       "sourceMaterial": "",
-      "sourceMaterialType": "rss",
-      "summarySourceType": "source-page",
-      "translatedSourceTitle": "",
-      "translatedSourceMaterial": ""
+      "sourceMaterialType": "rss"
     },
     {
       "id": 75,
@@ -2326,7 +2323,7 @@
       "contentCharacterCount": 1080
     },
     {
-      "id": 14,
+      "id": 12,
       "category": "科技",
       "categoryEvidenceScore": 0,
       "categoryScores": {
@@ -2339,17 +2336,17 @@
       },
       "categoryClassificationMargin": 2,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "科研人员提出多模态表征泛化学习方法",
+      "title": "大口径光栅衍射波前波长调谐干涉测量研究获进展",
       "excerpt": "人才教育 中国科学院教育简介 中国科学技术大学 中国科学院大学 上海科技大学 工作动态 信息公开 信息公开规定 信息公开指南 信息公开目录 信息公开申请 信息公开联系方式 中国科学院贯彻落实党中央关于科技创新的方针政策和决策部署，在履行职责过程中坚持党中央对科技工作的集中统一领导。主要职责是： 一、开展使命导向的自然科学领域基础研究，承担国家重大基础研究、应用基础研究、前沿交叉共性技术研究和引领性颠覆性技术研究任务，打造原始创新策源地。 更多+ 面向世界科技前沿，面向经济主战场，面向国家重大需求，面向人民生命健康，率先实现科学技术跨越发展…",
       "body": "核心信息 人才教育 中国科学院教育简介 中国科学技术大学 中国科学院大学 上海科技大学 工作动态 信息公开 信息公开规定 信息公开指南 信息公开目录 信息公开申请 信息公开联系方式 中国科学院贯彻落实党中央关于科技创新的方针政策和决策部署，在履行职责过程中坚持党中央对科技工作的集中统一领导。主要职责是： 一、开展使命导向的自然科学领域基础研究，承担国家重大基础研究、应用基础研究、前沿交叉共性技术研究和引领性颠覆性技术研究任务，打造原始创新策源地。 更多+ 面向世界科技前沿，面向经济主战场，面向国家重大需求，面向人民生命健康，率先实现科学技术跨越发展… 编辑状态 这是一条属于“待分类”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“中国科学院”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
       "image": "assets/datacenter.jpg",
       "imageFallback": "assets/datacenter.jpg",
       "imageSourceType": "category-cover",
       "imageAttribution": "平台板块封面",
-      "originalTitle": "科研人员提出多模态表征泛化学习方法",
+      "originalTitle": "大口径光栅衍射波前波长调谐干涉测量研究获进展",
       "originalExcerpt": "",
       "source": "中国科学院",
-      "sourceUrl": "https://www.cas.cn/syky/202612/t20261225_5127397.shtml",
+      "sourceUrl": "https://www.cas.cn/syky/202612/t20261228_5127473.shtml",
       "author": "",
       "language": "zh-CN",
       "sourceLanguage": "zh-CN",
@@ -2357,7 +2354,7 @@
       "time": "待审核",
       "readMinutes": 6,
       "heat": 78,
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "tags": [
         "科技"
       ],
@@ -2366,10 +2363,10 @@
       "sourceType": "research",
       "sourceRegion": "中国",
       "sourceTrustLevel": "authoritative",
-      "originalPublishedAt": "2026-12-25",
-      "sourcePublishedAt": "2026-12-25T00:00:00+00:00",
-      "collectedAt": "2026-12-25T14:02:54.827747+00:00",
-      "freshnessDays": 0,
+      "originalPublishedAt": "2026-12-28",
+      "sourcePublishedAt": "2026-12-28T00:00:00+00:00",
+      "collectedAt": "2026-12-29T03:01:06.223626+00:00",
+      "freshnessDays": 1,
       "reviewNote": "来源可信度较高，仍需核对标题、摘要和原始链接",
       "sourceMaterial": "",
       "sourceMaterialType": "rss",
@@ -2648,28 +2645,28 @@
     {
       "id": 95,
       "category": "科技",
-      "categoryEvidenceScore": 2,
+      "categoryEvidenceScore": 7,
       "categoryScores": {
         "金融": 0,
-        "科技": 5,
+        "科技": 11,
         "工业": 0,
-        "能源": 1,
+        "能源": 0,
         "农业": 0,
-        "人文": 0
+        "人文": 1
       },
-      "categoryClassificationMargin": 4,
+      "categoryClassificationMargin": 10,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "科技前沿观察：谁将获得月球的无线电频谱？",
-      "excerpt": "2027年10月和11月，预计来自约160个国家的代表将齐聚上海，为地球上以及现在月球上的不同应用分配无线电频谱。他们将齐聚国际电信联盟2027年世界无线电通信大会（WRC-27），这是已有百余年历史的无线电通信会议系列中的最新一届。 历年来，这些会议制定了全球无线电规则…",
-      "body": "核心进展\n\n2027年10月和11月，预计来自约160个国家的代表将齐聚上海，为地球上以及现在月球上的不同应用分配无线电频谱。他们将齐聚国际电信联盟2027年世界无线电通信大会（WRC-27），这是已有百余年历史的无线电通信会议系列中的最新一届。 历年来，这些会议制定了全球无线电规则，包括SOS遇险呼叫（1906年）和无线电天文专用频段（1959年、1963年和1971年）。即将召开的会议预计将首次审议月球上及周围的无线电通信专用频段。美国宇航局计划于2027年执行“阿耳特弥斯”登月任务，预计于2028年实现载人着陆。 总部位于休斯顿的Intuitive Machines和总部位于德州锡达帕克的Firefly Aerospace也计划在2027年或此后不久实施登月任务。伦敦咨询公司Access Partnership的空间与连接事务副总监Xochitl Hernández Medina表示：“月球具有经济潜力、科学潜力以及旅游潜力。”该公司为企业提供有关WRC-27流程的咨询服务。 为了提前应对预计将出现的月球通信流量激增，WRC-27代表将审议月球表面以及月球轨道飞行器与月球表面之间无线电链路的最佳频率。（11月，国际电联成员通过了首项月球通信决定……。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：电气电子工程师学会科技观察公开资料。版权归原作者或发布机构所有，请以原文为准。",
-      "image": "https://spectrum.ieee.org/media-library/digital-collage-of-earth-and-moon-linked-by-colorful-geometric-data-patterns.png?id=68942953&width=980",
+      "title": "科技前沿观察：青少年导师为STEM研究敞开大门",
+      "excerpt": "10 月，七年级学生 Tejaswini Adivi 站在拥挤的 Stata 中心会议室前，在 IEEE MIT 本科生研究技术会议上宣读了她合著的关于轴突变性的研究论文。她的导师兼合著者、10年级学生Diana Soltani与她一同进行了演讲。 两人通过Next in Research (NIR)相识。NIR是一个由学生主导的免费项目，于4月份启动…",
+      "body": "核心进展\n\n10 月，七年级学生 Tejaswini Adivi 站在拥挤的 Stata 中心会议室前，在 IEEE MIT 本科生研究技术会议上宣读了她合著的关于轴突变性的研究论文。她的导师兼合著者、10年级学生Diana Soltani与她一同进行了演讲。 两人通过Next in Research (NIR)相识。NIR是一个由学生主导的免费项目，于4月份启动，旨在为弗吉尼亚州的中学生匹配高中生导师，以便在暑期开展深入的科学研究项目。该计划的目标是向低年级学生展示，无论经验如何，也无论是否能够使用实验室资源，他们都有能力开展高水平的研究。 IEEE 通过其主席奖学金表彰高中创新人才，而 NIR 的目标是鼓励学生更早地对 STEM 领域产生兴趣。这项倡议源于对弗吉尼亚州亚历山大市托马斯·杰斐逊科学技术高中（TJHSST）高三学生Dev Srivastava和Deborah Torrico-Pardo的辅导，他们于3月开始着手开发NIR计划。 他们相识于托里科-帕尔多曾经就读的中学，当时他们是辅导老师，帮助学生备战弗吉尼亚州的数学和英语考试。他们的学生对科学充满热情，但没有人教他们如何开展研究和撰写论文。这两位高年级学生亲身经历过这种差距。 “直到我们上高中，”Srivastava说，“我们才真正知道研究是一回事…。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：电气电子工程师学会科技观察公开资料。版权归原作者或发布机构所有，请以原文为准。",
+      "image": "https://spectrum.ieee.org/media-library/a-classroom-of-middle-school-students-working-on-origami-at-their-desks.jpg?id=69028399&width=980",
       "imageFallback": "assets/datacenter.jpg",
       "imageSourceType": "rss",
       "imageAttribution": "IEEE Spectrum",
-      "originalTitle": "Who Gets the Moon’s Radio Spectrum?",
-      "originalExcerpt": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the International Telecommunication Union ’s World Radiocommunication Conference 2027 (WRC-27), the latest in a line of radio gatherings tracing back more than a century. These meetings have historically organized global radio rules, including the SOS distress call (1906) and protected bands for radio astronomy (1959, 1963, and 1971). The coming conference is expected to consider, for the first time , dedicated frequency bands for radio communication on and around the moon. NASA is slated to have an Artemis mission to the moon in 2027, with a crewed landing expected in 2028 . Houston-based Intuitive Machines and Cedar Park, Texas–based Firefly Aerospace also plan to have missions landing on the lunar surface in 2027 or soon after . “The moon has economic potential, scientific potential, and touristic potential,” says Xochitl Hernández Medina , associate director of space and connectivity at Access Partnership , a London consultancy that advises companies on WRC-27 processes. To get ahead of the expected glut of lunar communications traffic, WRC-27 delegates will consider the best frequencies for radio links on the lunar surface and between moon-orbiting craft and the surface. (In November, ITU members adopted their first lunar communications decision , although they did not set aside any frequency bands.) Ruhai Wang , professor of electrical and computer engineering at Lamar University, in Beaumont, Texas, researches the systems that will run over whatever frequencies WRC-27 assigns. To build a standardized communications backbone, he says, it is “better to have the frequency bandwidth allocated for lunar and [Solar System Internet] networks as early as possible.” TESTING 456 NASA, the European Space Agency, and the Japanese Aerospace Exploration…",
+      "originalTitle": "Teen Mentors Open the Door to STEM Research",
+      "originalExcerpt": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her. The two met through Next in Research (NIR), a free, student-led program launched in April that matches middle school students with high school mentors in Virginia to conduct in-depth scientific research projects during the summer. Its goal is to show the younger students that advanced research is within their reach, regardless of experience or access to laboratory resources. IEEE honors high school innovators through its Presidents’ Scholarship , and NIR aims to encourage students to get interested in STEM fields even earlier. An initiative born from tutoring Dev Srivastava and Deborah Torrico-Pardo, seniors at the Thomas Jefferson High School for Science and Technology (TJHSST), in Alexandria, Va., began developing the NIR program in March. They met as tutors helping prepare students for the Virginia state mathematics and English exams at Torrico-Pardo’s former middle school. Their mentees had a passion for science but had no one to teach them how to conduct research and write papers. The two seniors had experienced that gap firsthand. “Until we entered high school,” Srivastava says, “we didn’t really know research was a thing.” Many young students assume research requires a lab, Torrico-Pardo says, but she told her mentees: “You can do research anywhere and with any level of expertise.” Srivastava had gained a deeper understanding last year through his internship as a research assistant at Virginia Tech . He has remained in that role and continues working with V. Andreea Sistrunk , an advisor for computer science and education. Srivastava presented at last year’s IEEE MIT conference on using biochar to remove heavy metals from water. Biochar is a lightweight, porous…",
       "source": "IEEE Spectrum",
-      "sourceUrl": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "sourceUrl": "https://spectrum.ieee.org/teen-mentors-stem-research",
       "author": "",
       "language": "zh-CN",
       "sourceLanguage": "en",
@@ -2686,20 +2683,20 @@
       "sourceType": "research",
       "sourceRegion": "全球",
       "sourceTrustLevel": "authoritative",
-      "originalPublishedAt": "Tue, 29 Dec 2026 15:00:03 +0000",
-      "sourcePublishedAt": "2026-12-29T15:00:03+00:00",
-      "collectedAt": "2026-12-29T21:15:45.817967+00:00",
-      "freshnessDays": 0,
+      "originalPublishedAt": "Tue, 29 Dec 2026 19:00:03 +0000",
+      "sourcePublishedAt": "2026-12-29T19:00:03+00:00",
+      "collectedAt": "2026-12-30T02:44:38.413274+00:00",
+      "freshnessDays": 1,
       "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the International Telecommunication Union ’s World Radiocommunication Conference 2027 (WRC-27), the latest in a line of radio gatherings tracing back more than a century. These meetings have historically organized global radio rules, including the SOS distress call (1906) and protected bands for radio astronomy (1959, 1963, and 1971). The coming conference is expected to consider, for the first time , dedicated frequency bands for radio communication on and around the moon. NASA is slated to have an Artemis mission to the moon in 2027, with a crewed landing expected in 2028 . Houston-based Intuitive Machines and Cedar Park, Texas–based Firefly Aerospace also plan to have missions landing on the lunar surface in 2027 or soon after . “The moon has economic potential, scientific potential, and touristic potential,” says Xochitl Hernández Medina , associate director of space and connectivity at Access Partnership , a London consultancy that advises companies on WRC-27 processes. To get ahead of the expected glut of lunar communications traffic, WRC-27 delegates will consider the best frequencies for radio links on the lunar surface and between moon-orbiting craft and the surface. (In November, ITU members adopted their first lunar communications decision , although they did not set aside any frequency bands.) Ruhai Wang , professor of electrical and computer engineering at Lamar University, in Beaumont, Texas, researches the systems that will run over whatever frequencies WRC-27 assigns. To build a standardized communications backbone, he says, it is “better to have the frequency bandwidth allocated for lunar and [Solar System Internet] networks as early as possible.” TESTING 456 NASA, the European Space Agency, and the Japanese Aerospace Exploration Agency have developed a protocol called LunaNet for radio communications around the moon. A 2027 conference in Shanghai (WRC-27) will be weighing systems like LunaNet as inspiration for new, universal lunar radio standards. Chris Philpot NASA, the European Space Agency (ESA), and the Japan Aerospace Exploration Agency (JAXA) have laid out plans for a shared set of lunar communications protocols. Called LunaNet , the protocols will use separate frequency bands for tasks such as orbit-to-surface radio links. (See diagram, “Title.”) According to Chris Johnson —space-law lecturer at Leiden University in the Netherlands, who follows ITU and WRC work but is not part of the WRC talks—engineers already know enough about lunar radio communications for the conference to start divvying up frequencies. “I think we have enough knowledge to know which frequencies are best for cislunar uplink, downlink, crosslink, surface operations, and Earth-moon,” he says. As with terrestrial radio standards, he says it’s expected that countries will mostly police themselves. “Each country with national space activities on the moon is responsible for those activities,” Johnson says. “So each state has a duty to ensure they are not interfering with others.” What Will Still Be Left Open? According to Hernández, WRC-27 will still leave plenty of room for future negotiations. For instance, it will not decide on a lunar standard time or on protocols for handling communications disruptions. “This WRC is just focused on having new allocations for frequencies and setting the principles,” she says. “But for the details on how they are going to work, we’ll need new recommendations.” Wang says one of his specialties, disruption-tolerant communications networks , will not be considered at WRC-27, but it will be implemented in LunaNet. Wang’s protocol starts storing data whenever a lunar radio link drops—which for typical lunar communications, he says, could be for hours or days. Once the link is restored, the nodes will begin retransmission from where the severed connection left off. “The effect will be the same as entering a very long tunnel while in a video call on your phone,” he says. Will Lunar Communications Interfere With Other Activities on the Moon? The far side of the moon, which never faces Earth and thus is permanently shielded from the noise of terrestrial radio communications, is considered one of the best locations in the solar system for radio astronomy. However, that splendid isolation is threatened by visiting spacecraft crammed with electronics. Although previous WRC standards have helped to preserve the quiet, Johnson says, they “do not create a completely radio-silent lunar far side.” Without concerted efforts, the far side’s radio noise problem will get worse. One estimate from last July projects that by 2029 up to 16 lunar satellites could be flying over the far side’s mostly pristine radio environment. According to Jack Burns , a professor emeritus of astrophysical and planetary sciences at the University of Colorado, Boulder, who has long championed putting a radio telescope on the far side, the radio noise problem goes beyond even what WRC-27 regulates. “The problem is…power supplies, computers, etc., leak low-frequency emission that can contaminate our observational band,” he says. But, he adds, there’s a simple hack: Putting a metal shell blocking stray signals (a Faraday cage) around the satellites’ electronics should reduce the leakage.",
+      "sourceMaterial": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her. The two met through Next in Research (NIR), a free, student-led program launched in April that matches middle school students with high school mentors in Virginia to conduct in-depth scientific research projects during the summer. Its goal is to show the younger students that advanced research is within their reach, regardless of experience or access to laboratory resources. IEEE honors high school innovators through its Presidents’ Scholarship , and NIR aims to encourage students to get interested in STEM fields even earlier. An initiative born from tutoring Dev Srivastava and Deborah Torrico-Pardo, seniors at the Thomas Jefferson High School for Science and Technology (TJHSST), in Alexandria, Va., began developing the NIR program in March. They met as tutors helping prepare students for the Virginia state mathematics and English exams at Torrico-Pardo’s former middle school. Their mentees had a passion for science but had no one to teach them how to conduct research and write papers. The two seniors had experienced that gap firsthand. “Until we entered high school,” Srivastava says, “we didn’t really know research was a thing.” Many young students assume research requires a lab, Torrico-Pardo says, but she told her mentees: “You can do research anywhere and with any level of expertise.” Srivastava had gained a deeper understanding last year through his internship as a research assistant at Virginia Tech . He has remained in that role and continues working with V. Andreea Sistrunk , an advisor for computer science and education. Srivastava presented at last year’s IEEE MIT conference on using biochar to remove heavy metals from water. Biochar is a lightweight, porous charcoal made by heating organic waste with little to no oxygen. Its tiny pores can trap contaminants. “I could have started my research years earlier if I’d just known more about how to go about it,” he says. Tapping into unexpected demand When the NIR teaching framework was finalized in April, recruiting middle-school students for the program began. Almost a dozen students joined the first cohort, mostly through word of mouth from TJHSST students and teachers. Then Srivastava, who is from Loudoun County, Va., contacted the county’s public school administrators to spread the word about the new program. The administrators connected him with science teachers who promoted the initiative in their classrooms. Ultimately, 99 mentees from 21 schools joined the program. Those 99 were paired with 29 student mentors from TJHSST. The middle-school students came from across Virginia, plus one from Maryland. There was no teacher involvement. The near-peer mentor model Educators call older students mentoring younger ones the “near-peer” model . The closeness in age provides a different experience from traditional adult-student mentor relationships, Srivastava says. Torrico-Pardo agrees: “It’s kind of like having an older sibling. You can ask whatever you want to ask, and there’s no shame involved.” During lunch periods in April and May, Srivastava and Torrico-Pardo trained the volunteer mentors on how to manage their mentees to work through the coursework. Mentors were paired with students who had matching interests, such as biology or computer science, and then by location. Discovering research a step at a time The program’s curriculum has three phases: planning, building, and presenting. Students completed weekly lessons created by Srivastava and Torrico-Pardo that walked mentees step by step through the scientific research process. Topics included formulating research questions, building and refining a hypothesis, and collecting and analyzing data. The students then attended in-person workshops at libraries to go over each lesson. The students also worked independently, and they met with their mentors for guidance via video calls about twice per week. The founders led nine workshops between 18 June and 13 August. Each covered one step in the scientific method. The in-person events included hands-on activities and “turn and talk” sessions, at which students discussed the questions asked during the lecture with their peers. The mentors led lessons and helped the students. Participant Chethan Gummadi, who is interested in neuroscience and AI, says the workshops made the research process manageable by breaking it down into smaller steps. He learned how to narrow his topic, develop a hypothesis he could test, and explain his results, he says. The Google Classroom component helped him plan the next steps and revise his approach as his project developed. “That made it easier to keep moving when I wasn’t sure where to start,” Gummadi says. The proects the students selected were diverse. Some researched water filtration methods. Others studied gene activity in the hippocampus in Alzheimer’s disease patients. One examined what AI might mean for the job market. Two friends, one interested in robotics and the other in neuroscience, worked together to build a 3D-printed bionic arm. The program reassured the students, Adivi says, as they learned “you don’t have to know everything to get started.” Learning as a two-way street It wasn’t just the middle-school participants who learned things. The mentors did, too, Soltani says. She joined the program during her freshman year of high school, interested in neuroscience and AI. She started with five student mentees but quickly realized that was too many to balance with her schoolwork and other commitments. She ended up with just one: Adivi. “Until we entered high school we didn’t really know research was a thing.” —Dev Srivastava Soltani learned she had gaps in her approach to knowledge-sharing, she says. She…",
       "sourceMaterialType": "rss",
-      "translatedSourceTitle": "谁将获得月球的无线电频谱？",
-      "translatedSourceMaterial": "2027年10月和11月，预计来自约160个国家的代表将齐聚上海，为地球上以及现在月球上的不同应用分配无线电频谱。他们将齐聚国际电信联盟2027年世界无线电通信大会（WRC-27），这是已有百余年历史的无线电通信会议系列中的最新一届。 历年来，这些会议制定了全球无线电规则，包括SOS遇险呼叫（1906年）和无线电天文专用频段（1959年、1963年和1971年）。即将召开的会议预计将首次审议月球上及周围的无线电通信专用频段。美国宇航局计划于2027年执行“阿耳特弥斯”登月任务，预计于2028年实现载人着陆。 总部位于休斯顿的Intuitive Machines和总部位于德州锡达帕克的Firefly Aerospace也计划在2027年或此后不久实施登月任务。伦敦咨询公司Access Partnership的空间与连接事务副总监Xochitl Hernández Medina表示：“月球具有经济潜力、科学潜力以及旅游潜力。”该公司为企业提供有关WRC-27流程的咨询服务。 为了提前应对预计将出现的月球通信流量激增，WRC-27代表将审议月球表面以及月球轨道飞行器与月球表面之间无线电链路的最佳频率。（11月，国际电联成员通过了首项月球通信决定……",
+      "translatedSourceTitle": "青少年导师为STEM研究敞开大门",
+      "translatedSourceMaterial": "10 月，七年级学生 Tejaswini Adivi 站在拥挤的 Stata 中心会议室前，在 IEEE MIT 本科生研究技术会议上宣读了她合著的关于轴突变性的研究论文。她的导师兼合著者、10年级学生Diana Soltani与她一同进行了演讲。 两人通过Next in Research (NIR)相识。NIR是一个由学生主导的免费项目，于4月份启动，旨在为弗吉尼亚州的中学生匹配高中生导师，以便在暑期开展深入的科学研究项目。该计划的目标是向低年级学生展示，无论经验如何，也无论是否能够使用实验室资源，他们都有能力开展高水平的研究。 IEEE 通过其主席奖学金表彰高中创新人才，而 NIR 的目标是鼓励学生更早地对 STEM 领域产生兴趣。这项倡议源于对弗吉尼亚州亚历山大市托马斯·杰斐逊科学技术高中（TJHSST）高三学生Dev Srivastava和Deborah Torrico-Pardo的辅导，他们于3月开始着手开发NIR计划。 他们相识于托里科-帕尔多曾经就读的中学，当时他们是辅导老师，帮助学生备战弗吉尼亚州的数学和英语考试。他们的学生对科学充满热情，但没有人教他们如何开展研究和撰写论文。这两位高年级学生亲身经历过这种差距。 “直到我们上高中，”Srivastava说，“我们才真正知道研究是一回事…",
       "translationProvider": "MyMemory 公共翻译服务",
       "translationMode": "machine-translation",
       "contentGenerationFallbackReason": "Expecting value: line 1 column 1 (char 0)",
       "contentGenerationMode": "source-grounded-structured-fallback",
-      "contentCharacterCount": 1332
+      "contentCharacterCount": 1347
     },
     {
       "id": 109,
@@ -2768,7 +2765,7 @@
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
       "title": "能源前沿观察：加利福尼亚州已成功救助500多只沾满原油的鸟类。罪魁祸首是一艘1953年在旧金山附近沉没的船只",
       "excerpt": "最近的暴风雨和高潮使“雅各布·卢肯巴赫”号（S.S. Jacob Luckenbach）的燃油泄漏。“雅各布·卢肯巴赫”号是一艘长468英尺的蒸汽船，在浓雾中被另一艘船撞击后，于距该市17英里处沉没。能源技术能否扩大应用，往往取决于系统成本、峰谷匹配、并网条件、备用能力和当地规则。关注这些约束，可以避免把一次性项目成功误认为所有地区都能复制。",
-      "body": "核心进展\n\n最近的暴风雨和高潮使“雅各布·卢肯巴赫”号（S.S. Jacob Luckenbach）的燃油泄漏。“雅各布·卢肯巴赫”号是一艘长468英尺的蒸汽船，在浓雾中被另一艘船撞击后，于距该市17英里处沉没。。这一进展属于能源领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n能源信息同时受到资源禀赋、基础设施、政策、气候、价格和国际贸易影响。装机容量、发电量、储能时长、利用率和碳排放是不同概念，不能直接互换。报道中的同比、环比和预测值也必须确认各自的基期。理解能源项目可以拆成资源端、转换端、网络端和消费端：资源决定可获得性，设备决定转换效率，电网或管网决定可调度性，终端需求决定商业价值。储能、氢能和可再生能源还要考虑材料、寿命、回收和安全。\n\n关键内容\n\n理解能源项目可以拆成资源端、转换端、网络端和消费端：资源决定可获得性，设备决定转换效率，电网或管网决定可调度性，终端需求决定商业价值。储能、氢能和可再生能源还要考虑材料、寿命、回收和安全。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n能源技术能否扩大应用，往往取决于系统成本、峰谷匹配、并网条件、备用能力和当地规则。关注这些约束，可以避免把一次性项目成功误认为所有地区都能复制。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：史密森学会杂志公开资料。版权归原作者或发布机构所有，请以原文为准。",
+      "body": "核心进展 最近的暴风雨和高潮使“雅各布·卢肯巴赫”号（S.S. Jacob Luckenbach）的燃油泄漏。“雅各布·卢肯巴赫”号是一艘长468英尺的蒸汽船，在浓雾中被另一艘船撞击后，于距该市17英里处沉没。。这一进展属于能源领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。 背景与原理 能源信息同时受到资源禀赋、基础设施、政策、气候、价格和国际贸易影响。装机容量、发电量、储能时长、利用率和碳排放是不同概念，不能直接互换。报道中的同比、环比和预测值也必须确认各自的基期。理解能源项目可以拆成资源端、转换端、网络端和消费端：资源决定可获得性，设备决定转换效率，电网或管网决定可调度性，终端需求决定商业价值。储能、氢能和可再生能源还要考虑材料、寿命、回收和安全。 关键内容 理解能源项目可以拆成资源端、转换端、网络端和消费端：资源决定可获得性，设备决定转换效率，电网或管网决定可调度性，终端需求决定商业价值。储能、氢能和可再生能源还要考虑材料、寿命、回收和安全。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。 应用与影响 能源技术能否扩大应用，往往取决于系统成本、峰谷匹配、并网条件、备用能力和当地规则。关注这些约束，可以避免把一次性项目成功误认为所有地区都能复制。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。 简要来源 来源：史密森学会杂志公开资料。版权归原作者或发布机构所有，请以原文为准。",
       "image": "https://th-thumbnailer.cdn-si-edu.com/RM1uMJvDVHeHY9ex2eZa3VYv7HE=/420x240/filters:focal(3000x2000:3001x2001)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/81/2c/812ca732-56bc-4935-ac17-4e53ab126cbf/owcn_oiled_american_loon_credit_owcn.jpg",
       "imageFallback": "assets/energy.jpg",
       "imageSourceType": "rss",
@@ -2968,34 +2965,34 @@
       "translatedSourceMaterial": ""
     },
     {
-      "id": 90,
+      "id": 95,
       "category": "科技",
-      "categoryEvidenceScore": 3,
+      "categoryEvidenceScore": 2,
       "categoryScores": {
         "金融": 0,
-        "科技": 6,
+        "科技": 5,
         "工业": 0,
-        "能源": 0,
+        "能源": 1,
         "农业": 0,
         "人文": 0
       },
-      "categoryClassificationMargin": 6,
+      "categoryClassificationMargin": 4,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "科技前沿观察：我们如何知道自己发现了地球以外的生命？",
-      "excerpt": "《麻省理工科技评论》解读：让我们的撰稿人为您梳理复杂而纷繁的科技世界，帮助您了解未来将发生什么。您可以在此处阅读该系列的更多内容。五十年前，一个笨拙的机器人独自站在火星克里斯平原寒冷干燥的平原上，伸出采样臂，舀起……经过数十年的夸大宣传，天体生物学家正试图以更系统的方式…… 潜在的生物标志。技术是否产生行业影响…",
-      "body": "核心进展 《麻省理工科技评论》解读：让我们的撰稿人为您梳理复杂而纷繁的科技世界，帮助您了解未来将发生什么。您可以在此处阅读该系列的更多内容。五十年前，一个笨拙的机器人独自站在火星克里斯平原寒冷干燥的平原上，伸出采样臂，舀起……经过数十年的夸大宣传，天体生物学家正试图以更系统的方式…… 潜在的生物标志。。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。 背景与原理 科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。 关键内容 理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。 应用与影响 技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。 简要来源 来源：麻省理工科技评论公开资料。版权归原作者或发布机构所有，请以原文为准。",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots.jpg?w=840",
+      "title": "科技前沿观察：谁将获得月球的无线电频谱？",
+      "excerpt": "2027年10月和11月，预计来自约160个国家的代表将齐聚上海，为地球上以及现在月球上的不同应用分配无线电频谱。他们将齐聚国际电信联盟2027年世界无线电通信大会（WRC-27），这是已有百余年历史的无线电通信会议系列中的最新一届。 历年来，这些会议制定了全球无线电规则…",
+      "body": "核心进展\n\n2027年10月和11月，预计来自约160个国家的代表将齐聚上海，为地球上以及现在月球上的不同应用分配无线电频谱。他们将齐聚国际电信联盟2027年世界无线电通信大会（WRC-27），这是已有百余年历史的无线电通信会议系列中的最新一届。 历年来，这些会议制定了全球无线电规则，包括SOS遇险呼叫（1906年）和无线电天文专用频段（1959年、1963年和1971年）。即将召开的会议预计将首次审议月球上及周围的无线电通信专用频段。美国宇航局计划于2027年执行“阿耳特弥斯”登月任务，预计于2028年实现载人着陆。 总部位于休斯顿的Intuitive Machines和总部位于德州锡达帕克的Firefly Aerospace也计划在2027年或此后不久实施登月任务。伦敦咨询公司Access Partnership的空间与连接事务副总监Xochitl Hernández Medina表示：“月球具有经济潜力、科学潜力以及旅游潜力。”该公司为企业提供有关WRC-27流程的咨询服务。 为了提前应对预计将出现的月球通信流量激增，WRC-27代表将审议月球表面以及月球轨道飞行器与月球表面之间无线电链路的最佳频率。（11月，国际电联成员通过了首项月球通信决定……。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：电气电子工程师学会科技观察公开资料。版权归原作者或发布机构所有，请以原文为准。",
+      "image": "https://spectrum.ieee.org/media-library/digital-collage-of-earth-and-moon-linked-by-colorful-geometric-data-patterns.png?id=68942953&width=980",
       "imageFallback": "assets/datacenter.jpg",
       "imageSourceType": "rss",
-      "imageAttribution": "MIT Technology Review",
-      "originalTitle": "How will we know when we’ve found life beyond Earth?",
-      "originalExcerpt": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "imageAttribution": "IEEE Spectrum",
+      "originalTitle": "Who Gets the Moon’s Radio Spectrum?",
+      "originalExcerpt": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the International Telecommunication Union ’s World Radiocommunication Conference 2027 (WRC-27), the latest in a line of radio gatherings tracing back more than a century. These meetings have historically organized global radio rules, including the SOS distress call (1906) and protected bands for radio astronomy (1959, 1963, and 1971). The coming conference is expected to consider, for the first time , dedicated frequency bands for radio communication on and around the moon. NASA is slated to have an Artemis mission to the moon in 2027, with a crewed landing expected in 2028 . Houston-based Intuitive Machines and Cedar Park, Texas–based Firefly Aerospace also plan to have missions landing on the lunar surface in 2027 or soon after . “The moon has economic potential, scientific potential, and touristic potential,” says Xochitl Hernández Medina , associate director of space and connectivity at Access Partnership , a London consultancy that advises companies on WRC-27 processes. To get ahead of the expected glut of lunar communications traffic, WRC-27 delegates will consider the best frequencies for radio links on the lunar surface and between moon-orbiting craft and the surface. (In November, ITU members adopted their first lunar communications decision , although they did not set aside any frequency bands.) Ruhai Wang , professor of electrical and computer engineering at Lamar University, in Beaumont, Texas, researches the systems that will run over whatever frequencies WRC-27 assigns. To build a standardized communications backbone, he says, it is “better to have the frequency bandwidth allocated for lunar and [Solar System Internet] networks as early as possible.” TESTING 456 NASA, the European Space Agency, and the Japanese Aerospace Exploration…",
+      "source": "IEEE Spectrum",
+      "sourceUrl": "https://spectrum.ieee.org/moon-radio-spectrum",
       "author": "",
       "language": "zh-CN",
       "sourceLanguage": "en",
-      "confidence": 88,
+      "confidence": 90,
       "time": "待审核",
       "readMinutes": 4,
       "heat": 78,
@@ -3004,24 +3001,24 @@
         "科技"
       ],
       "status": "review",
-      "collectionSourceId": "mit-technology-review",
-      "sourceType": "professional",
+      "collectionSourceId": "ieee-spectrum",
+      "sourceType": "research",
       "sourceRegion": "全球",
-      "sourceTrustLevel": "professional",
-      "originalPublishedAt": "Tue, 29 Dec 2026 10:00:00 +0000",
-      "sourcePublishedAt": "2026-12-29T10:00:00+00:00",
-      "collectedAt": "2026-12-29T12:41:39.283262+00:00",
+      "sourceTrustLevel": "authoritative",
+      "originalPublishedAt": "Tue, 29 Dec 2026 15:00:03 +0000",
+      "sourcePublishedAt": "2026-12-29T15:00:03+00:00",
+      "collectedAt": "2026-12-29T21:15:45.817967+00:00",
       "freshnessDays": 0,
       "reviewNote": "已通过 800 字、来源可追溯、段落去重和中文结构检查",
-      "sourceMaterial": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a… After decades of hyped results, astrobiologists are trying to be more systematic about potential biosignatures.",
+      "sourceMaterial": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the International Telecommunication Union ’s World Radiocommunication Conference 2027 (WRC-27), the latest in a line of radio gatherings tracing back more than a century. These meetings have historically organized global radio rules, including the SOS distress call (1906) and protected bands for radio astronomy (1959, 1963, and 1971). The coming conference is expected to consider, for the first time , dedicated frequency bands for radio communication on and around the moon. NASA is slated to have an Artemis mission to the moon in 2027, with a crewed landing expected in 2028 . Houston-based Intuitive Machines and Cedar Park, Texas–based Firefly Aerospace also plan to have missions landing on the lunar surface in 2027 or soon after . “The moon has economic potential, scientific potential, and touristic potential,” says Xochitl Hernández Medina , associate director of space and connectivity at Access Partnership , a London consultancy that advises companies on WRC-27 processes. To get ahead of the expected glut of lunar communications traffic, WRC-27 delegates will consider the best frequencies for radio links on the lunar surface and between moon-orbiting craft and the surface. (In November, ITU members adopted their first lunar communications decision , although they did not set aside any frequency bands.) Ruhai Wang , professor of electrical and computer engineering at Lamar University, in Beaumont, Texas, researches the systems that will run over whatever frequencies WRC-27 assigns. To build a standardized communications backbone, he says, it is “better to have the frequency bandwidth allocated for lunar and [Solar System Internet] networks as early as possible.” TESTING 456 NASA, the European Space Agency, and the Japanese Aerospace Exploration Agency have developed a protocol called LunaNet for radio communications around the moon. A 2027 conference in Shanghai (WRC-27) will be weighing systems like LunaNet as inspiration for new, universal lunar radio standards. Chris Philpot NASA, the European Space Agency (ESA), and the Japan Aerospace Exploration Agency (JAXA) have laid out plans for a shared set of lunar communications protocols. Called LunaNet , the protocols will use separate frequency bands for tasks such as orbit-to-surface radio links. (See diagram, “Title.”) According to Chris Johnson —space-law lecturer at Leiden University in the Netherlands, who follows ITU and WRC work but is not part of the WRC talks—engineers already know enough about lunar radio communications for the conference to start divvying up frequencies. “I think we have enough knowledge to know which frequencies are best for cislunar uplink, downlink, crosslink, surface operations, and Earth-moon,” he says. As with terrestrial radio standards, he says it’s expected that countries will mostly police themselves. “Each country with national space activities on the moon is responsible for those activities,” Johnson says. “So each state has a duty to ensure they are not interfering with others.” What Will Still Be Left Open? According to Hernández, WRC-27 will still leave plenty of room for future negotiations. For instance, it will not decide on a lunar standard time or on protocols for handling communications disruptions. “This WRC is just focused on having new allocations for frequencies and setting the principles,” she says. “But for the details on how they are going to work, we’ll need new recommendations.” Wang says one of his specialties, disruption-tolerant communications networks , will not be considered at WRC-27, but it will be implemented in LunaNet. Wang’s protocol starts storing data whenever a lunar radio link drops—which for typical lunar communications, he says, could be for hours or days. Once the link is restored, the nodes will begin retransmission from where the severed connection left off. “The effect will be the same as entering a very long tunnel while in a video call on your phone,” he says. Will Lunar Communications Interfere With Other Activities on the Moon? The far side of the moon, which never faces Earth and thus is permanently shielded from the noise of terrestrial radio communications, is considered one of the best locations in the solar system for radio astronomy. However, that splendid isolation is threatened by visiting spacecraft crammed with electronics. Although previous WRC standards have helped to preserve the quiet, Johnson says, they “do not create a completely radio-silent lunar far side.” Without concerted efforts, the far side’s radio noise problem will get worse. One estimate from last July projects that by 2029 up to 16 lunar satellites could be flying over the far side’s mostly pristine radio environment. According to Jack Burns , a professor emeritus of astrophysical and planetary sciences at the University of Colorado, Boulder, who has long championed putting a radio telescope on the far side, the radio noise problem goes beyond even what WRC-27 regulates. “The problem is…power supplies, computers, etc., leak low-frequency emission that can contaminate our observational band,” he says. But, he adds, there’s a simple hack: Putting a metal shell blocking stray signals (a Faraday cage) around the satellites’ electronics should reduce the leakage.",
       "sourceMaterialType": "rss",
-      "translatedSourceTitle": "我们如何知道自己发现了地球以外的生命？",
-      "translatedSourceMaterial": "《麻省理工科技评论》解读：让我们的撰稿人为您梳理复杂而纷繁的科技世界，帮助您了解未来将发生什么。您可以在此处阅读该系列的更多内容。五十年前，一个笨拙的机器人独自站在火星克里斯平原寒冷干燥的平原上，伸出采样臂，舀起……经过数十年的夸大宣传，天体生物学家正试图以更系统的方式…… 潜在的生物标志。",
+      "translatedSourceTitle": "谁将获得月球的无线电频谱？",
+      "translatedSourceMaterial": "2027年10月和11月，预计来自约160个国家的代表将齐聚上海，为地球上以及现在月球上的不同应用分配无线电频谱。他们将齐聚国际电信联盟2027年世界无线电通信大会（WRC-27），这是已有百余年历史的无线电通信会议系列中的最新一届。 历年来，这些会议制定了全球无线电规则，包括SOS遇险呼叫（1906年）和无线电天文专用频段（1959年、1963年和1971年）。即将召开的会议预计将首次审议月球上及周围的无线电通信专用频段。美国宇航局计划于2027年执行“阿耳特弥斯”登月任务，预计于2028年实现载人着陆。 总部位于休斯顿的Intuitive Machines和总部位于德州锡达帕克的Firefly Aerospace也计划在2027年或此后不久实施登月任务。伦敦咨询公司Access Partnership的空间与连接事务副总监Xochitl Hernández Medina表示：“月球具有经济潜力、科学潜力以及旅游潜力。”该公司为企业提供有关WRC-27流程的咨询服务。 为了提前应对预计将出现的月球通信流量激增，WRC-27代表将审议月球表面以及月球轨道飞行器与月球表面之间无线电链路的最佳频率。（11月，国际电联成员通过了首项月球通信决定……",
       "translationProvider": "MyMemory 公共翻译服务",
       "translationMode": "machine-translation",
       "contentGenerationFallbackReason": "Expecting value: line 1 column 1 (char 0)",
       "contentGenerationMode": "source-grounded-structured-fallback",
-      "contentCharacterCount": 973
+      "contentCharacterCount": 1332
     },
     {
       "id": 103,
@@ -3090,7 +3087,7 @@
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
       "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
       "excerpt": "U.S. natural gas pipeline exports to Mexico averaged a record 7.6 billion cubic feet per day (Bcf/d) in the third quarter of 2026, marking the fourth consecutive year that summer exports set a record. Rising natural gas consumption in Mexico, particularly in the electric power…",
-      "body": "核心信息\n\n该条目来自公开订阅源，尚待编辑补充中文摘要。\n\n编辑状态\n\n这是一条属于“能源”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。\n\n简要来源\n\n本资料来自“美国能源信息署”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
+      "body": "核心信息 该条目来自公开订阅源，尚待编辑补充中文摘要。 编辑状态 这是一条属于“能源”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“美国能源信息署”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
       "image": "assets/energy.jpg",
       "imageFallback": "assets/energy.jpg",
       "imageSourceType": "category-cover",
@@ -3121,7 +3118,9 @@
       "freshnessDays": 0,
       "reviewNote": "来源可信度较高，仍需核对标题、摘要和原始链接",
       "sourceMaterial": "U.S. natural gas pipeline exports to Mexico averaged a record 7.6 billion cubic feet per day (Bcf/d) in the third quarter of 2026, marking the fourth consecutive year that summer exports set a record. Rising natural gas consumption in Mexico, particularly in the electric power sector, and declining domestic production have increased Mexico's reliance on U.S. natural gas.",
-      "sourceMaterialType": "rss"
+      "sourceMaterialType": "rss",
+      "translatedSourceTitle": "",
+      "translatedSourceMaterial": ""
     },
     {
       "id": 234,
@@ -3990,19 +3989,23 @@
   "errors": [
     {
       "source": "科普中国",
-      "error": "连续 2 次请求失败（3273ms）：HTTP Error 405: Not Allowed"
+      "error": "连续 2 次请求失败（3400ms）：HTTP Error 405: Not Allowed"
+    },
+    {
+      "source": "NASA Breaking News",
+      "error": "连续 2 次请求失败（904ms）：HTTP Error 429: Too Many Requests"
     }
   ],
   "collection": {
-    "id": "2026-12-29T21:15:46.486354+00:00",
-    "startedAt": "2026-12-29T21:15:40.384975+00:00",
-    "finishedAt": "2026-12-29T21:15:46.486354+00:00",
+    "id": "2026-12-30T02:44:39.111274+00:00",
+    "startedAt": "2026-12-30T02:44:32.681739+00:00",
+    "finishedAt": "2026-12-30T02:44:39.111274+00:00",
     "status": "partial",
     "sourcesTotal": 36,
-    "sourcesSucceeded": 35,
-    "sourcesFailed": 1,
-    "fetched": 343,
-    "added": 234,
+    "sourcesSucceeded": 34,
+    "sourcesFailed": 2,
+    "fetched": 333,
+    "added": 224,
     "duplicates": 58,
     "invalid": 1,
     "staleSkipped": 50,
@@ -4010,7 +4013,11 @@
     "errors": [
       {
         "source": "科普中国",
-        "error": "连续 2 次请求失败（3273ms）：HTTP Error 405: Not Allowed"
+        "error": "连续 2 次请求失败（3400ms）：HTTP Error 405: Not Allowed"
+      },
+      {
+        "source": "NASA Breaking News",
+        "error": "连续 2 次请求失败（904ms）：HTTP Error 429: Too Many Requests"
       }
     ],
     "sourceResults": [
@@ -4019,7 +4026,7 @@
         "source": "中国人民银行",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1537,
+        "durationMs": 1608,
         "fetched": 10,
         "added": 2,
         "duplicates": 8
@@ -4029,7 +4036,7 @@
         "source": "中华人民共和国科学技术部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1551,
+        "durationMs": 1507,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4039,7 +4046,7 @@
         "source": "中国科学院",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2781,
+        "durationMs": 2773,
         "fetched": 10,
         "added": 6,
         "duplicates": 4
@@ -4049,7 +4056,7 @@
         "source": "中华人民共和国国家发展和改革委员会",
         "status": "success",
         "attempts": 1,
-        "durationMs": 660,
+        "durationMs": 1211,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4059,7 +4066,7 @@
         "source": "中央广播电视总台《创新进行时》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 951,
+        "durationMs": 928,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4069,7 +4076,7 @@
         "source": "中央广播电视总台《透视新科技》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1019,
+        "durationMs": 920,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4079,7 +4086,7 @@
         "source": "中央广播电视总台《地理·中国》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 990,
+        "durationMs": 970,
         "fetched": 10,
         "added": 2,
         "duplicates": 8
@@ -4089,7 +4096,7 @@
         "source": "中央广播电视总台《探索·发现》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1506,
+        "durationMs": 1046,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4099,7 +4106,7 @@
         "source": "中央广播电视总台《百家讲坛》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 759,
+        "durationMs": 564,
         "fetched": 10,
         "added": 7,
         "duplicates": 0
@@ -4109,18 +4116,18 @@
         "source": "科普中国",
         "status": "failed",
         "attempts": 2,
-        "durationMs": 3273,
+        "durationMs": 3400,
         "fetched": 0,
         "added": 0,
         "duplicates": 0,
-        "error": "连续 2 次请求失败（3273ms）：HTTP Error 405: Not Allowed"
+        "error": "连续 2 次请求失败（3400ms）：HTTP Error 405: Not Allowed"
       },
       {
         "sourceId": "china-digital-science-museum-video",
         "source": "中国数字科技馆",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2572,
+        "durationMs": 2284,
         "fetched": 6,
         "added": 5,
         "duplicates": 0
@@ -4130,7 +4137,7 @@
         "source": "中华人民共和国国家统计局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2557,
+        "durationMs": 3718,
         "fetched": 10,
         "added": 6,
         "duplicates": 4
@@ -4140,7 +4147,7 @@
         "source": "中华人民共和国国家能源局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1378,
+        "durationMs": 917,
         "fetched": 10,
         "added": 3,
         "duplicates": 7
@@ -4150,7 +4157,7 @@
         "source": "中华人民共和国农业农村部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2344,
+        "durationMs": 2250,
         "fetched": 10,
         "added": 2,
         "duplicates": 8
@@ -4160,7 +4167,7 @@
         "source": "中华人民共和国文化和旅游部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1979,
+        "durationMs": 1565,
         "fetched": 10,
         "added": 5,
         "duplicates": 5
@@ -4170,7 +4177,7 @@
         "source": "MIT Technology Review",
         "status": "success",
         "attempts": 1,
-        "durationMs": 49,
+        "durationMs": 52,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4180,7 +4187,7 @@
         "source": "IEEE Spectrum",
         "status": "success",
         "attempts": 1,
-        "durationMs": 204,
+        "durationMs": 343,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4190,7 +4197,7 @@
         "source": "Manufacturing Dive",
         "status": "success",
         "attempts": 1,
-        "durationMs": 99,
+        "durationMs": 76,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4200,17 +4207,17 @@
         "source": "Semiconductor Engineering",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1110,
+        "durationMs": 1006,
         "fetched": 10,
-        "added": 9,
-        "duplicates": 1
+        "added": 10,
+        "duplicates": 0
       },
       {
         "sourceId": "global-ag-tech-initiative",
         "source": "Global Ag Tech Initiative",
         "status": "success",
         "attempts": 1,
-        "durationMs": 590,
+        "durationMs": 90,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4220,7 +4227,7 @@
         "source": "Open Culture",
         "status": "success",
         "attempts": 1,
-        "durationMs": 328,
+        "durationMs": 343,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4230,7 +4237,7 @@
         "source": "European Central Bank",
         "status": "success",
         "attempts": 1,
-        "durationMs": 440,
+        "durationMs": 489,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4240,7 +4247,7 @@
         "source": "U.S. Energy Information Administration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 89,
+        "durationMs": 58,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4250,7 +4257,7 @@
         "source": "U.S. Federal Reserve",
         "status": "success",
         "attempts": 1,
-        "durationMs": 57,
+        "durationMs": 54,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4260,7 +4267,7 @@
         "source": "Bank for International Settlements",
         "status": "success",
         "attempts": 1,
-        "durationMs": 327,
+        "durationMs": 881,
         "fetched": 7,
         "added": 6,
         "duplicates": 0
@@ -4270,7 +4277,7 @@
         "source": "U.S. National Science Foundation",
         "status": "success",
         "attempts": 1,
-        "durationMs": 181,
+        "durationMs": 112,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4280,7 +4287,7 @@
         "source": "U.S. National Institute of Standards and Technology",
         "status": "success",
         "attempts": 1,
-        "durationMs": 65,
+        "durationMs": 46,
         "fetched": 10,
         "added": 7,
         "duplicates": 0
@@ -4290,7 +4297,7 @@
         "source": "U.S. Department of Energy",
         "status": "success",
         "attempts": 1,
-        "durationMs": 128,
+        "durationMs": 55,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4300,7 +4307,7 @@
         "source": "USDA Agricultural Research Service",
         "status": "success",
         "attempts": 1,
-        "durationMs": 395,
+        "durationMs": 403,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4310,7 +4317,7 @@
         "source": "National Association of Manufacturers",
         "status": "success",
         "attempts": 1,
-        "durationMs": 176,
+        "durationMs": 256,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4320,7 +4327,7 @@
         "source": "Harvard Gazette Arts & Humanities",
         "status": "success",
         "attempts": 1,
-        "durationMs": 100,
+        "durationMs": 70,
         "fetched": 10,
         "added": 6,
         "duplicates": 0
@@ -4328,19 +4335,20 @@
       {
         "sourceId": "nasa-breaking-news",
         "source": "NASA Breaking News",
-        "status": "success",
-        "attempts": 1,
-        "durationMs": 192,
-        "fetched": 10,
-        "added": 10,
-        "duplicates": 0
+        "status": "failed",
+        "attempts": 2,
+        "durationMs": 904,
+        "fetched": 0,
+        "added": 0,
+        "duplicates": 0,
+        "error": "连续 2 次请求失败（904ms）：HTTP Error 429: Too Many Requests"
       },
       {
         "sourceId": "esa-science-exploration",
         "source": "European Space Agency Science & Exploration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 385,
+        "durationMs": 545,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4350,7 +4358,7 @@
         "source": "CGIAR",
         "status": "success",
         "attempts": 1,
-        "durationMs": 146,
+        "durationMs": 197,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4360,7 +4368,7 @@
         "source": "Intergovernmental Panel on Climate Change",
         "status": "success",
         "attempts": 1,
-        "durationMs": 939,
+        "durationMs": 937,
         "fetched": 10,
         "added": 1,
         "duplicates": 0
@@ -4370,10 +4378,10 @@
         "source": "Smithsonian Magazine",
         "status": "success",
         "attempts": 1,
-        "durationMs": 155,
+        "durationMs": 71,
         "fetched": 10,
-        "added": 9,
-        "duplicates": 1
+        "added": 8,
+        "duplicates": 2
       }
     ],
     "queueCount": 72,
@@ -4388,7 +4396,7 @@
     "articleGeneration": {
       "requested": 32,
       "generated": 32,
-      "translated": 2,
+      "translated": 1,
       "failed": 0,
       "chineseArticlesPrepared": 30,
       "foreignArticlesPrepared": 2,
