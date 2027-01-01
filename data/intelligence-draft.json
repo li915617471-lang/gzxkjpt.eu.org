@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:45:40.697266+00:00",
+  "generatedAt": "2027-01-01T23:47:38.972162+00:00",
   "stories": [
     {
       "id": 1,
@@ -2866,55 +2866,55 @@
       "contentCharacterCount": 948
     },
     {
-      "id": 235,
+      "id": 118,
       "category": "人文",
-      "categoryEvidenceScore": 3,
+      "categoryEvidenceScore": 4,
       "categoryScores": {
         "金融": 0,
         "科技": 0,
         "工业": 0,
         "能源": 0,
         "农业": 0,
-        "人文": 7
+        "人文": 8
       },
-      "categoryClassificationMargin": 7,
+      "categoryClassificationMargin": 8,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia",
-      "excerpt": "Expeditions that occurred more than a century ago helped supply museums with Australian animal specimens. A new study suggests that European researchers relied extensively on Indigenous expertise",
-      "body": "核心信息 该条目来自公开订阅源，尚待编辑补充中文摘要。 编辑状态 这是一条属于“人文”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“史密森学会杂志”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
-      "image": "https://th-thumbnailer.cdn-si-edu.com/-aHsE_XJc-2IwsgHB3q5yKmk8V4=/420x240/filters:focal(523x374:524x375)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a8/b0/a8b07029-7e6d-46e6-afdc-f461e96a7d1a/pigfootedbandicoot.jpg",
+      "title": "Carl Sagan’s “Cosmic Calendar” Packs the History of the Universe into One Year: New Year’s Day Begins with the Big Bang",
+      "excerpt": "The start of a new year tends to occasion reflections on the one just ended, difficult though it can be to recall what actually happened over the last twelve months. If our view of our own recent past gets so hazy so quickly, what hope do we have to perceive our place in human…",
+      "body": "核心信息\n\n该条目来自公开订阅源，尚待编辑补充中文摘要。\n\n编辑状态\n\n这是一条属于“人文”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。\n\n简要来源\n\n本资料来自“开放文化资讯”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
+      "image": "https://i.ytimg.com/vi/Ln8UwPd1z20/maxresdefault.jpg",
       "imageFallback": "assets/semiconductor.jpg",
       "imageSourceType": "rss",
-      "imageAttribution": "Smithsonian Magazine",
-      "originalTitle": "Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia",
-      "originalExcerpt": "Expeditions that occurred more than a century ago helped supply museums with Australian animal specimens. A new study suggests that European researchers relied extensively on Indigenous expertise",
-      "source": "Smithsonian Magazine",
-      "sourceUrl": "https://www.smithsonianmag.com/smart-news/museum-in-england-revises-archival-records-to-credit-indigenous-collectors-for-animal-specimens-found-in-australia-180990118/",
+      "imageAttribution": "Open Culture",
+      "originalTitle": "Carl Sagan’s “Cosmic Calendar” Packs the History of the Universe into One Year: New Year’s Day Begins with the Big Bang",
+      "originalExcerpt": "The start of a new year tends to occasion reflections on the one just ended, difficult though it can be to recall what actually happened over the last twelve months. If our view of our own recent past gets so hazy so quickly, what hope do we have to perceive our place in human history, […]",
+      "source": "Open Culture",
+      "sourceUrl": "https://www.openculture.com/2027/01/carl-sagans-cosmic-calendar-packs-the-history-of-the-universe-into-one-year.html",
       "author": "",
       "language": "en",
       "sourceLanguage": "en",
-      "confidence": 89,
+      "confidence": 78,
       "time": "待审核",
       "readMinutes": 6,
       "heat": 78,
-      "date": "2026-12-30",
+      "date": "2027-01-01",
       "tags": [
         "人文"
       ],
-      "status": "review",
-      "collectionSourceId": "smithsonian-magazine",
-      "sourceType": "research",
+      "status": "draft",
+      "collectionSourceId": "open-culture",
+      "sourceType": "professional",
       "sourceRegion": "全球",
-      "sourceTrustLevel": "professional",
-      "originalPublishedAt": "Wed, 30 Dec 2026 13:00:00 +0000",
-      "sourcePublishedAt": "2026-12-30T13:00:00+00:00",
-      "collectedAt": "2026-12-30T23:39:52.091514+00:00",
+      "sourceTrustLevel": "standard",
+      "originalPublishedAt": "Fri, 01 Jan 2027 18:02:09 +0000",
+      "sourcePublishedAt": "2027-01-01T18:02:09+00:00",
+      "collectedAt": "2027-01-01T23:47:38.725257+00:00",
       "freshnessDays": 0,
-      "reviewNote": "来源可信度较高，仍需核对标题、摘要和原始链接",
-      "sourceMaterial": "Expeditions that occurred more than a century ago helped supply museums with Australian animal specimens. A new study suggests that European researchers relied extensively on Indigenous expertise",
+      "reviewNote": "正文未达到 800 字公开标准，仅保留在待审核区",
+      "sourceMaterial": "The start of a new year tends to occasion reflections on the one just ended, difficult though it can be to recall what actually happened over the last twelve months. If our view of our own recent past gets so hazy so quickly, what hope do we have to perceive our place in human history, […] The start of a new year tends to occasion reflections on the one just ended, difficult though it can be to recall what actually happened over the last twelve months.",
       "sourceMaterialType": "rss",
-      "translatedSourceTitle": "",
-      "translatedSourceMaterial": ""
+      "contentGenerationMode": "pending-editorial-expansion",
+      "contentGenerationError": "公开翻译服务不可用：HTTP Error 429: Too Many Requests"
     },
     {
       "id": 136,
@@ -2984,7 +2984,7 @@
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
       "title": "科技前沿观察：美国宇航局对特朗普总统签署《2026年两党授权法案》表示赞赏",
       "excerpt": "12月30日，唐纳德·J·特朗普总统签署了跨党派的《2026年NASA授权法案》，该法案成为法律，为该机构提供了立法指导，并批准了2027财年的拨款额度。该法案将提升美国在太空探索、科学、航空和太空技术领域的领导地位，并直接支持国家太空政策的优先事项，包括美国宇航员重返 […] 12月 30…",
-      "body": "核心进展\n\n12月30日，唐纳德·J·特朗普总统签署了跨党派的《2026年NASA授权法案》，该法案成为法律，为该机构提供了立法指导，并批准了2027财年的拨款额度。该法案将提升美国在太空探索、科学、航空和太空技术领域的领导地位，并直接支持国家太空政策的优先事项，包括美国宇航员重返 […] 12月 30 唐纳德·J·特朗普总统签署了《2026年美国宇航局授权法案》（该法案得到两党支持），该法案成为法律，提供了立法指导并授权拨款。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。\n\n背景与原理\n\n科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。\n\n关键内容\n\n理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。\n\n应用与影响\n\n技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。\n\n简要来源\n\n来源：美国国家航空航天局公开资料。版权归原作者或发布机构所有，请以原文为准。",
+      "body": "核心进展 12月30日，唐纳德·J·特朗普总统签署了跨党派的《2026年NASA授权法案》，该法案成为法律，为该机构提供了立法指导，并批准了2027财年的拨款额度。该法案将提升美国在太空探索、科学、航空和太空技术领域的领导地位，并直接支持国家太空政策的优先事项，包括美国宇航员重返 […] 12月 30 唐纳德·J·特朗普总统签署了《2026年美国宇航局授权法案》（该法案得到两党支持），该法案成为法律，提供了立法指导并授权拨款。这一进展属于科技领域近期公开信息的一部分，核心内容集中在上述主题本身及其所涉及的技术、制度或应用变化。 背景与原理 科技报道通常把研究成果、工程样机、产品发布和商业化结果放在同一条新闻流中，但它们的证据强度不同。实验室指标不等于规模化性能，演示系统也不等于稳定产品，阅读时应分辨论文、测试、专利、项目公告和企业宣传的边界。理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。 关键内容 理解技术进展可以从输入、处理过程、输出指标和限制条件四步拆解。芯片看制程、封装、功耗和良率，人工智能看数据、模型、算力、评测和部署成本，科研项目还要关注可重复性、同行评议和实验条件。这类进展通常由多个环节共同构成，既包括前端的研究、设计与资源投入，也包括中间环节的实施、测试和协作，还包括最终应用中的成本、效率、稳定性与实际需求。把这些环节联系起来，可以更清楚地理解一项进展在整个领域中的位置，以及它与既有方法之间的关系。具体案例中的目标、实施主体、所用方法、阶段性结果和应用对象共同构成信息主线，各个环节之间的衔接方式往往比单一指标更能说明其实际意义。参与者之间的分工也会影响成果的形成方式：研究机构提供知识与方法，企业负责工程化和运营，公共部门制定规则并建设基础条件，最终使用者则通过真实需求推动方案持续调整。一个项目从提出概念到稳定应用，通常会依次经历研究、试验、示范、部署和长期运行等阶段，每个阶段关注的问题和形成的价值都不相同。 应用与影响 技术是否产生行业影响，取决于可靠性、成本、供应链、标准、人才和监管等共同条件。把这些条件列出来，比只引用一个刷新纪录的指标更能帮助读者判断技术成熟度。从应用角度看，新的知识、技术或制度安排需要经过具体场景的使用，才能转化为持续的社会和产业价值。不同地区、组织和使用者具备的基础条件并不相同，实际影响往往会随着基础设施、专业能力、资源配置和应用方式而变化。围绕这些条件展开，可以把单条信息放进更完整的发展脉络中理解。 简要来源 来源：美国国家航空航天局公开资料。版权归原作者或发布机构所有，请以原文为准。",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
       "imageFallback": "assets/datacenter.jpg",
       "imageSourceType": "rss",
@@ -3178,52 +3178,52 @@
       "translatedSourceMaterial": ""
     },
     {
-      "id": 124,
+      "id": 235,
       "category": "人文",
-      "categoryEvidenceScore": 4,
+      "categoryEvidenceScore": 3,
       "categoryScores": {
         "金融": 0,
         "科技": 0,
         "工业": 0,
         "能源": 0,
         "农业": 0,
-        "人文": 8
+        "人文": 7
       },
-      "categoryClassificationMargin": 8,
+      "categoryClassificationMargin": 7,
       "categoryClassificationReason": "标题与摘要关键词加权，并结合来源默认板块",
-      "title": "What Happened to the Seven Wonders of the Ancient World — and What They Looked Like During Their Glory Days",
-      "excerpt": "Here in the twenty-first century, only one of the seven wonders of the ancient world still stands: the Great Pyramid of Giza. Ironically, it’s by far the oldest of the group, to the extent that it would have been regarded as ancient even by the ancients themselves. A full…",
-      "body": "核心信息 该条目来自公开订阅源，尚待编辑补充中文摘要。 编辑状态 这是一条属于“人文”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“开放文化资讯”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
-      "image": "https://i.ytimg.com/vi/F0e4fHK_ka0/maxresdefault.jpg",
+      "title": "Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia",
+      "excerpt": "Expeditions that occurred more than a century ago helped supply museums with Australian animal specimens. A new study suggests that European researchers relied extensively on Indigenous expertise",
+      "body": "核心信息 该条目来自公开订阅源，尚待编辑补充中文摘要。 编辑状态 这是一条属于“人文”板块的采集线索，正文尚未达到 800 字公开标准，当前只进入后台待审核区。 简要来源 本资料来自“史密森学会杂志”公开订阅摘要，仅用于线索发现和后台审核。正式发布前请编辑核对标题、事实、分类、图片使用边界及原始链接。",
+      "image": "https://th-thumbnailer.cdn-si-edu.com/-aHsE_XJc-2IwsgHB3q5yKmk8V4=/420x240/filters:focal(523x374:524x375)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a8/b0/a8b07029-7e6d-46e6-afdc-f461e96a7d1a/pigfootedbandicoot.jpg",
       "imageFallback": "assets/semiconductor.jpg",
       "imageSourceType": "rss",
-      "imageAttribution": "Open Culture",
-      "originalTitle": "What Happened to the Seven Wonders of the Ancient World — and What They Looked Like During Their Glory Days",
-      "originalExcerpt": "Here in the twenty-first century, only one of the seven wonders of the ancient world still stands: the Great Pyramid of Giza. Ironically, it’s by far the oldest of the group, to the extent that it would have been regarded as ancient even by the ancients themselves. A full touristic circuit would also have included […]",
-      "source": "Open Culture",
-      "sourceUrl": "https://www.openculture.com/2026/12/what-happened-to-the-seven-wonders-of-the-ancient-world.html",
+      "imageAttribution": "Smithsonian Magazine",
+      "originalTitle": "Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia",
+      "originalExcerpt": "Expeditions that occurred more than a century ago helped supply museums with Australian animal specimens. A new study suggests that European researchers relied extensively on Indigenous expertise",
+      "source": "Smithsonian Magazine",
+      "sourceUrl": "https://www.smithsonianmag.com/smart-news/museum-in-england-revises-archival-records-to-credit-indigenous-collectors-for-animal-specimens-found-in-australia-180990118/",
       "author": "",
       "language": "en",
       "sourceLanguage": "en",
-      "confidence": 78,
+      "confidence": 89,
       "time": "待审核",
       "readMinutes": 6,
       "heat": 78,
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "tags": [
         "人文"
       ],
-      "status": "draft",
-      "collectionSourceId": "open-culture",
-      "sourceType": "professional",
+      "status": "review",
+      "collectionSourceId": "smithsonian-magazine",
+      "sourceType": "research",
       "sourceRegion": "全球",
-      "sourceTrustLevel": "standard",
-      "originalPublishedAt": "Tue, 29 Dec 2026 07:51:59 +0000",
-      "sourcePublishedAt": "2026-12-29T07:51:59+00:00",
-      "collectedAt": "2026-12-29T12:41:39.715911+00:00",
+      "sourceTrustLevel": "professional",
+      "originalPublishedAt": "Wed, 30 Dec 2026 13:00:00 +0000",
+      "sourcePublishedAt": "2026-12-30T13:00:00+00:00",
+      "collectedAt": "2026-12-30T23:39:52.091514+00:00",
       "freshnessDays": 0,
-      "reviewNote": "需要编辑核验来源、摘要与分类后再发布",
-      "sourceMaterial": "Here in the twenty-first century, only one of the seven wonders of the ancient world still stands: the Great Pyramid of Giza. Ironically, it’s by far the oldest of the group, to the extent that it would have been regarded as ancient even by the ancients themselves. A full touristic circuit would also have included […]",
+      "reviewNote": "来源可信度较高，仍需核对标题、摘要和原始链接",
+      "sourceMaterial": "Expeditions that occurred more than a century ago helped supply museums with Australian animal specimens. A new study suggests that European researchers relied extensively on Indigenous expertise",
       "sourceMaterialType": "rss",
       "translatedSourceTitle": "",
       "translatedSourceMaterial": ""
@@ -3988,7 +3988,7 @@
   "errors": [
     {
       "source": "科普中国",
-      "error": "连续 2 次请求失败（3205ms）：HTTP Error 405: Not Allowed"
+      "error": "连续 2 次请求失败（2511ms）：HTTP Error 405: Not Allowed"
     },
     {
       "source": "MIT Technology Review",
@@ -3996,9 +3996,9 @@
     }
   ],
   "collection": {
-    "id": "2027-01-01T16:45:40.697266+00:00",
-    "startedAt": "2027-01-01T16:45:33.756278+00:00",
-    "finishedAt": "2027-01-01T16:45:40.697266+00:00",
+    "id": "2027-01-01T23:47:38.972162+00:00",
+    "startedAt": "2027-01-01T23:47:33.389270+00:00",
+    "finishedAt": "2027-01-01T23:47:38.972162+00:00",
     "status": "partial",
     "sourcesTotal": 36,
     "sourcesSucceeded": 34,
@@ -4012,7 +4012,7 @@
     "errors": [
       {
         "source": "科普中国",
-        "error": "连续 2 次请求失败（3205ms）：HTTP Error 405: Not Allowed"
+        "error": "连续 2 次请求失败（2511ms）：HTTP Error 405: Not Allowed"
       },
       {
         "source": "MIT Technology Review",
@@ -4025,7 +4025,7 @@
         "source": "中国人民银行",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2375,
+        "durationMs": 1061,
         "fetched": 10,
         "added": 3,
         "duplicates": 7
@@ -4035,7 +4035,7 @@
         "source": "中华人民共和国科学技术部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1454,
+        "durationMs": 1522,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4045,7 +4045,7 @@
         "source": "中国科学院",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2582,
+        "durationMs": 1605,
         "fetched": 10,
         "added": 7,
         "duplicates": 3
@@ -4055,7 +4055,7 @@
         "source": "中华人民共和国国家发展和改革委员会",
         "status": "success",
         "attempts": 1,
-        "durationMs": 555,
+        "durationMs": 1503,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4065,7 +4065,7 @@
         "source": "中央广播电视总台《创新进行时》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 976,
+        "durationMs": 771,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4075,7 +4075,7 @@
         "source": "中央广播电视总台《透视新科技》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1129,
+        "durationMs": 995,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4085,7 +4085,7 @@
         "source": "中央广播电视总台《地理·中国》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 983,
+        "durationMs": 941,
         "fetched": 10,
         "added": 4,
         "duplicates": 6
@@ -4095,7 +4095,7 @@
         "source": "中央广播电视总台《探索·发现》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 980,
+        "durationMs": 811,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4105,7 +4105,7 @@
         "source": "中央广播电视总台《百家讲坛》",
         "status": "success",
         "attempts": 1,
-        "durationMs": 534,
+        "durationMs": 416,
         "fetched": 10,
         "added": 7,
         "duplicates": 0
@@ -4115,18 +4115,18 @@
         "source": "科普中国",
         "status": "failed",
         "attempts": 2,
-        "durationMs": 3205,
+        "durationMs": 2511,
         "fetched": 0,
         "added": 0,
         "duplicates": 0,
-        "error": "连续 2 次请求失败（3205ms）：HTTP Error 405: Not Allowed"
+        "error": "连续 2 次请求失败（2511ms）：HTTP Error 405: Not Allowed"
       },
       {
         "sourceId": "china-digital-science-museum-video",
         "source": "中国数字科技馆",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2189,
+        "durationMs": 2446,
         "fetched": 6,
         "added": 5,
         "duplicates": 0
@@ -4136,7 +4136,7 @@
         "source": "中华人民共和国国家统计局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 4952,
+        "durationMs": 2497,
         "fetched": 10,
         "added": 7,
         "duplicates": 3
@@ -4146,7 +4146,7 @@
         "source": "中华人民共和国国家能源局",
         "status": "success",
         "attempts": 1,
-        "durationMs": 989,
+        "durationMs": 1824,
         "fetched": 10,
         "added": 2,
         "duplicates": 8
@@ -4156,7 +4156,7 @@
         "source": "中华人民共和国农业农村部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 2139,
+        "durationMs": 1640,
         "fetched": 10,
         "added": 2,
         "duplicates": 8
@@ -4166,7 +4166,7 @@
         "source": "中华人民共和国文化和旅游部",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1632,
+        "durationMs": 1669,
         "fetched": 10,
         "added": 5,
         "duplicates": 5
@@ -4176,7 +4176,7 @@
         "source": "MIT Technology Review",
         "status": "failed",
         "attempts": 1,
-        "durationMs": 155,
+        "durationMs": 73,
         "fetched": 0,
         "added": 0,
         "duplicates": 0,
@@ -4187,7 +4187,7 @@
         "source": "IEEE Spectrum",
         "status": "success",
         "attempts": 1,
-        "durationMs": 335,
+        "durationMs": 147,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4197,7 +4197,7 @@
         "source": "Manufacturing Dive",
         "status": "success",
         "attempts": 1,
-        "durationMs": 158,
+        "durationMs": 68,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4207,7 +4207,7 @@
         "source": "Semiconductor Engineering",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1123,
+        "durationMs": 1191,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4217,7 +4217,7 @@
         "source": "Global Ag Tech Initiative",
         "status": "success",
         "attempts": 1,
-        "durationMs": 215,
+        "durationMs": 184,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4227,7 +4227,7 @@
         "source": "Open Culture",
         "status": "success",
         "attempts": 1,
-        "durationMs": 432,
+        "durationMs": 532,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4237,7 +4237,7 @@
         "source": "European Central Bank",
         "status": "success",
         "attempts": 1,
-        "durationMs": 422,
+        "durationMs": 544,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4247,7 +4247,7 @@
         "source": "U.S. Energy Information Administration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 288,
+        "durationMs": 197,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4257,7 +4257,7 @@
         "source": "U.S. Federal Reserve",
         "status": "success",
         "attempts": 1,
-        "durationMs": 76,
+        "durationMs": 45,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4267,7 +4267,7 @@
         "source": "Bank for International Settlements",
         "status": "success",
         "attempts": 1,
-        "durationMs": 463,
+        "durationMs": 1520,
         "fetched": 7,
         "added": 6,
         "duplicates": 0
@@ -4277,7 +4277,7 @@
         "source": "U.S. National Science Foundation",
         "status": "success",
         "attempts": 1,
-        "durationMs": 134,
+        "durationMs": 63,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4287,7 +4287,7 @@
         "source": "U.S. National Institute of Standards and Technology",
         "status": "success",
         "attempts": 1,
-        "durationMs": 98,
+        "durationMs": 59,
         "fetched": 10,
         "added": 8,
         "duplicates": 0
@@ -4297,7 +4297,7 @@
         "source": "U.S. Department of Energy",
         "status": "success",
         "attempts": 1,
-        "durationMs": 94,
+        "durationMs": 64,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4307,7 +4307,7 @@
         "source": "USDA Agricultural Research Service",
         "status": "success",
         "attempts": 1,
-        "durationMs": 555,
+        "durationMs": 1051,
         "fetched": 10,
         "added": 0,
         "duplicates": 0
@@ -4317,7 +4317,7 @@
         "source": "National Association of Manufacturers",
         "status": "success",
         "attempts": 1,
-        "durationMs": 298,
+        "durationMs": 147,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4327,7 +4327,7 @@
         "source": "Harvard Gazette Arts & Humanities",
         "status": "success",
         "attempts": 1,
-        "durationMs": 387,
+        "durationMs": 396,
         "fetched": 10,
         "added": 6,
         "duplicates": 0
@@ -4337,7 +4337,7 @@
         "source": "NASA Breaking News",
         "status": "success",
         "attempts": 1,
-        "durationMs": 171,
+        "durationMs": 120,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4347,7 +4347,7 @@
         "source": "European Space Agency Science & Exploration",
         "status": "success",
         "attempts": 1,
-        "durationMs": 698,
+        "durationMs": 67,
         "fetched": 10,
         "added": 10,
         "duplicates": 0
@@ -4357,7 +4357,7 @@
         "source": "CGIAR",
         "status": "success",
         "attempts": 1,
-        "durationMs": 280,
+        "durationMs": 218,
         "fetched": 10,
         "added": 9,
         "duplicates": 1
@@ -4367,7 +4367,7 @@
         "source": "Intergovernmental Panel on Climate Change",
         "status": "success",
         "attempts": 1,
-        "durationMs": 1252,
+        "durationMs": 1221,
         "fetched": 10,
         "added": 1,
         "duplicates": 0
@@ -4377,7 +4377,7 @@
         "source": "Smithsonian Magazine",
         "status": "success",
         "attempts": 1,
-        "durationMs": 119,
+        "durationMs": 78,
         "fetched": 10,
         "added": 8,
         "duplicates": 2
@@ -4394,11 +4394,11 @@
     },
     "articleGeneration": {
       "requested": 32,
-      "generated": 32,
+      "generated": 31,
       "translated": 0,
-      "failed": 0,
+      "failed": 1,
       "chineseArticlesPrepared": 30,
-      "foreignArticlesPrepared": 2,
+      "foreignArticlesPrepared": 1,
       "videosPrepared": 12,
       "minimumCharacters": 800
     }
